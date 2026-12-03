@@ -1,0 +1,76 @@
+/* Product close-up: brief first, one enlarged follow-up detail. */
+#attention-and-resume .av-stage{position:relative;height:680px;margin:40px 0 34px;background:#eeede7;border-radius:12px;overflow:hidden;color:#30342a;font-family:"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif}
+#attention-and-resume .av-stage *{box-sizing:border-box}
+#attention-and-resume .av-brief{position:absolute;left:32px;top:34px;width:calc(100% - 96px);min-height:680px;display:grid;grid-template-columns:175px minmax(0,1fr);background:#f4f2ec;border:1px solid #dfdfd5;border-radius:13px;box-shadow:0 8px 30px #363c2410;overflow:hidden}
+#attention-and-resume .av-sidebar{background:#faf8f1;padding:26px 15px;border-right:1px solid #e8e6dc}
+#attention-and-resume .av-brand{display:block;width:104px;height:13px;object-fit:contain;margin:0 8px 30px}
+#attention-and-resume .av-nav{display:flex;align-items:center;gap:9px;padding:10px 9px;font-size:13px;color:#6d7264;margin:3px 0}
+#attention-and-resume .av-nav img{width:17px;height:17px}
+#attention-and-resume .av-nav.av-active{background:#e4e8da;border-radius:7px;color:#56613f}
+#attention-and-resume .av-nav-title{font-size:11px;color:#999c90;margin:27px 9px 12px}
+#attention-and-resume .av-job,#attention-and-resume .av-muted-job{font-size:12px;line-height:1.7;padding:8px 9px;color:#62695b}
+#attention-and-resume .av-muted-job{font-size:11px;color:#9da092}
+#attention-and-resume .av-brief-main{padding:30px 28px 60px;min-width:0}
+#attention-and-resume .av-topline{display:flex;align-items:center;justify-content:space-between;font-size:14px;color:#707668}
+#attention-and-resume .av-topline img{width:17px;height:17px;opacity:.6}
+#attention-and-resume .av-greeting{font-size:30px;font-weight:500;line-height:1.5;letter-spacing:-.7px;margin-top:10px}
+#attention-and-resume .av-columns{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:22px;margin-top:28px}
+#attention-and-resume .av-column-title{font-size:15px;font-weight:500;margin-bottom:12px}
+#attention-and-resume .av-panel{background:#fffefa;border:1px solid #e5e4da;border-radius:11px}
+#attention-and-resume .av-recommendations .av-panel{padding:0 18px;min-height:360px}
+#attention-and-resume .av-recommendation{padding:25px 0;border-bottom:1px solid #ecebe3}
+#attention-and-resume .av-recommendation strong{font-size:14px;font-weight:500;display:block}
+#attention-and-resume .av-recommendation>span{font-size:11px;color:#939889;display:flex;align-items:center;gap:5px;margin-top:10px}
+#attention-and-resume .av-recommendation img{width:6px;height:8px}
+#attention-and-resume .av-pending{padding:19px 20px;border-color:#bac6a7;box-shadow:0 3px 12px #596a3c09}
+#attention-and-resume .av-pending-label{font-size:12px;color:#7c8b62;line-height:1.6}
+#attention-and-resume .av-pending-row{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px}
+#attention-and-resume .av-pending-row strong{font-size:21px;font-weight:500}
+#attention-and-resume .av-stage p{font-size:12px!important;line-height:1.7!important;margin:4px 0 0;color:#858b7c}
+#attention-and-resume .av-view{display:flex;align-items:center;gap:6px;font-size:13px;color:#7c8b62;text-decoration:none;white-space:nowrap}
+#attention-and-resume .av-view img{width:7px;height:10px}
+#attention-and-resume .av-scheduled{display:none;padding:19px 20px;margin-top:16px}
+#attention-and-resume .av-scheduled .av-pending-label{color:#929787}
+#attention-and-resume .av-meeting{display:flex;gap:18px;margin-top:16px;color:#818975}
+#attention-and-resume .av-meeting>div:first-child{font-size:20px;line-height:1.6}
+#attention-and-resume .av-meeting small{display:block;font-size:11px}
+#attention-and-resume .av-meeting strong{font-size:14px;font-weight:500}
+#attention-and-resume .av-workspace{position:absolute;right:30px;top:350px;width:430px;background:#fffefa;border:1px solid #dcded2;border-radius:12px;box-shadow:0 12px 40px #343d2521;z-index:2;padding-bottom:22px}
+#attention-and-resume .av-workspace-head{display:flex;align-items:center;gap:9px;padding:17px 23px;border-bottom:1px solid #e9e9e0;font-size:12px;color:#6e7663}
+#attention-and-resume .av-workspace-head img{width:6px;height:9px;opacity:.6}
+#attention-and-resume .av-message{display:flex;gap:10px;padding:20px 23px 16px}
+#attention-and-resume .av-avatar{flex:none;width:28px;height:28px;border-radius:50%;background:url('product/assets/collaborator-portraits.png') 0 100%/200% 200%;margin-top:1px}
+#attention-and-resume .av-sender{font-size:11px;color:#8b9182}
+#attention-and-resume .av-message p{font-size:16px!important;color:#444d39;margin-top:5px}
+#attention-and-resume .av-mention{color:#7c8b62}
+#attention-and-resume .av-person{margin:0 23px;border-top:1px solid #e6e8dd;padding-top:16px;position:relative}
+#attention-and-resume .av-person-heading{display:flex;gap:12px;align-items:center}
+#attention-and-resume .av-person strong{font-size:19px;font-weight:500}
+#attention-and-resume .av-person-heading>span{font-size:11px;color:#7c8b62}
+#attention-and-resume .av-person-meta{font-size:11px;color:#8b9182;margin-top:7px}
+#attention-and-resume .av-action{position:absolute;right:0;bottom:0;display:flex;gap:9px;align-items:center;font-size:12px;padding:8px 11px;border:1px solid #d9ddcf;border-radius:6px;text-decoration:none;color:#63734d;background:#fafbf6}
+#attention-and-resume .av-action img{width:6px;height:9px}
+#attention-and-resume .av-stage a:focus-visible{outline:2px solid #7c8b62;outline-offset:4px}
+#attention-and-resume .av-stage:after{content:"";position:absolute;bottom:0;left:0;width:52%;height:75px;background:linear-gradient(transparent,#eeede7);pointer-events:none}
+@media(max-width:1050px) and (min-width:701px){#attention-and-resume .av-brief{grid-template-columns:140px 1fr;left:20px;width:calc(100% - 40px)}#attention-and-resume .av-sidebar{padding:25px 9px}#attention-and-resume .av-brief-main{padding:25px 20px}#attention-and-resume .av-columns{gap:16px}#attention-and-resume .av-workspace{right:20px;width:390px;top:350px}}
+@media(max-width:700px){
+#attention-and-resume .av-stage{height:auto;padding:20px 16px 24px}
+#attention-and-resume .av-brief{position:relative;left:auto;top:auto;width:100%;min-height:0;display:block;border-radius:10px}
+#attention-and-resume .av-sidebar,#attention-and-resume .av-recommendations{display:none}
+#attention-and-resume .av-brief-main{padding:22px 20px}
+#attention-and-resume .av-greeting{font-size:25px}
+#attention-and-resume .av-columns{grid-template-columns:1fr;margin-top:24px}
+#attention-and-resume .av-pending{padding:16px}
+#attention-and-resume .av-scheduled{display:block;padding:16px}
+#attention-and-resume .av-workspace{position:relative;top:auto;right:auto;width:100%;margin-top:18px;padding-bottom:20px}
+#attention-and-resume .av-workspace-head{padding:15px 17px;font-size:11px}
+#attention-and-resume .av-message{padding:17px}
+#attention-and-resume .av-message p{font-size:13px!important}
+#attention-and-resume .av-person{margin:0 17px}
+#attention-and-resume .av-action{position:static;width:fit-content;margin-top:15px}
+#attention-and-resume .av-stage:after{display:none}
+}
+#attention-and-resume .av-judgments{border-top:1px solid #dedfd5;padding-top:20px}
+#attention-and-resume .av-judgments p{font-size:16px!important;line-height:1.8!important;margin:0 0 14px;color:#646d59}
+#attention-and-resume .av-judgments strong{font-weight:500;color:#343e2d;margin-right:10px}
+#attention-and-resume .av-boundary{font-size:14px!important;line-height:1.8!important;color:#737b68;margin:26px 0 0}

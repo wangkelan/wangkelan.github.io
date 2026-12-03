@@ -1,0 +1,6 @@
+Camille Corot — River View, 1868/1872
+National Gallery of Art, accession 1949.1.2
+https://www.nga.gov/artworks/35086-river-view
+Museum states this media is free and in the public domain.
+Image: https://api.nga.gov/iiif/28847b06-0eb8-406e-befc-5867fd9651c2/full/!1600,1600/0/default.jpg
+Used as a cropped CSS background; source pixels unmodified.

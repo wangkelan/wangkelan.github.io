@@ -1,0 +1,97 @@
+.select-control{position:relative;width:100%;min-width:0}
+.select-trigger{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;height:38px;padding:0 12px;border:1px solid #deddd5;border-radius:8px;background:var(--surface);font:400 13px/20px "PingFang SC","Microsoft YaHei",sans-serif;text-align:left;transition:border-color 120ms,background 120ms}
+.select-trigger>span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.select-trigger>img{opacity:.7;transition:transform 120ms}
+.select-trigger[aria-expanded=true]{border-color:#9c9e95;background:#f5f4ee}
+.select-trigger[aria-expanded=true]>img{transform:rotate(180deg)}
+.select-menu{position:fixed;z-index:80;overflow-y:auto;padding:4px;background:var(--surface);border:1px solid #deddd5;border-radius:10px;box-shadow:0 4px 16px #25272214,0 1px 3px #2527220a}
+.select-option{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;min-height:34px;padding:7px 10px;border-radius:6px;font:400 13px/20px "PingFang SC","Microsoft YaHei",sans-serif;text-align:left;color:var(--text);outline:none}
+.select-option[aria-selected=true]{font-weight:500}
+.select-option:hover,.select-option:focus{background:#eeede7;outline:none!important}
+.select-option::after{display:none}
+.option-check{width:16px;height:16px;display:grid;place-items:center;flex:none}
+.select-option[aria-selected=true] .option-check:before{content:"";width:8px;height:4px;border-left:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(-45deg) translateY(-1px)}
+.global-controls .select-control{width:244px;flex:none}
+.global-controls .select-trigger{height:44px;border-color:transparent;font-size:14px}
+/* Pointer, keyboard, and disabled states are distinct, without a permanent focus halo. */
+body button:focus,body input:focus,body textarea:focus,body select:focus{outline:none}
+body button:focus-visible,body .thread-view button:focus-visible{outline:2px solid #777b70;outline-offset:2px}
+body input:not([type=radio]):not([type=checkbox]),body textarea{transition:border-color 150ms ease,box-shadow 150ms ease;caret-color:var(--text)}
+body .flow-dialog input:not([type=radio]):focus,body .flow-dialog textarea:focus,
+body .searchbox:focus,body .global-controls input:focus{outline:none;border-color:#9c9e95;box-shadow:none}
+body .flow-dialog input:not([type=radio]):hover:not(:focus):not(:disabled),body .flow-dialog textarea:hover:not(:focus):not(:disabled),body .searchbox:hover:not(:focus){border-color:#c5c6bc}
+body input:disabled,body textarea:disabled{cursor:not-allowed;color:var(--disabled);background:#f1f0ea;box-shadow:none}
+body [aria-invalid=true]:not(button){border-color:#b85f48;box-shadow:0 0 0 1px #b85f48}
+body button:not(:disabled):active::after{opacity:0}
+body button:disabled{cursor:not-allowed}
+body button:disabled::after{opacity:0}
+.action-primary:disabled{background:#d4d7cb;border-color:#d4d7cb;color:#85897e}
+.action-outline:disabled,.select-trigger:disabled{color:#9b9b93;border-color:#e5e2d9;background:#f1f0ea}
+.action-text:disabled{color:#9b9b93}
+.arrange-dialog .radio-row label:hover{background:#e8e7df}
+.arrange-dialog .radio-row label:has(input:checked){background:var(--surface);color:var(--text);box-shadow:0 1px 3px #25272214}
+.arrange-dialog .radio-row label:active{background:#e3e2da}
+.arrange-dialog .radio-row label:has(input:focus-visible){outline:2px solid #777b70;outline-offset:2px}
+.arrange-dialog .radio-row input:focus-visible{outline:none;box-shadow:none}
+/* Composite fields own their focus treatment; the text editor has no inner frame. */
+body .composer input:focus,body .composer input:focus-visible,
+body .thread-composer textarea:focus,body .thread-composer textarea:focus-visible,
+body .task-search input:focus,body .task-search input:focus-visible{outline:none;box-shadow:none}
+.composer,.thread-composer,.task-search{transition:border-color 150ms ease}
+.composer:focus-within,.thread-composer:focus-within,.task-search:focus-within{border-color:#b6b8ad}
+@media(prefers-reduced-motion:reduce){body button,body input,body textarea,.composer,.thread-composer,.task-search,.select-trigger,.select-trigger>img{transition:none}}
+
+body .global-controls input{border:1px solid transparent}body .global-controls input:focus{border-color:#9c9e95}
+
+/* Shared states by control role; selection remains stable while hovered. */
+button::after{content:none}
+button{transition:color 140ms ease,background-color 140ms ease,border-color 140ms ease}
+:is(.small-icon,.refresh,.report-close,.message-actions button,.batch-nav button,.time-row button){border-radius:6px}
+:is(.icon-button,.small-icon,.refresh,.report-close,.message-actions button,.batch-nav button,.time-row button,.shortcut):not(:disabled):hover{background-color:#e9e9e1}
+:is(.icon-button,.small-icon,.refresh,.report-close,.message-actions button,.batch-nav button,.time-row button,.shortcut):not(:disabled):active{background-color:#dedfd5}
+:is(.nav-item,.task,.recent-item):not(.active):hover{background-color:#eeeee7}
+:is(.nav-item,.task,.recent-item).active,:is(.nav-item,.task,.recent-item).active:hover{background-color:var(--soft);color:var(--text)}
+.icon-button.active,.icon-button.active:hover,.message-actions button[aria-pressed=true],.message-actions button[aria-pressed=true]:hover{background-color:var(--soft)}
+.action-primary:not(:disabled):hover,.send:not(:disabled):hover{background-color:#6e7d55;border-color:#6e7d55}
+.action-primary:not(:disabled):active,.send:not(:disabled):active{background-color:#627149;border-color:#627149}
+.action-outline:not(:disabled):hover{background-color:#eeeee7;border-color:#c5c8bc}
+.action-outline:not(:disabled):active{background-color:#e5e7dd}
+.collab-pill:hover{background-color:#dce2d0}
+.select-trigger:not(:disabled):hover{border-color:#b8bbae}
+.select-trigger[aria-expanded=true],.select-trigger[aria-expanded=true]:hover{border-color:#9c9e95;background-color:#f5f4ee}
+:is(.drawer-tabs button[aria-selected=true],.report-tabs button.active):hover{color:var(--core);background:transparent}
+:is(.task-filters button,.global-filters button):not(.active):not([aria-pressed=true]):hover{background:#dce2d0}
+:is(.task-filters button[aria-pressed=true],.global-filters button.active):hover{background:var(--core);color:var(--surface)}
+.evidence button{transition:color 140ms ease}.evidence button:hover,.candidate-name:hover{color:var(--core)}
+.arrange-dialog .radio-row[data-motion] label:hover,.arrange-dialog .radio-row[data-motion] label:active{background:transparent;color:var(--text)}
+.arrange-dialog .radio-row[data-motion] label{color:var(--secondary);transition:color 140ms ease}
+.arrange-dialog .radio-row[data-motion] label:has(input:checked){color:var(--text)}
+button:disabled:hover{transform:none}
+@media(prefers-reduced-motion:reduce){button,.evidence button,.arrange-dialog .radio-row[data-motion] label{transition:none}}
+
+.product-tooltip{position:fixed;z-index:1000;pointer-events:none;max-width:280px;padding:7px 12px;border-radius:11px;background:#252722;color:#fff;font-family:"PingFang SC",sans-serif;font-size:13px;font-weight:400;line-height:20px;text-align:center;box-shadow:0 3px 10px #1a1f141a;opacity:0;transform:translateY(2px);transition:opacity 120ms ease,transform 120ms ease;overflow-wrap:anywhere}
+.product-tooltip.visible{opacity:1;transform:translateY(0)}
+.product-tooltip[hidden]{display:none}
+.product-tooltip.task-tooltip{width:328px;max-width:calc(100vw - 16px);padding:14px 16px;border:1px solid #5c60582e;border-radius:14px;background:#faf9f5;color:#252722;box-shadow:0 6px 18px #1f241a17;font-size:14px;font-weight:500;line-height:22px;text-align:left}
+.tooltip-task-meta{display:flex;align-items:center;gap:8px;margin-top:12px;color:#5c6058;font-size:12px;font-weight:400;line-height:22px}
+.tooltip-task-meta img{width:5px;height:5px;flex:none}
+@media(prefers-reduced-motion:reduce){.product-tooltip{transition:none;transform:none}}
+
+/* Shared scrollbars: quiet rails without native arrow buttons. */
+@supports selector(::-webkit-scrollbar){
+  html,body,body *{scrollbar-width:auto!important;scrollbar-color:auto!important}
+  ::-webkit-scrollbar{width:8px;height:8px;background:transparent}
+  ::-webkit-scrollbar-track{background:transparent;border:0}
+  ::-webkit-scrollbar-thumb{min-height:36px;border:2px solid transparent;border-radius:8px;background:rgba(92,96,88,var(--scroll-thumb-opacity,0));background-clip:padding-box}
+  .is-scrolling::-webkit-scrollbar-thumb:hover{background-color:rgba(92,96,88,.45)}
+  .is-scrolling::-webkit-scrollbar-thumb:active{background-color:rgba(92,96,88,.58)}
+  ::-webkit-scrollbar-button{display:none;width:0;height:0}
+  ::-webkit-scrollbar-corner{background:transparent}
+}
+@supports not selector(::-webkit-scrollbar){
+  html,body,body *{scrollbar-width:thin;scrollbar-color:rgba(92,96,88,var(--scroll-thumb-opacity,0)) transparent}
+}
+
+@property --scroll-thumb-opacity{syntax:"<number>";inherits:true;initial-value:0}
+
+html,body,body *{--scroll-thumb-opacity:0}

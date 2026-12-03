@@ -1,0 +1,18 @@
+/* Chapter-level color rhythm. Product surfaces retain their own colors. */
+:root{--case-paper:#faf9f6;--case-tint:#f1f0eb}
+:is(#experience,#task-entry-rules,#candidate-reading,#agent-response-rules,#action-design,#team-design,#delivery-design,#candidate-iteration,#outcome,.case-finale){position:relative;isolation:isolate;background:transparent!important;margin-block:0!important;--chapter-ground:var(--case-paper)}
+:is(#experience,#task-entry-rules,#agent-response-rules,#action-design,#delivery-design){--chapter-ground:var(--case-tint)}
+:is(#experience,#task-entry-rules,#candidate-reading,#agent-response-rules,#action-design,#team-design,#delivery-design,#candidate-iteration,#outcome,.case-finale)::before{content:"";position:absolute;z-index:-1;pointer-events:none;top:0;bottom:0;left:var(--chapter-left,0px);width:var(--chapter-width,100%);background:var(--chapter-ground)}
+/* Related arguments share one continuous band, without a seam between them. */
+#experience{padding-bottom:48px!important}
+#task-entry-rules{padding-top:48px!important}
+#agent-response-rules{padding-bottom:56px!important}
+#action-design{padding-top:56px!important}
+@media(max-width:800px){#experience,#agent-response-rules{padding-bottom:32px!important}#task-entry-rules,#action-design{padding-top:32px!important}}
+
+/* The retrospective and final links are a single closing chapter. */
+.case-completion #outcome.outcome-refined,.case-completion #outcome + .case-finale{--chapter-ground:var(--case-tint)!important}
+.case-completion #outcome.outcome-refined{border-top:0!important}
+.case-completion #outcome + .case-finale::before{top:-1px}
+
+

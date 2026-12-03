@@ -1,0 +1,4 @@
+/* A stationary viewport under four staggered, opaque shutters. */
+.entry-curtain{position:fixed;inset:0;z-index:100001;display:flex;pointer-events:auto;overscroll-behavior:contain;touch-action:none}.entry-curtain>i{display:block;position:absolute;top:0;bottom:0;width:calc(25% + 1px);left:calc(var(--column)*25%);background:#7c8b62;transform:translateY(-101%);will-change:transform}.entry-curtain.is-covered>i{transform:translateY(0)}
+.entry-curtain-label{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font:500 14px/1.5 'PingFang SC','Microsoft YaHei',sans-serif;letter-spacing:.08em;opacity:0;pointer-events:none}.entry-curtain.is-covered .entry-curtain-label{opacity:1}
+@media(prefers-reduced-motion:reduce){.entry-curtain>i{will-change:auto}}

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Super Agent · 视觉样板</title><link rel="stylesheet" href="visual-lab.css"></head>
+<body>
+<header class="page-header"><a href="./">王科蓝</a><span>Super Agent</span><a href="./#action-design">返回完整案例 <span aria-hidden="true"></span></a></header>
+<main>
+ <section class="decision-study" aria-labelledby="chapter-title">
+  <div class="intro">
+   <div><p class="section-name">对话与执行</p><h1 id="chapter-title">AI 理解意图<br>用户确认后执行</h1></div>
+   <div class="intro-copy"><p>查询信息和改变招聘状态，是两种不同的行为。</p><p>我将需要执行的请求整理为操作卡片，让用户先核对人选与目标状态，再确认修改。</p></div>
+  </div>
+  <div class="demo" data-phase="ready">
+   <div class="demo-top"><span>AI 全栈工程师</span><button id="reset" type="button" aria-label="重置操作演示"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9a8 8 0 1 1 0 6M4 4v5h5"/></svg>重新体验</button></div>
+   <div class="demo-body">
+    <div class="conversation">
+     <div class="request-bubble">把陈知行标为可以考虑</div>
+     <div class="agent-line"><img src="product/assets/flow-imgAvatar.svg" alt=""><span>招聘助理</span></div>
+     <p class="agent-copy">确认后，陈知行将进入「可以考虑」</p>
+     <div class="confirm-action">
+      <div class="confirm-person"><span class="person-avatar">陈</span><div><strong>陈知行</strong><span>AI 全栈工程师 · 7 年经验</span></div></div>
+      <div class="state-change"><span>新推荐</span><svg viewBox="0 0 32 16" aria-hidden="true"><path d="M1 8h28m-6-5 6 5-6 5"/></svg><strong>可以考虑</strong></div>
+      <div class="confirm-bottom"><span id="confirm-hint">等待你的确认</span><button id="confirm-demo" type="button">确认操作</button></div>
+     </div>
+     <div class="receipt" role="status" aria-live="polite"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-11"/></svg><span id="receipt-text"></span></div>
+    </div>
+    <aside class="record" aria-label="对应的候选人记录">
+     <div class="record-heading"><span>候选人</span><span class="record-number">01</span></div>
+     <div class="record-person"><span class="person-avatar">陈</span><div><h2>陈知行</h2><p>AI 全栈工程师</p></div></div>
+     <dl><div><dt>当前状态</dt><dd class="record-state"><span class="state-before">新推荐</span><span class="state-after">可以考虑</span></dd></div><div><dt>操作记录</dt><dd class="record-log"><span class="log-before">尚未变更</span><span class="log-after">kelan · 刚刚</span></dd></div></dl>
+     <div class="record-end"><span class="status-dot"></span><span id="record-note">确认之前，保留原状态</span></div>
+    </aside>
+   </div>
+   <div class="demo-foot"><span id="phase-label">提出请求</span><div class="progress" aria-hidden="true"><i class="on"></i><i></i><i></i></div><span>核对对象与状态，再执行</span></div>
+  </div>
+  <div class="reasoning">
+   <h2>把确认放在<br>业务状态改变之前</h2>
+   <div class="reasoning-body"><p>对话负责表达意图，操作卡片负责明确对象与结果。用户不必把一句话写得像指令，也不会因为一句含糊的表达就改变候选人的状态。</p><p>确认之后，结果回到对应岗位的候选人记录，让对话中的操作与后续工作保持衔接。</p></div>
+  </div>
+ </section>
+</main>
+<footer class="page-footer"><span>Super Agent · 王科蓝</span><span>局部视觉样板 · 示例数据</span></footer>
+<script src="visual-lab.js"></script>
+</body></html>

@@ -1,0 +1,63 @@
+/* Scoped refinement of the existing collaboration workspace. */
+#team-design .team-heading{max-width:900px;margin:0 auto 48px;text-align:center}
+#team-design .team-heading>p{max-width:740px;margin:24px auto 0;font-size:18px;line-height:1.8}
+#team-design .team-layout{display:block;padding:32px;background:#eceee7;border-radius:24px}
+#team-design .collaboration-details[hidden]{display:none!important}
+#team-design .team-workspace{width:100%;max-width:1060px;margin:auto;background:#f6f6f1;border:1px solid #dfe2d7;border-radius:16px;box-shadow:0 12px 32px -28px #35402d60;overflow:hidden}
+#team-design .team-workspace>header{display:flex;align-items:center;gap:20px;padding:24px 32px;background:#fdfcf8;border-bottom:1px solid #e4e6dd;margin:0}
+#team-design .team-workspace>header strong{font-size:22px!important;line-height:1.3;font-weight:600}
+#team-design .team-workspace #role-badge{font-size:14px!important;color:#586448;white-space:nowrap}
+#team-design .face-stack{margin-left:auto;display:flex}
+#team-design .face-stack i{width:32px;height:32px;border:2px solid #fdfcf8;transition:transform .18s}
+#team-design .face-stack i:hover{transform:translateY(-3px)}
+#team-design .team-toolbar{display:flex;align-items:center;gap:16px;padding:14px 32px;background:#fdfcf8;border-bottom:1px solid #e4e6dd;flex-wrap:wrap}
+#team-design .team-permission-label{font-size:14px;color:#656b5d}
+#team-design .role-switch{display:flex;gap:2px;margin:0;padding:3px;border:0;border-radius:7px;background:#eeefe8}
+#team-design .role-switch button{font-size:14px!important;line-height:1.5;padding:6px 14px;border:0;border-radius:5px;color:#626b57;transition:background .18s,color .18s}
+#team-design .role-switch button:hover{background:#e1e6d8;color:#35452b}
+#team-design .role-switch button.selected{background:#fffefa;color:#38472e;box-shadow:0 1px 3px #27302413}
+#team-design .permission-actions{margin-left:auto;display:flex;gap:12px;align-items:center;flex-direction:row-reverse}
+#team-design #role-action{font-size:14px!important;padding:8px 14px;border-radius:7px;color:#fff;background:#7c8b62}
+#team-design #role-action:hover:not(:disabled){background:#66764f}
+#team-design #role-action:disabled{color:#7c8273;background:#e7e9e1;opacity:1}
+#team-design #role-feedback{font-size:13px!important;line-height:1.6;color:#646d59;max-width:280px}
+#team-design .team-feed{padding:24px 44px 28px;max-width:940px;margin:auto}
+#team-design .team-event{font-size:13px!important;line-height:1.7;color:#7a8072;text-align:center;margin:0 0 28px}
+#team-design .team-message{display:flex;gap:12px;align-items:flex-start;margin:0 0 24px}
+#team-design .team-message>.person-photo{width:34px;height:34px;border:0;margin-top:2px}
+#team-design .team-message>div{max-width:76%;min-width:0}
+#team-design .team-message small{display:block;font-size:14px!important;line-height:1.5;color:#626b58;margin-bottom:8px}
+#team-design .team-message p{font-size:16px!important;line-height:1.8!important;color:#333b2d;background:#fffefa;border:1px solid #e9eae2;border-radius:3px 14px 14px 14px;padding:13px 18px;margin:0!important}
+#team-design .team-message .mention{color:#596d42;font-weight:500}
+#team-design .team-message-self{flex-direction:row-reverse;margin-bottom:0}
+#team-design .team-message-self small{text-align:right}
+#team-design .team-message-self p{background:#e9eedf;border-color:#e2e8d7;border-radius:14px 3px 14px 14px}
+#team-design .team-message blockquote{font-size:14px;line-height:1.7;margin:0 0 10px;padding:0 0 0 10px;border-left:2px solid #a8b494;color:#68765c}
+#team-design .team-workspace>footer{display:block;margin:0;padding:20px 32px 24px;background:#fdfcf8;border:0;border-top:1px solid #e4e6dd;border-radius:0}
+#team-design .team-composer{display:block;max-width:852px;margin:auto;padding:14px 18px 10px;border:1px solid #dce0d3;border-radius:12px;background:#fffefa;transition:border-color .18s,box-shadow .18s}
+#team-design .team-composer:focus-within{border-color:#7c8b62;box-shadow:0 0 0 3px #7c8b6212}
+#team-design textarea{display:block;resize:vertical;min-height:52px;max-height:140px;width:100%;border:0;outline:0;background:transparent;font:inherit;font-size:16px;line-height:1.7;color:#343c2d;padding:0}
+#team-design textarea::placeholder{color:#7d8274}
+#team-design .team-composer-user{display:block;font-size:13px;color:#777f6b;margin-top:8px}
+#team-design .team-boundary{font-size:16px!important;line-height:1.8;max-width:1000px;text-align:center;margin:24px auto 0!important;color:#5c6651}
+@media(max-width:700px){
+ #team-design .team-layout{padding:12px;border-radius:16px}
+ #team-design .team-workspace>header{padding:20px 16px;gap:12px;flex-wrap:wrap}
+ #team-design .team-workspace>header strong{font-size:19px!important}
+ #team-design .face-stack i{width:26px;height:26px}
+ #team-design .team-toolbar{padding:12px 16px;gap:10px}
+ #team-design .permission-actions{width:100%;justify-content:space-between;margin:2px 0 0}
+ #team-design #role-feedback{max-width:180px}
+ #team-design .team-feed{padding:22px 14px}
+ #team-design .team-message{gap:8px}
+ #team-design .team-message>div{max-width:calc(100% - 40px)}
+ #team-design .team-message p{padding:11px 13px}
+ #team-design .team-message>.person-photo{width:30px;height:30px}
+ #team-design .team-workspace>footer{padding:16px 14px}
+ #team-design .team-heading>p{font-size:16px}
+ #team-design .team-boundary{text-align:left}
+}
+@media(prefers-reduced-motion:reduce){#team-design *{transition:none!important}}
+
+#team-design .team-workspace>header{width:100%;max-width:none;box-sizing:border-box}
+#team-design textarea{resize:none}

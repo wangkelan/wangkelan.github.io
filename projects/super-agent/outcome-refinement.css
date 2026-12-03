@@ -1,0 +1,54 @@
+/* A quiet editorial ending: summary first, open questions second. */
+.case-completion #outcome.outcome-refined{display:block;max-width:760px!important;padding:96px 0 56px!important;border:0;--chapter-ground:#faf9f6}
+#outcome .outcome-reading{width:100%}
+#outcome.outcome-refined .outcome-heading{display:block;position:static;height:auto;min-height:0;margin:0 0 42px;padding:0;border:0;background:none;box-shadow:none;text-align:center}
+#outcome .outcome-heading>span{display:block;margin:0;padding:0;font-size:13px;color:#74766d;letter-spacing:.08em}
+#outcome .outcome-heading h2{margin:20px 0 0;font-size:36px!important;line-height:1.45!important;text-wrap:initial;letter-spacing:-.025em!important}
+#outcome .outcome-summary{max-width:660px;margin-inline:auto}
+#outcome .outcome-summary p{font-size:16px!important;line-height:1.95;color:#62685f;margin:0 0 22px}
+#outcome .outcome-summary strong{font-weight:550;color:#282d27}
+#outcome .outcome-summary .outcome-limit{font-size:15px!important;color:#787c72;margin-top:24px;margin-bottom:0}
+#outcome .outcome-questions{margin-top:88px}
+#outcome.outcome-refined .outcome-questions>h3{font-family:"Songti SC","Noto Serif SC","SimSun",serif;font-size:34px!important;line-height:1.45!important;font-weight:500!important;text-align:center;letter-spacing:.03em;margin:0 0 56px;color:#282d27}
+#outcome .reflection-item{padding:0;margin:0;border-top:1px solid #e5e3db}
+#outcome .reflection-item:last-child{border-bottom:1px solid #e5e3db}
+#outcome .reflection-item h4{margin:0}
+#outcome .reflection-item button{display:flex;align-items:center;justify-content:space-between;gap:32px;width:100%;padding:32px 0;text-align:left;background:none;border:0;color:#282d27;font:550 20px/1.6 "PingFang SC","Microsoft YaHei",sans-serif;cursor:pointer;overflow-anchor:none;transition:color 180ms}
+#outcome .reflection-item button:hover{color:#60704e}
+#outcome .reflection-item button:focus-visible{outline:2px solid #7c8b62;outline-offset:5px;border-radius:2px}
+#outcome .reflection-item button i{position:relative;display:block;width:18px;height:18px;flex:0 0 18px;margin-right:3px;color:#74766d}
+#outcome .reflection-item button i::before,#outcome .reflection-item button i::after{content:'';position:absolute;top:8px;left:1px;width:16px;height:1px;background:currentColor}
+#outcome .reflection-item button i::after{transform:rotate(90deg);transition:transform 300ms ease,opacity 300ms ease}
+#outcome .reflection-item.is-open button i::after{transform:rotate(0);opacity:0}
+#outcome .reflection-panel{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows 300ms cubic-bezier(.2,.7,.2,1),visibility 300ms;overflow-anchor:none}
+#outcome .reflection-item.is-open .reflection-panel{grid-template-rows:1fr;visibility:visible}
+#outcome .reflection-clip{min-height:0;overflow:hidden}
+#outcome .reflection-text{padding:4px 42px 36px 0}
+#outcome .reflection-text p{font-size:17px!important;line-height:1.95;color:#62685f;margin:0 0 20px}
+#outcome .reflection-text p:last-child{margin-bottom:0}
+.case-completion #outcome + .case-finale{width:calc(100% - var(--layout-gutter)*2)!important;max-width:760px!important;padding:0 0 88px!important;margin:0 auto!important;background:transparent!important;border:0;border-radius:0;min-height:0}
+.case-completion #outcome + .case-finale>div{justify-content:center;gap:32px}
+@media(max-width:760px){.case-completion #outcome.outcome-refined{padding-block:64px 40px!important}#outcome .outcome-heading h2{font-size:29px!important}#outcome.outcome-refined .outcome-heading{margin-bottom:32px}#outcome .outcome-summary p{font-size:16px!important;line-height:1.85}#outcome .outcome-questions{margin-top:64px}#outcome.outcome-refined .outcome-questions>h3{font-size:28px!important;margin-bottom:36px}#outcome .reflection-item button{font-size:19px;gap:20px;padding-block:26px;font-weight:500}#outcome .reflection-text{padding:0 0 28px}#outcome .reflection-text p{font-size:16px!important;line-height:1.9}.case-completion #outcome + .case-finale>div{gap:24px;flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){#outcome .reflection-panel,#outcome .reflection-item button,#outcome .reflection-item button i::after{transition:none}}
+/* Override inherited global prose rules only inside this ending. */
+#outcome.outcome-refined .outcome-heading{width:100%!important;max-width:none!important}
+#outcome.outcome-refined .outcome-questions>h3{margin:0 0 56px!important}
+#outcome .outcome-summary p,#outcome .reflection-text p{color:#62685f!important}
+#outcome .outcome-summary .outcome-limit{color:#787c72!important}
+#outcome .reflection-item button{font-weight:500}
+@media(max-width:760px){#outcome.outcome-refined .outcome-questions>h3{margin-bottom:36px!important}}
+
+/* A small editorial illustration closes the case without competing with its analysis. */
+.case-completion #outcome + .case-finale .closing-illustration{display:block;width:min(440px,100%);height:auto;aspect-ratio:3/2;margin:-24px auto 12px;mix-blend-mode:multiply;pointer-events:none}
+.case-completion #outcome + .case-finale{padding-bottom:72px!important}
+@media(max-width:760px){.case-completion #outcome + .case-finale .closing-illustration{width:min(340px,100%);margin:-14px auto 18px}}
+/* Hover responds at the footer edge; the reading area stays still. */
+.case-completion #outcome + .case-finale{padding-bottom:118px!important}
+.case-finale .closing-pixels{position:absolute;bottom:0;left:var(--chapter-left,0px);width:var(--chapter-width,100%);height:70px;pointer-events:none;display:block}
+.case-completion #outcome + .case-finale .closing-illustration{pointer-events:auto;transform-origin:50% 75%;transition:transform 650ms cubic-bezier(.2,.7,.2,1),filter 650ms}
+.case-completion #outcome + .case-finale .final-experience{transition:transform 240ms,background 240ms,box-shadow 240ms}
+.case-completion #outcome + .case-finale .quiet-link{transition:color 240ms,transform 240ms;display:inline-block}
+@media(hover:hover) and (pointer:fine){.case-completion #outcome + .case-finale .closing-illustration:hover{transform:translateY(-5px) rotate(-.7deg) scale(1.02);filter:drop-shadow(0 8px 8px #59634412)}.case-completion #outcome + .case-finale .final-experience:hover{transform:translateY(-3px);box-shadow:0 8px 18px -8px #4d5d3b60}.case-completion #outcome + .case-finale .quiet-link:hover{transform:translateY(-2px)}}
+@media(prefers-reduced-motion:reduce){.case-completion #outcome + .case-finale :is(.closing-illustration,.final-experience,.quiet-link){transition:none!important;transform:none!important;filter:none!important}}
+/* Full closing-section margins, with a protected central reading column. */
+.closing-margin-pixels{position:fixed;inset:0 auto auto 0;width:100%;height:100vh;pointer-events:none;z-index:4;display:block}

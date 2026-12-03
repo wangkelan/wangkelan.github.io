@@ -1,0 +1,28 @@
+(()=>{
+const anchor=document.querySelector('#experience');
+if(!anchor)return;
+anchor.outerHTML=`<section class="task-story" id="experience" aria-labelledby="task-story-title">
+ <div class="task-story-heading"><h2 id="task-story-title">让岗位成为持续工作的空间</h2><p>讨论可以是开放的，招聘却需要明确的归属。分类方案与团队共同确定后，我将它梳理为自由对话与招聘任务两种工作空间。</p></div>
+ <div class="task-story-layout">
+  <div class="task-story-copy">
+   <article><h3>需求还在讨论时</h3><p>用户可能在完善一个 JD，也可能只是了解整体招聘进展。此时保留为自由对话，允许需求逐步清晰，不提前创建招聘任务。</p><p>这使探索性的讨论与已经开始的招聘分开，正在推进的岗位更容易被找到。</p></article>
+   <article><h3>确认发布，建立任务</h3><p>发布是两种工作空间之间的明确节点。讨论形成的 JD 通过操作卡片呈现，用户查看并确认后，岗位进入进行中的招聘任务。</p><p>我把讨论、确认和任务归属串成连续流程，让用户知道刚才的需求接下来在哪里推进。</p></article>
+   <article><h3>推荐回到对应岗位</h3><p>后续候选人推荐进入对应任务，未读提示帮助用户发现新进展。需求、推荐和团队判断有了共同的位置，用户可以随时回来继续处理。</p><p>渠道寻访和部分线下沟通仍由交付人员承接；产品负责组织岗位内的信息与后续协作。</p></article>
+  </div>
+  <div class="task-story-sticky"><div class="task-demo" data-phase="0" aria-label="岗位从自由对话到招聘任务的过程示意">
+   <aside><div class="task-demo-brand"><img src="product/assets/imgGroup1.svg" alt="XMATRIX" width="104" height="13"></div><div class="task-demo-nav"><img src="product/assets/imgFrame1.svg" alt="">招聘简报</div><div class="task-demo-nav"><img src="product/assets/imgIcon.svg" alt="">新对话</div><div class="task-demo-group">进行中招聘任务</div><div class="task-demo-job"><span>AI 全栈工程师</span><b>3</b></div><div class="task-demo-other">后端开发工程师</div><div class="task-demo-other">测试工程师</div><div class="task-demo-recents"><div class="task-demo-group">最近对话</div><div class="task-demo-recent">讨论研发团队的招聘计划</div><div class="task-demo-other">本周招聘进展总结</div></div></aside>
+   <div class="task-demo-main"><header class="task-demo-header"><div class="task-demo-title">讨论研发团队的招聘计划</div><div class="task-demo-presence"><span>4 人协作中</span><i></i><i></i><i></i></div></header><div class="task-demo-thread">
+    <div class="task-demo-bubble">我们需要一位有企业 AI 应用经验的全栈工程师。</div>
+    <div class="task-demo-agent"><img src="product/assets/flow-imgAvatar.svg" alt="">招聘助理 <small>AI</small></div><p class="task-demo-response">已整理好岗位要求，请确认后发布。</p>
+    <div class="task-demo-jd"><div class="task-demo-jd-top"><span>岗位详情</span><span class="task-demo-jd-status">待发布</span></div><h4>AI 全栈工程师</h4><p>成都 · 3–5 年经验 · 本科</p><div class="task-demo-jd-body">负责企业 AI 应用开发，具备前后端协作经验，能够将模型能力接入实际业务流程。</div><div class="task-demo-jd-footer"><span>岗位要求已整理</span><button type="button" class="task-demo-publish">确认发布</button></div></div>
+    <div class="task-demo-result"><p class="task-result-intro">为「AI 全栈工程师」找到 3 位值得关注的候选人。</p><div class="task-result-count">本批推荐 3 人 <span>1 / 3</span></div><div class="task-person"><div class="task-person-head"><div><strong>陈知行</strong><span class="task-employment">在职</span><p>男 · 29 岁 · 7 年经验 · 本科</p></div><div class="task-match"><b>93.1</b><span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor"><circle cx="10" cy="10" r="8"/><path d="M6 11.5q4 5 8 0M6 7.5h2m4 0h2"/></svg>非常匹配</span></div></div><p class="task-current">现任 <strong>示例云科技 · AI 全栈工程师</strong></p><p class="task-location">成都 <span>期望：成都 · 17k–22k</span></p><div class="task-reasons"><p><img src="product/assets/flow-imgIconICheck.svg" alt="">企业 AI 应用落地，负责知识库与权限校验</p><p><img src="product/assets/flow-imgIconICheck.svg" alt="">React 与 Python 全栈开发经验</p><p><img src="product/assets/flow-imgIconIAlert.svg" alt="">大规模服务性能经验待沟通确认</p></div><div class="task-person-footer"><span>推荐要点</span><span class="task-consider"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor"><path d="m3 8 3 3 7-7"/></svg>可以考虑</span></div></div><div class="task-team-message"><i></i><div><span>陈悦 <small>09:42</small></span><p>这位有企业应用交付经验，可以重点看看项目经历。</p></div></div></div>
+   </div><div class="task-demo-composer"><img class="task-plus" src="product/assets/1264-30064-imgIconPlus.svg" alt=""><span>输入消息，继续讨论招聘需求…</span><img class="task-mic" src="product/assets/1264-30064-imgIconMic.svg" alt=""><img class="task-send" src="product/assets/1264-30064-imgIconSend.svg" alt=""></div></div>
+  </div><div class="task-story-foot"><span>产品流程示意 · 示例内容</span><button type="button" class="task-story-next">查看发布后的变化</button></div></div>
+ </div></section>`;
+const section=document.querySelector('.task-story'),demo=section.querySelector('.task-demo'),notes=[...section.querySelectorAll('article')],next=section.querySelector('.task-story-next');let phase=-1;
+function set(n){if(n===phase)return;phase=n;demo.dataset.phase=n;section.querySelector('.task-demo-response').textContent=n===0?'已整理好岗位要求，请确认后发布。':'岗位已发布，后续推荐会在这里持续更新。';notes.forEach((el,i)=>el.classList.toggle('current',i===n));section.querySelector('.task-demo-title').textContent=n===0?'讨论研发团队的招聘计划':'AI 全栈工程师';section.querySelector('.task-demo-jd-status').textContent=n===0?'待发布':'已发布';section.querySelector('.task-demo-publish').textContent=n===0?'确认发布':'已发布';section.querySelector('.task-demo-publish').disabled=n!==0;section.querySelector('.task-demo-composer span').textContent=n===0?'输入消息，继续讨论招聘需求…':'发送团队消息，@招聘助理 发起提问';const result=section.querySelector('.task-demo-result');result.setAttribute('aria-hidden',n!==2);next.textContent=['查看发布后的变化','查看新的推荐','回看需求讨论'][n]}
+function go(n){const top=scrollY+notes[n].getBoundingClientRect().top-innerHeight*.22;window.scrollTo({top,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})}
+next.onclick=()=>go((phase+1)%3);section.querySelector('.task-demo-publish').onclick=()=>go(1);
+let queued=false;function update(){queued=false;if(!demo.isConnected)return;let n=0;notes.forEach((el,i)=>{if(el.getBoundingClientRect().top<innerHeight*.52)n=i});set(n)}
+addEventListener('scroll',()=>{if(!queued){queued=true;requestAnimationFrame(update)}},{passive:true});addEventListener('resize',update);update();
+})();

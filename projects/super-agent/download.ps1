@@ -1,0 +1,5 @@
+curl.exe -f -L 'https://www.figma.com/api/mcp/asset/b93912c8-f867-4f6c-bc38-9e689b6fdf12.svg' -o 'outputs/superagent-portfolio/product/assets/imgNewConversationIcon.svg'
+curl.exe -f -L 'https://www.figma.com/api/mcp/asset/cbfc5782-c155-4b56-9a51-be2d545dcd30.svg' -o 'outputs/superagent-portfolio/product/assets/imgNewConversationIcon1.svg'
+curl.exe -f -L 'https://www.figma.com/api/mcp/asset/f81b746d-a2ea-4a93-b6ad-ca56a441a249.svg' -o 'outputs/superagent-portfolio/product/assets/imgNewConversationIcon2.svg'
+curl.exe -f -L 'https://www.figma.com/api/mcp/asset/c187d6ad-0a76-4ea9-8495-8f5e075cc134.svg' -o 'outputs/superagent-portfolio/product/assets/imgNewConversationIcon3.svg'
+curl.exe -f -L 'https://www.figma.com/api/mcp/asset/059226e2-2b5a-4605-91b5-9b555cf7eeb2.svg' -o 'outputs/superagent-portfolio/product/assets/imgNewConversationIcon4.svg'

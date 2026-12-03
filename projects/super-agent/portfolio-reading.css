@@ -1,0 +1,17 @@
+/* Portfolio reading scale. Embedded product views keep their own UI sizing. */
+:root{--vf-font:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;--type-body:19px;--type-support:16px;--type-caption:16px;--type-micro:14px;--type-section:clamp(36px,2.7vw,42px);--type-subheading:26px;--type-card:22px;--type-leading:1.85;--type-heading-leading:1.4;--type-paragraph-gap:22px}
+body,body button,body input,body textarea,body select,body main *{font-family:var(--vf-font)!important}
+body main :is(p,dd):not(:where(.structure-figure *,.pd *,.rp *,.decision-product *,.action-window *,.team-workspace *,.review-demo *,.reading-workbench *,.handoff-window *,.handoff-contact *,.handoff-schedule *,.handoff-record *,.hg-preview *,.av-stage *,.review-comparison *,.ra-browser *,.ra-candidate *,.ra-window *,.cv-browser *,.cv-window *,.cv-product *,.hc-scene *,.hm-scene *)){font-size:var(--type-body)!important;line-height:1.85!important}
+body main :is(figcaption,summary,.analysis-source,.overview-note,.caption,.ra-caption,.team-boundary,.project-name,.legacy-section-name,.chapter-opening>span,.ie-kicker,.ie-experience>span,.cv-conclusion){font-size:16px!important;line-height:1.75!important}
+body main :is(.hero-actions a,.quiet-link,.final-experience,.case-directory a){font-size:16px!important}
+#candidate-iteration :is(.ie-intro,.ie-change-heading,.ie-rhythm-copy) p,#candidate-iteration .ie-feedback-context{font-size:var(--type-body)!important;line-height:1.85!important}
+#candidate-iteration .ie-change .ie-change-heading p{max-width:100%}
+#candidate-iteration .ie-experience button{font-size:14px!important}
+#candidate-iteration .ie-disappear figcaption{font-size:16px!important}
+#outcome.outcome-refined :is(.outcome-summary,.reflection-text) p{font-size:var(--type-body)!important;line-height:1.85!important}
+#outcome.outcome-refined .outcome-summary .outcome-limit{font-size:16px!important}
+#outcome.outcome-refined .outcome-questions>h3{font-family:var(--vf-font)!important;font-size:30px!important;letter-spacing:-.02em}
+#outcome.outcome-refined .outcome-heading>span{font-size:16px}
+#outcome .reflection-item button{font-family:var(--vf-font)!important;font-size:21px;line-height:1.6}
+#outcome .outcome-summary{max-width:720px}
+@media(max-width:760px){:root{--type-body:17px;--type-section:30px;--type-subheading:24px;--type-card:20px}#outcome.outcome-refined .outcome-questions>h3{font-size:26px!important}#outcome .reflection-item button{font-size:20px}#candidate-iteration .ie-disappear figcaption{font-size:14px!important}#candidate-iteration .ie-disappear figcaption>span{max-width:75%}}

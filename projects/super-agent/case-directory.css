@@ -1,0 +1,36 @@
+/* Navigation only. Preserve the established main-column offset. */
+.case-directory{position:fixed;z-index:40;left:28px;top:50%;transform:translateY(-50%);width:150px;font:13px/1.5 "PingFang SC","Microsoft YaHei",sans-serif;color:#777a70}
+.case-directory[hidden],.case-directory [hidden]{display:none!important}
+.case-directory .directory-summary{background:none;padding:0;transition:opacity 180ms}
+.case-directory .directory-current{display:block;font-size:14px;line-height:1.6;color:#555c4e;overflow-wrap:break-word}
+.case-directory .directory-meta{display:flex;align-items:center;gap:18px;margin-top:9px}
+.case-directory .directory-progress{font-size:11px;font-variant-numeric:tabular-nums;letter-spacing:.06em;color:#909287}
+.case-directory button{border:0;border-radius:0;background:none;box-shadow:none;padding:4px 0;cursor:pointer;font:inherit;color:#707767}
+.case-directory .directory-toggle{display:inline-block;font-size:12px}
+.case-directory button:hover{color:#4f603b}
+.case-directory.is-quiet:not(.is-open):not(:focus-within) .directory-summary{opacity:.55}
+.case-directory .directory-panel{position:absolute;left:0;top:50%;transform:translateY(-50%);width:264px;box-sizing:border-box;max-height:min(560px,calc(100dvh - 48px));overflow:auto;background:#f5f4ef;border-radius:12px;box-shadow:0 4px 20px #3037280c;padding:12px;scrollbar-width:thin}
+.case-directory .directory-panel-head{display:flex;justify-content:space-between;align-items:center;min-height:40px;margin:0 10px 8px;padding:0 0 8px 32px;border-bottom:1px solid #e2e3da;color:#858a7b;font-size:12px}
+.case-directory .directory-close{font-size:12px;min-height:32px;padding:4px 0;color:#737b68}
+.case-directory ol{list-style:none;margin:0;padding:0}
+.case-directory li{margin:0;padding:0}
+.case-directory .directory-panel a{display:grid;grid-template-columns:22px minmax(0,1fr);align-items:center;column-gap:10px;min-height:40px;box-sizing:border-box;padding:8px 10px;line-height:24px;text-decoration:none;color:#656d5e;font-size:13px;border-radius:5px;transition:background-color 140ms,color 140ms}
+.case-directory .directory-number{font-size:11px;font-weight:400;color:#989d90;width:22px;line-height:24px;font-variant-numeric:tabular-nums}
+.case-directory .directory-panel a:hover{color:#343c2c;background:#eceee4}
+.case-directory .directory-panel a[aria-current]{color:#536340;background:#e5eadc;font-weight:500}
+.case-directory a[aria-current] .directory-number{color:#7c8b62}
+.case-directory .directory-panel .directory-child a{padding-left:10px;font-size:13px}
+.case-directory a:focus-visible,.case-directory button:focus-visible{outline:2px solid #7c8b62;outline-offset:3px}
+main [id^="case-chapter-"],#project-overview,#design-premise,#experience,#agent-response-rules,#attention-and-resume,#candidate-iteration{scroll-margin-top:40px}
+@media(min-width:1180px) and (max-width:1799px){body>main{margin-left:192px}}
+@media(min-width:1800px){.case-directory{left:max(28px,calc((100vw - 1600px)/2 - 100px))}}
+@media(max-width:1179px){
+ .case-directory{top:18px;left:20px;transform:none;width:auto;max-width:calc(100vw - 40px)}
+ .case-directory .directory-summary{display:flex;align-items:center;gap:18px}
+ .case-directory .directory-current{display:none}
+ .case-directory .directory-meta{margin:0;flex-direction:row-reverse;gap:12px}
+ .case-directory .directory-toggle{font-size:13px}
+ .case-directory .directory-panel{top:35px;transform:none;width:min(280px,calc(100vw - 40px));max-height:calc(100dvh - 90px)}
+}
+@media(prefers-reduced-motion:reduce){.case-directory *{transition:none!important}}
+@media print{.case-directory{display:none}body>main{margin-left:0}}

@@ -1,0 +1,12 @@
+/* A close crop of pale painted sky; no trees or landscape silhouettes. */
+.case-opening .hero-atmosphere{background:#faf9f6;pointer-events:none}
+.case-opening .hero-atmosphere:before{
+ display:block;content:"";position:absolute;inset:0;
+ background:url('assets/corot-river-view.jpg') left top/460% auto no-repeat;
+ opacity:.23;filter:saturate(.55);
+ mask-image:radial-gradient(ellipse 45% 72% at 0% 35%,#000 8%,transparent 100%),radial-gradient(ellipse 35% 58% at 100% 65%,#000 5%,transparent 100%);
+ pointer-events:none
+}
+.case-opening .hero-atmosphere:after{display:none}
+@media(max-width:700px){.case-opening .hero-atmosphere:before{background-size:auto 460%;opacity:.19}}
+@media(forced-colors:active){.case-opening .hero-atmosphere:before{display:none}}

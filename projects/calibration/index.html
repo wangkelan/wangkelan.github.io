@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f6f5ee"><title>用人偏好校准 · 王科蓝</title><link rel="stylesheet" href="case.css"><script src="case.js" defer></script><script src="study.js" defer></script><link rel="stylesheet" href="sequence.css"><script src="sequence.js" defer></script><script src="gateway.js" defer></script><link rel="stylesheet" href="boards.css"><link rel="stylesheet" href="reading.css"><link rel="stylesheet" href="motion.css"><link rel="stylesheet" href="product-case.css"><script defer src="evidence-motion.js"></script><link rel="stylesheet" href="exhibition.css"><script defer src="exhibition.js"></script></head><body>
+<a href="../../index.html#work" class="portfolio-return">← 返回作品目录</a><style>.portfolio-return{position:fixed;z-index:9999;bottom:18px;left:18px;padding:9px 15px;background:#fffdf8;color:#171512;border:1px solid #171512;border-radius:28px;font:600 14px/1.4 "Microsoft YaHei",sans-serif;box-shadow:0 2px 8px #0002}.portfolio-return:focus-visible{outline:3px solid #4867d6;outline-offset:3px}</style>
+<a class="skip" href="#research">跳到案例正文</a>
+<header><div class="mast"><a class="wordmark" href="#top" aria-label="xMatrix 用人偏好校准首页"><img alt="xMatrix" src="xmatrix.svg"></a><span class="mast-author">王科蓝 <span>／</span> 产品体验设计</span><button class="menu-toggle" aria-expanded="false" aria-controls="case-nav" type="button">案例目录</button><nav id="case-nav" aria-label="案例章节"><a href="#research">用户研究</a><a href="#story">判断前移</a><a href="#tour">界面</a><a href="#design">交互设计</a><a href="#delivery">交付画像</a><a href="#impact">复盘</a></nav></div></header>
+<main id="top">
+<section class="case-cover" aria-labelledby="roleTitle">
+<div class="hero-scene"><div class="cover-field" aria-hidden="true"></div><div class="reading cover-copy">
+<h1 id="roleTitle"><span>三份简历，</span><span>校准用人偏好</span></h1>
+<p class="cover-deck">在开始寻访前，让负责人用三份样板简历，说清 JD 里没写出的标准。</p>
+<div class="cover-actions"><button id="openTrial" type="button" class="solid">体验校准流程</button><a href="#delivery">看交付画像</a></div></div>
+<div class="folio-fan" role="group" aria-label="翻阅三份样板简历">
+  <button type="button" class="fan-paper" data-sample="0" aria-label="翻阅沈嘉言的简历"><small>参考简历　/　01</small><strong>沈嘉言</strong><span>企业智能应用</span><i></i><i></i><i></i></button>
+  <button type="button" class="fan-paper" data-sample="2" aria-label="翻阅周奕川的简历"><small>参考简历　/　03</small><strong>周奕川</strong><span>招聘 SaaS</span><i></i><i></i><i></i></button>
+  <button type="button" class="fan-paper" data-sample="1" aria-label="翻阅许致远的简历"><small>参考简历　/　02</small><strong>许致远</strong><span>企业 Agent 平台</span><i></i><i></i><i></i></button>
+</div></div>
+<figure class="sample-viewer" aria-label="三份样板的项目经历、判断与理由">
+  <div class="sheet-stage"><div class="sheet-frame"><div class="sheet-letterhead"><img src="xmatrix.svg" alt="xMatrix"><span>用人判断记录</span></div>
+  <div class="viewer-toolbar"><div class="viewer-names" id="coverChoices" role="group" aria-label="选择参考简历"></div><span id="coverPage">02 / 03</span></div>
+  <div id="coverReading" aria-live="polite" aria-atomic="true">
+    <article class="viewer-sheet" data-current="true">
+      <div class="viewer-evidence"><h2>许致远</h2><p class="viewer-role">企业 Agent 平台 · 高级后端工程师</p>
+      <p class="viewer-quote">开发工具调用、状态持久化与失败重放模块，产品已交付真实用户。服务拆分由架构负责人确定，上线与 SRE 协作完成。</p></div>
+      <div class="viewer-judgment"><span class="verdict-answer">可能合适</span>
+      <small>判断理由</small><p>要核实架构决策与运维的独立负责范围。</p></div>
+    </article>
+  </div></div></div>
+</figure>
+<div class="meta"><div><small>我的工作</small><span class="task-name">业务沟通</span> · <span class="task-name">样板实验</span> · <span class="task-name">交互走查</span></div><div><small>我的角色</small>产品体验设计师</div><div><small>研究场景</small>全栈 Engineer Lead 招聘</div><div><small>交付</small>用人偏好校准 · 已上线</div></div>
+
+</section>
+<section id="research" class="chapter">
+<div class="section-intro"><h2>看到简历，才说得清标准</h2><p>全栈工程师的 JD 里写着「有 AI Agent 方向的实际开发经验」。读到周奕川这份简历，负责人会怎么判断？</p></div>
+<figure class="evidence-track" aria-label="周奕川的简历与 CTO 的逐段批注">
+  <div class="proof-pin"><div class="proof-field">
+    <div class="folio-wrap"><article class="reading-document" aria-labelledby="folio-name">
+      <div class="folio-heading"><div><small>全栈工程师 · 模拟样板</small><h3 id="folio-name">周奕川</h3></div><span>参考简历</span></div>
+      <div class="folio-jd"><span>对照 JD</span><q>有 AI Agent 方向的实际开发经验</q></div>
+      <section class="folio-entry work-entry"><div class="folio-origin">工作项目 <span>／ Moka</span></div>
+        <h4>招聘顾问的 AI 检索与问答</h4><small>高级后端工程师 / 技术负责人</small>
+        <p>参与上线面向招聘顾问的 AI 检索与问答能力……支持<mark>约 300 名业务用户</mark>日常使用。</p></section>
+      <section class="folio-entry personal-entry"><div class="folio-origin">个人项目 <span>／ GitHub · Agent 开发</span></div>
+        <h4>开源工具调用实验</h4>
+        <p>基于 LangGraph 与公开 API 制作多步骤资料整理助手，包含<mark>工具调用、状态保存与失败重试</mark>；代码和演示部署在个人 GitHub 项目中。</p>
+        <aside class="folio-note"><span>CTO · 不合适</span><blockquote>“AI agent开发的<span class="keep-words">经验太浅了”</span></blockquote></aside>
+      </section>
+    </article></div>
+  </div></div>
+</figure>
+<div class="research-reading reading"><p>“这个经验需要是在职业的项目里面做到上线，有真实用户使用的”</p><small>用人负责人补充的标准</small></div>
+<details class="criteria-source"><summary>对照当时的 JD 和 CTO 手写标准</summary><p>JD 要求“有 AI Agent 方向的实际开发经验”。CTO 补充：“这个经验需要是在职业的项目里面做到上线，有真实用户使用的”。另外两条标准是独立负责后端架构、开发与部署运维，以及创业公司的工作经历。</p></details>
+</section>
+<section id="story" class="chapter">
+<div class="section-intro"><h2>判断前移</h2></div>
+<figure class="timing-study" data-phase="early">
+  <div class="timing-switch" role="group" aria-label="对比反馈发生的时机"><button type="button" data-phase="late" aria-pressed="false">原流程</button><button type="button" data-phase="early" aria-pressed="true">校准后</button></div>
+  <div class="timing-events"><div><span class="phase-early">读样板简历</span><span class="phase-late">发布岗位</span></div><div>开始寻访</div><div>首批简历递交</div></div>
+  <div class="note-travel"><blockquote><small>用人负责人 · 周奕川</small>“AI agent开发的经验太浅了”</blockquote></div>
+  <figcaption aria-live="polite">校准后，在寻访前就能拿到这句反馈。</figcaption>
+</figure>
+<div class="reading after-note"><p>把三份样板放在岗位发布之后，交付同事就能带着“Agent 是在哪个职业项目里做的？”这个问题开始找人。</p></div></section><section class="chapter"><div class="section-intro sub"><h2>三份样板，放在一起看</h2><p>同样写了 Agent，三份简历能证明的事情各不相同。</p></div>
+<div class="evidence-board evidence-atlas" id="sample-studies">
+<table class="proof-table"><caption>实验记录 · 全栈工程师</caption><thead><tr id="studyChoices"><th scope="col">简历证据</th></tr></thead><tbody id="proofRows"></tbody></table>
+<div id="studyBody" class="proof-reading" aria-live="polite"></div></div>
+</section>
+<section class="tour" id="tour"><div class="tour-heading"><h2>拿到三份样板简历后，怎么判断？</h2></div><div class="tour-captions">
+<article id="moment-criteria" class="standards-moment">
+  <div class="moment-copy"><small>用人负责人 · 写标准</small><h3>把「做过 Agent」<span class="keep-words">说具体。</span></h3><p>负责人在原 JD 的要求里，加上了项目场景和交付对象。</p></div>
+  <figure class="standard-change"><div class="old-standard"><small>JD 原文</small><p>有 AI Agent 方向的实际开发经验</p></div>
+    <button class="open-shot standard-focus" type="button" aria-haspopup="dialog" aria-label="放大标准编辑原图">
+      <span class="crop-window"><img class="detail-image" src="criteria-line.webp" width="985" height="139" alt="我的用人重点：在职业项目中亲自开发 Agent，并交付给真实用户使用。"><i class="ink-work" aria-hidden="true"></i><i class="ink-user" aria-hidden="true"></i></span>
+      <span class="compact-standard"><small>我的用人重点</small><span>在<mark>职业项目</mark>中亲自开发 Agent，并交付给<mark>真实用户</mark>使用。</span></span>
+      <img class="source-shot" hidden src="tour-criteria.jpg" alt="核心标准编辑界面，保留推荐方向、负责人改写的三条标准及确认入口。">
+    </button><figcaption><button type="button" class="original-link" aria-haspopup="dialog">查看完整界面</button></figcaption>
+  </figure>
+</article>
+<article id="moment-review" class="review-moment"><div class="moment-copy"><small>用人负责人 · 读样板</small><h3>有些简历，值得再问一句。</h3><p>许致远写清了工具调用和状态管理。谁做架构决策、谁负责上线后的运维，还要当面确认。</p></div>
+  <figure class="review-detail"><button class="open-shot" type="button" aria-haspopup="dialog" aria-label="放大许致远的完整样板判断界面">
+    <span class="review-composition"><img src="tour-review.jpg" alt="许致远的参考简历，负责人选择了可能合适。"><span class="review-excerpt"><small>判断理由</small><strong>要核实架构决策与运维的独立负责范围。</strong></span></span>
+    <span class="compact-review"><strong>许致远</strong><span>企业 Agent 平台 · 高级后端工程师</span><span>开发工具调用、状态持久化与失败重放模块，产品已交付真实用户。服务拆分由架构负责人确定，上线与 SRE 协作完成。</span><img src="review-options.webp" alt="判断为可能合适" width="448" height="87"><small>判断理由</small><span>要核实架构决策与运维的独立负责范围。</span></span>
+    <img class="source-shot" hidden src="tour-review.jpg" alt="许致远的完整参考简历界面，选择可能合适并写下了需要核实的事。">
+  </button><figcaption><button type="button" class="original-link" aria-haspopup="dialog">查看完整界面</button></figcaption></figure>
+</article>
+<article id="moment-handoff" class="handoff-moment"><div class="moment-copy"><small>交付同事 · 接记录</small><h3>接过理由，再找下一个人。</h3><p>三次判断和对应理由回到岗位对话。接手的同事能对照已确认的用人重点，接着补充要求。</p></div>
+  <figure class="conversation-shot"><button class="open-shot" type="button" aria-haspopup="dialog" aria-label="放大完整岗位对话"><img class="source-shot" src="tour-record.jpg" width="1152" height="1234" alt="完整岗位对话依次展示已确认的用人重点、沈嘉言、许致远与周奕川的判断和理由，以及底部可继续补充要求的输入框。"></button><figcaption><button type="button" class="original-link" aria-haspopup="dialog">放大岗位对话</button></figcaption></figure>
+</article>
+</div></section>
+<section id="design" class="chapter">
+<div class="section-intro"><div class="eyebrow">标准编辑</div><h2>从一个标签，到自己的标准。</h2><p>我让负责人直接改写 AI 建议，把「职业项目里上线」这样的限定留在标准里。</p></div>
+<div class="stage sage anatomy"><div class="product editor"><div class="apptop"><img src="agent.svg" alt="">xMatrix<span>全栈工程师</span></div><h3>你最看重哪些经历？</h3>
+<div class="control-layer"><div class="control-face"><div class="chips" id="chips" aria-label="推荐方向"></div></div><aside><strong>从建议起笔</strong><p>点一个方向，展开对应的完整要求。</p></aside></div>
+<div class="control-layer"><div class="control-face"><label for="criteria">我的用人重点</label><textarea id="criteria" rows="4" maxlength="1600"></textarea></div><aside><strong>留下原话</strong><p>「职业项目里上线」这样的限定，手写或改写后都能保留。</p></aside></div>
+<div class="control-layer"><div class="control-face controls"><span id="saved" role="status"></span><button id="save" class="solid">确认重点</button></div><aside><strong>在这里生效</strong><p>确认才写入岗位记录，点过建议仍然可以修改。</p></aside></div></div></div>
+<div class="section-intro sub after-figure"><h2>给「还不确定」留一个位置。</h2><p>职责边界模糊时，用户可以保留判断，把还想核实的事写下来。三份样板支持逐份阅读和改判。</p></div>
+
+<div class="stage sand annotated" id="review"><div class="product resume"><div class="pager"><span>参考简历</span><div><button id="prev" aria-label="上一份简历">‹</button><span id="pos"></span><button id="next" aria-label="下一份简历">›</button></div></div><div id="candidate"></div><div class="verdicts" id="verdicts" aria-label="我的判断"></div><label for="reason">判断理由</label><textarea id="reason" rows="2" maxlength="600" placeholder="你看重哪段经历，或还想了解什么？"></textarea><div class="controls"><span id="progress" role="status"></span><button id="record" class="solid">保存判断</button></div></div><aside class="review-receipt" aria-label="判断记录"><small id="receiptOrigin">CTO 实验记录</small><div class="receipt-head"><strong id="receiptName">许致远</strong><span id="receiptVerdict">可能合适</span></div><blockquote id="receiptReason">“不确定具体是执行还是端到端负责的。”</blockquote><span id="receiptStatus" role="status">留下一个待核实的问题</span></aside></div><div class="section-intro sub"><div class="eyebrow">原型走查</div><h2>判断结束，对话还能继续。</h2><p>在第三次判断后，我把结果放回消息流，让负责人能接着补一句。</p></div>
+<figure class="revision-board"><figcaption><strong>同一处底部操作区</strong><span>三份样板均已判断</span></figcaption><div class="revision-pair">
+<article><small>早期原型</small><div class="revision-window"><div class="apptop"><img src="agent.svg" alt="">岗位对话</div><p>三份参考简历已判断完毕。</p><div class="revision-focus"><div class="oldbar"><span>已判断 3/3</span><b>查看判断结果</b></div></div></div><div class="revision-note">结果栏替换了输入框，补充要求的入口消失。</div></article>
+<article><small>走查调整后</small><div class="revision-window"><div class="apptop"><img src="agent.svg" alt="">岗位对话</div><p>已记录。许致远的职责边界待核实。</p><div class="revision-focus"><div class="newbar"><span>＋</span> 补充用人要求… <b>↑</b></div></div></div><div class="revision-note">结果进入消息流，原位继续输入。</div></article></div></figure><div class="stage sky"><div class="product thread"><div class="apptop"><img src="agent.svg" alt="">xMatrix<span>岗位对话</span></div><h3>这次校准留下了什么？</h3><div id="summary"></div><div id="messages" aria-live="polite"></div><form id="noteForm"><input id="note" maxlength="400" aria-label="补充用人要求" placeholder="补充用人要求…"><button class="solid">发送</button></form></div></div></section>
+<section id="delivery" class="chapter role-destination"><div class="section-intro"><div class="eyebrow">交付同事如何用这份画像</div><h2>下一份简历，该往哪儿找？</h2><p>交付同事拿到「经验太浅」之后，需要知道下一份简历具体看哪里。我把三次判断整理成了下面的寻访依据。</p></div>
+<figure class="handoff-plate">
+  <figcaption><small>寻访画像 · 全栈工程师</small><h3>两项证据，<br>要出现在同一个<br><em>职业项目。</em></h3></figcaption>
+  <div class="handoff-document">
+    <div class="brief-head"><img src="xmatrix.svg" alt="xMatrix"><span>交付画像</span></div>
+    <h4>同一段项目经历</h4>
+    <div class="evidence-pair"><div><small>开发职责</small><strong>亲自开发 Agent 核心模块</strong></div><div><small>交付对象</small><strong>上线后有真实用户使用</strong></div></div>
+    <div class="brief-foot">另外核对后端架构与运维、创业团队经历。</div>
+  </div>
+</figure>
+<figure class="branch-study"><figcaption>交付同事读到下一份简历时</figcaption><div class="branch-pair">
+<div><small>像周奕川 · 证据分属两个项目</small><h4>分开核对</h4><p>约 300 名用户属于公司 RAG 产品。Agent 编排来自个人项目。</p></div>
+<div><small>像许致远 · 模块明确，职责待核实</small><h4>保留并追问</h4><p>“哪个架构决策由你拍板？上线后哪部分由你负责？”</p></div></div></figure></section>
+<section id="impact" class="chapter"><div class="section-intro"><div class="eyebrow">上线复盘</div><h2>总分之下，还有值得问的问题。</h2><p>我们复盘了这个岗位的 142 份历史评分。13 人的 Agent 开发单项达到 90 分，其中 7 人的总分低于当时 70 分的自动推送线。</p></div>
+<figure class="score"><div class="stat"><span>7</span> / 13</div><div class="chart"><div class="units" aria-hidden="true"></div><figcaption>Agent 单项 ≥90 分的人选中，<b>7 人低于总分推送线</b>，6 人达到推送线。</figcaption></div></figure>
+<figure class="score-plot"><figcaption><div><small>同一版 JD · 三份历史评分</small><h3>同一人，两个评分视角</h3></div><span><i></i>总匹配分 <i></i>Agent 开发单项</span></figcaption><div class="plot-ruler"><span>0</span><span>50</span><span>100 分</span></div>
+<div class="plot-row" style="--total:78.9%;--agent:92%"><b>建议复核 1</b><div><i><em>78.9</em></i><i><em>92</em></i></div></div><div class="plot-row" style="--total:59.4%;--agent:98%"><b>建议复核 2</b><div><i><em>59.4</em></i><i><em>98</em></i></div></div><div class="plot-row" style="--total:56.1%;--agent:95%"><b>建议复核 3</b><div><i><em>56.1</em></i><i><em>95</em></i></div></div>
+<p>第二位人选在上线产品中开发过运行时框架与多 Agent 能力。Agent 单项 98 分，必备项组分 40 分；主栈与创业背景的差距拉低了总分。</p></figure><div class="closing"><div class="eyebrow">设计回看</div><h3>哪些经历还需要核实？</h3><p>我把三条判断理由交给 Agent，寻访要求随之细化到本人承担的编排、工具调用和异常处理。团队也重新检查并调整了必备项评分。</p></div></section>
+<section class="validation" aria-labelledby="validationTitle"><div><small>下一轮验证 · 待开展</small><h2 id="validationTitle">换一批简历，画像还管用吗？</h2></div><div class="test-track"><p>同一批新简历 · 未参与实验的交付同事</p><div class="test-arms"><span>JD ＋ 原始反馈</span><span>JD ＋ 校准画像</span></div><strong>对照负责人的独立判断</strong><p>记录漏掉的人选，以及仍要向客户追问的标准。</p></div></section>
+<div class="closing-actions"><h2>亲自判断这三份简历</h2><div><button type="button" id="endTrial">开始校准</button><a href="#delivery">查看交付画像</a></div></div></main><dialog id="shotPreview" aria-label="产品界面大图"><div class="shot-tools"><strong></strong><button type="button">关闭</button></div><div class="shot-scroll"><img alt=""></div></dialog><dialog id="trial" aria-labelledby="trialTitle"><div class="trial-head"><div><small>xMatrix · 交互体验</small><h2 id="trialTitle">全栈工程师</h2></div><button id="closeTrial" aria-label="关闭体验">×</button></div><ol id="steps"><li>岗位确认</li><li>核心标准</li><li>判断样板</li><li>校准记录</li></ol><div id="trialPane"></div><div class="trial-foot"><button id="trialBack">上一步</button><span id="trialStatus" role="status"></span></div></dialog><footer><span>王科蓝 · 产品体验设计</span><a href="#top">回到开头</a></footer></body></html>

@@ -1,0 +1,38 @@
+
+#project-overview .overview-facts{margin-top:32px!important}
+#product-introduction{padding-top:32px;padding-bottom:56px}
+#design-premise{display:block}#design-premise .premise-copy{max-width:780px}
+.decision-comparison{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin:30px 0 36px}
+.decision-comparison>div{padding-top:17px;border-top:1px solid #ddded5}
+.decision-comparison>div:last-child{border-top-color:#7c8b62}
+.decision-comparison h3{font-size:15px;font-weight:550;margin:0 0 10px}
+.decision-comparison p{font-size:13px;line-height:1.85;color:#707267;margin:0}
+.supporting-study{margin-top:36px;border-top:1px solid #deded5;border-bottom:1px solid #deded5}
+.supporting-study>summary{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 0;font-size:14px;cursor:pointer;list-style:none;color:#515d45}
+.supporting-study>summary::-webkit-details-marker{display:none}
+.supporting-study[open]>summary span{transform:rotate(45deg)}
+.supporting-study .lifecycle-chapter,.supporting-study .team-chapter{margin:0;padding:28px 0 40px;width:100%;max-width:none}
+.supporting-study .lifecycle-intro h2,.supporting-study .team-heading h2{font-size:24px}
+.candidate-study .review-decision{display:block;margin-top:64px;padding-top:34px;border-top:1px solid #deded5}
+.candidate-study .review-decision h3{font-size:24px;margin:0 0 10px}
+.candidate-study .review-demo{margin:26px 0 32px}
+.review-paths,.review-changes{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin:24px 0}
+.review-paths h4,.review-changes h4{font-size:15px;margin:0 0 10px}
+.review-paths p,.review-changes p,.review-tradeoff{font-size:13px;line-height:1.9;color:#6c6e63}
+.review-tradeoff{max-width:850px}
+.delivery-evidence{max-width:1248px;margin:50px auto}
+.delivery-evidence #delivery-design{padding:10px 0 32px;margin:0}
+@media(max-width:1350px){.delivery-evidence{margin-inline:6.25%}}
+@media(max-width:700px){.decision-comparison{grid-template-columns:1fr;gap:18px}.review-paths,.review-changes{grid-template-columns:1fr;gap:18px}.candidate-study .review-decision h3{font-size:21px}}
+
+/* Put the chosen structure in the reading foreground, with alternatives beside it. */
+.decision-comparison{grid-template-columns:1fr 1fr 1.35fr;align-items:stretch;gap:24px}
+.decision-comparison>div:last-child{background:#eeefe8;border:0;border-radius:12px;padding:20px 24px}
+.decision-comparison>div:last-child h3{color:#35412e}
+.decision-comparison>div:last-child p{color:#555f4b}
+.outcome-boundary,.outcome-validation{margin-top:32px;padding-top:26px;border-top:1px solid #deded5}
+.outcome-body .outcome-boundary h3,.outcome-body .outcome-validation h3{font-size:18px;line-height:1.6;margin:0 0 12px}
+.outcome-body .outcome-boundary p,.outcome-body .outcome-validation p{font-size:14px;line-height:1.9;margin:0}
+.outcome-validation ul{padding-left:18px;margin:18px 0 0;color:#55534e;font-size:14px;line-height:1.9}
+.outcome-validation li{padding-left:6px;margin:10px 0}
+@media(max-width:800px){.decision-comparison{grid-template-columns:1fr;gap:18px}.decision-comparison>div:last-child{padding:20px}.outcome-boundary,.outcome-validation{margin-top:24px}}

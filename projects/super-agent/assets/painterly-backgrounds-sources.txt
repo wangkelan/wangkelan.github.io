@@ -1,0 +1,10 @@
+Sisley — Meadow (1875), oil on canvas. National Gallery of Art, 1970.17.83. Public domain image.
+https://www.nga.gov/artworks/52227-meadow
+Used for the job-task product stage.
+
+Pissarro — Landscape, Ile-de-France (1873), oil on canvas. National Gallery of Art, 2014.18.40. Public domain image.
+https://www.nga.gov/artworks/164950-landscape-ile-de-france
+Used for the legacy assessment stage.
+
+Monet — The Seine at Giverny (1897). Existing source file retained; used only for the handoff stage.
+Background-only CSS filters temper saturation; original downloads are unchanged.

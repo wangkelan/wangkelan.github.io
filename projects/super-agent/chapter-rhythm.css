@@ -1,0 +1,36 @@
+/* Reading rhythm: orientation, evidence, a decisive turn, then three chapters. */
+.project-overview .overview-facts{gap:32px;margin-top:48px!important}
+.project-overview .overview-facts>div{display:flex;flex-direction:column}
+.project-overview .overview-facts dt{font-size:19px;color:#30362d;margin:0 0 12px}
+.project-overview .overview-facts dd{font-size:14px;line-height:1.8;min-height:78px;max-width:none;margin-bottom:24px}
+.project-overview .overview-art{margin:0;border-radius:12px}
+#design-premise.problem-opening{max-width:none;width:100%;margin:80px 0 0;padding:88px max(6.25%,calc((100% - 1248px)/2));background:#ebe9e2;border:0}
+#design-premise .premise-copy{display:grid;grid-template-columns:1fr 1fr;gap:90px;max-width:none;align-items:center}
+#design-premise .premise-copy h2{font-size:clamp(30px,3vw,44px);line-height:1.5;letter-spacing:-1px;margin:0;color:#30362c}
+#design-premise .premise-copy p{font-size:15px;line-height:2;max-width:470px;margin:0}
+.design-turn{background:#30392e;color:#f5f3eb;padding:90px max(6.25%,calc((100% - 1248px)/2));margin:90px 0 0}
+.design-turn-inner{display:grid;grid-template-columns:1.15fr 1fr;gap:90px;align-items:center}
+.design-turn h2{font-size:clamp(32px,3.2vw,46px);font-weight:500;line-height:1.5;letter-spacing:-1px;margin:0 0 24px;color:#f5f3eb}
+.design-turn-copy>p{font-size:14px;line-height:2;color:#c3cbbb;margin:0}
+.design-sequence{display:grid;gap:0;list-style:none;margin:0;padding:0}
+.design-sequence li{padding:23px 0;border-top:1px solid #ffffff24}
+.design-sequence strong{font-size:19px;font-weight:500}
+.design-sequence p{font-size:13px;color:#bdc6b5;margin:6px 0 0}
+.design-chapter{scroll-margin-top:30px}
+#experience.design-chapter,#candidate-reading.design-chapter,#action-design.design-chapter{margin-top:0;padding-top:90px;padding-bottom:80px}
+.chapter-opening{display:flex;gap:25px;align-items:baseline;border-bottom:1px solid #d9ddd0;padding-bottom:24px;margin-bottom:38px}
+.chapter-opening>span{font:42px/1 Georgia,serif;color:#7c8b62}
+.chapter-opening h2{font-size:30px;line-height:1.5;font-weight:500;letter-spacing:-.5px;color:#30382e;margin:0}
+.design-chapter .task-story-heading,.design-chapter .candidate-editorial,.design-chapter>.chapter-heading{margin-bottom:32px}
+.design-chapter .task-story-heading h3,.design-chapter .candidate-editorial>h3,.design-chapter>.chapter-heading>h3{font-size:22px;line-height:1.6;font-weight:500;margin:0;max-width:550px;letter-spacing:0}
+#candidate-reading.design-chapter{border-top:1px solid #dfdfd7}
+#action-design.design-chapter{border-top:1px solid #dfdfd7}
+@media(max-width:800px){
+ .project-overview .overview-facts dd{min-height:0;margin-bottom:18px}
+ #design-premise.problem-opening{padding:52px 6.25%;margin-top:48px}
+ #design-premise .premise-copy,.design-turn-inner{grid-template-columns:1fr;gap:30px}
+ .design-turn{padding:56px 6.25%;margin-top:50px}.design-turn h2{font-size:32px}
+ #experience.design-chapter,#candidate-reading.design-chapter,#action-design.design-chapter{padding-top:52px;padding-bottom:44px}
+ .chapter-opening{gap:16px;margin-bottom:26px;padding-bottom:22px}.chapter-opening>span{font-size:32px}.chapter-opening h2{font-size:23px}
+ .design-chapter .task-story-heading h3,.design-chapter .candidate-editorial>h3,.design-chapter>.chapter-heading>h3{font-size:19px}
+}

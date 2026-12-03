@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Attachment 1 / hover remove control" opacity="0.79">
+<circle id="Surface halo / 2px" cx="14" cy="14" r="14" fill="#FAF9F5"/>
+<circle id="Remove button / 24px" cx="14" cy="14" r="12" fill="#51524D"/>
+<g id="Icon / close 11px">
+<path id="Vector" d="M11.25 11.25L14 14M14 14L16.75 16.75M14 14L16.75 11.25M14 14L11.25 16.75" stroke-width="1.8" stroke-linecap="round" stroke="#FAF9F5"/>
+</g>
+</g>
+</svg>

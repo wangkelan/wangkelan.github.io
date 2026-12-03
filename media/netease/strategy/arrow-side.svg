@@ -1,0 +1,10 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="84.8571" height="35.2638" viewBox="0 0 84.8571 35.2638" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path id="Polygon 4" d="M40.6404 0.591134C41.7022 -0.197045 43.1549 -0.197044 44.2167 0.591135L83.6394 29.8549C85.9604 31.5778 84.7418 35.2638 81.8513 35.2638H3.0058C0.115245 35.2638 -1.1033 31.5778 1.21768 29.8549L40.6404 0.591134Z" fill="url(#paint0_linear_0_14)"/>
+<defs>
+<linearGradient id="paint0_linear_0_14" x1="42.4285" y1="47.2638" x2="42.4285" y2="-0.736199" gradientUnits="userSpaceOnUse">
+<stop stop-color="#CADDF4" stop-opacity="0"/>
+<stop offset="0.326923" stop-color="#B6C3F0" stop-opacity="0"/>
+<stop offset="1" stop-color="#8B8CE7"/>
+</linearGradient>
+</defs>
+</svg>

@@ -1,0 +1,44 @@
+/* Chapter navigation is a single compact group, not six distributed headings. */
+.case-reading-index{justify-content:flex-start;gap:8px;padding:18px 0;flex-wrap:wrap;border-bottom:1px solid #e6e4de}
+.case-reading-index a{padding:7px 12px;font-size:12px;line-height:20px;border-radius:7px;color:#77786e;transition:background .18s,color .18s}
+.case-reading-index a:hover,.case-reading-index a:focus-visible{background:#eeede7;color:#30382b}
+.project-overview{padding-top:56px}
+.overview-intro{grid-template-columns:1.1fr 1fr;gap:72px;align-items:start}
+.overview-intro h2{font-size:27px;line-height:1.6}
+.overview-intro>p{max-width:490px;font-size:14px;line-height:1.9}
+.opening-motion{margin:32px 0 0}
+.om-stage{height:460px;border-radius:16px;background:#e9e7e1}
+.om-job{inset:24px 5%;padding:24px 28px;border-radius:12px;background:#f8f7f3}
+.om-job nav{padding:14px 0 18px}
+.om-person{top:90px;border-radius:12px;box-shadow:0 4px 14px -10px #30382c30}
+.om-question{top:340px}
+.om-decision,.om-arrangement{left:54%;width:35%;top:112px;border-radius:12px;padding:24px}
+.opening-motion[data-beat="3"] .om-person{transform:translate(-75%,60px)}
+.opening-motion[data-beat="3"] .om-arrangement{transform:translateY(38px);padding:20px 0}
+.om-record{left:54%;bottom:54px;gap:20px}
+.opening-motion figcaption{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0 0}
+.om-caption{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.om-timeline{display:flex;gap:4px;flex-wrap:wrap}
+.om-timeline button{padding:7px 12px;border-radius:6px;color:#818176;font-size:12px;line-height:20px}
+.om-timeline button[aria-current=true]{background:#e9eddf;color:#4e603d;font-weight:500}
+.om-timeline button:hover{background:#efeee8;color:#3e4935}
+.om-controls{gap:6px;flex-shrink:0}
+.om-controls button{padding:7px 9px;font-size:12px}
+.project-overview .overview-facts{margin-top:56px!important;gap:24px}
+.project-overview .overview-art{border-radius:12px;margin-bottom:17px}
+.project-overview .overview-facts dt{font-size:15px}
+.project-overview .overview-facts dd{font-size:13px;line-height:1.85;max-width:340px}
+@media(max-width:800px){
+ .case-reading-index{gap:3px;padding:12px 0}.case-reading-index a{padding:6px 8px;font-size:11px}
+ .project-overview{padding-top:36px}.overview-intro{grid-template-columns:1fr;gap:16px}.overview-intro h2{font-size:23px}
+}
+@media(max-width:900px){
+ .om-stage{height:600px}.om-job{inset:18px 5%;padding:20px}
+ .om-person{top:35px;width:270px;left:calc(50% - 135px);padding:20px}.opening-motion[data-beat="1"] .om-person,.opening-motion[data-beat="2"] .om-person{transform:none}.opening-motion[data-beat="3"] .om-facts{display:none}.om-question{top:310px}
+ .om-decision,.om-arrangement{left:9%;width:82%;top:325px;padding:20px}
+ .opening-motion[data-beat="3"] .om-person{transform:translateY(100px)}
+ .opening-motion[data-beat="3"] .om-arrangement{transform:translateY(32px);padding:15px 0}
+ .om-record{display:none}.om-time{padding-top:10px}.om-arrangement p{font-size:14px}
+ .opening-motion figcaption{gap:8px;align-items:center}.om-timeline{gap:0}.om-timeline button{padding:7px;font-size:10px}.om-controls{gap:0}.om-controls button{padding:7px 5px;font-size:10px}
+ .project-overview .overview-facts{margin-top:40px!important}
+}

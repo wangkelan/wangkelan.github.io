@@ -1,0 +1,120 @@
+/* Problem/background chapter only. The confirmed overview stays untouched. */
+#design-premise.problem-opening{padding-block:80px;background:#f1f0eb}
+#design-premise .premise-copy{align-items:start;grid-template-columns:1fr 1fr;gap:96px}
+#design-premise h2{max-width:16em}
+main>.legacy-section.investigation{padding-top:88px}
+#legacy-title.content-legacy>.reading-heading{display:grid;grid-template-columns:1fr 1fr;column-gap:96px;row-gap:16px;margin:0 0 52px}
+#legacy-title.content-legacy>.reading-heading .legacy-section-name{grid-column:1/-1;margin:0;font-size:14px}
+#legacy-title.content-legacy>.reading-heading h2{margin:0;font-size:36px!important;line-height:1.4!important;max-width:18em}
+#legacy-title.content-legacy>.reading-heading .content-lead{margin:4px 0 0;max-width:32em;font-size:17px;line-height:1.85}
+#legacy-title.content-legacy .legacy-story-layout{grid-template-columns:repeat(12,minmax(0,1fr));gap:32px}
+#legacy-title.content-legacy .legacy-editorial{grid-column:1/4;padding:28px 20px 0 0}
+#legacy-title.content-legacy .reading-workbench{grid-column:4/13}
+#legacy-title.content-legacy .legacy-story-notes{margin:0;padding:0;height:auto;min-height:0}
+#legacy-title.content-legacy .legacy-story-note{padding:18px 0!important;border-top:1px solid #e3e2dc}
+#legacy-title.content-legacy .legacy-story-note button{font-size:17px;line-height:1.6}
+#legacy-title.content-legacy .legacy-story-note .legacy-note-body p{font-size:14px;line-height:1.85;max-width:22em}
+#legacy-title.content-legacy .legacy-editorial .legacy-story-notes{height:auto;gap:0}
+#legacy-title.content-legacy .legacy-editorial .legacy-story-note h3{font-size:17px!important}
+#legacy-title.content-legacy .legacy-editorial .legacy-note-body p{font-size:14px!important;line-height:1.85!important}
+#legacy-title.content-legacy .legacy-scene .person-featured .person-score strong{font-size:30px!important;font-weight:500!important}
+#legacy-title.content-legacy .legacy-scene .person-featured .person-main strong{font-size:22px!important}
+#handoff-design .handoff-talent .handoff-person:nth-child(3){background:#e9ede5;border-radius:4px}
+#legacy-title.content-legacy .legacy-scroll-track{height:auto!important}
+#legacy-title.content-legacy .legacy-sticky-stage{position:static;top:auto}
+#legacy-title.content-legacy .reading-canvas{height:610px!important;overflow:hidden}
+#legacy-title.content-legacy .legacy-scene{inset:0;transform-origin:center;box-shadow:none}
+#legacy-title.content-legacy .legacy-body{padding:32px}
+#legacy-title.content-legacy .legacy-top>strong{font-size:24px}
+#legacy-title.content-legacy .legacy-person{padding:23px 18px}
+#legacy-title.content-legacy .person-featured .person-score strong{font-size:30px;font-weight:500}
+#legacy-title.content-legacy .person-featured .person-main strong{font-size:22px}
+#legacy-title.content-legacy .legacy-scene[data-scene='1']{inset:0 0 0 36px}
+#legacy-title.content-legacy .legacy-scene[data-scene='2'] .legacy-context{inset:0 0 0 0;border:1px solid #e2dfd8;border-radius:10px}
+#legacy-title.content-legacy .legacy-scene .layer-ask{inset:30px 0 0 32%!important;border:1px solid #deddd5!important;border-radius:10px!important;background:#faf9f6;box-shadow:-12px 0 32px #282d2708!important}
+#legacy-title.content-legacy .reading-caption{padding-top:16px}
+#legacy-title.content-legacy{margin-bottom:96px!important}
+/* Product sharing and the client's reply form one asymmetric scene. */
+#handoff-design.handoff-static{width:100%;max-width:none;margin:0;padding:0 0 72px;border:0}
+#handoff-design .handoff-pin .handoff-heading{grid-template-columns:1fr 1fr;gap:96px;align-items:start;margin-bottom:64px}
+#handoff-design .handoff-heading h2{max-width:18em;font-size:34px!important;line-height:1.45!important}
+#handoff-design .handoff-pin .handoff-heading>p{font-size:17px;line-height:1.85;margin:0}
+#handoff-design .handoff-pin .handoff-evidence{display:block}
+#handoff-design .handoff-observation{margin:0 0 88px}
+#handoff-design .handoff-observation:last-child{margin-bottom:0}
+#handoff-design .handoff-observation>h3{font-size:24px!important;margin:0 0 16px}
+#handoff-design .handoff-observation>p{font-size:16px;max-width:44em;line-height:1.85;margin:0 0 36px}
+#handoff-design .handoff-evidence-pair{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px;align-items:start}
+#handoff-design .handoff-pin .process-preview{height:auto;min-height:0;display:block;overflow:visible}
+#handoff-design .handoff-pin .process-preview>div{height:auto;min-height:0;width:100%;max-width:none;transform:none!important;box-shadow:none}
+#handoff-design .process-sheet-0{padding-top:0}
+#handoff-design .process-sheet-1{padding-top:96px}
+#handoff-design .handoff-pin .handoff-talent .handoff-person{padding:20px 0}
+#handoff-design .handoff-person:first-of-type{background:#e9ede5}
+#handoff-design .handoff-pin .handoff-window-head{padding:20px 24px}
+#handoff-design .handoff-pin .handoff-product-body{padding:20px 24px}
+#handoff-design .wx-link{border-left:3px solid #7c8b62;background:#faf9f6}
+#handoff-design .wx-thread{padding:24px;min-height:300px}
+#handoff-design .wx-message p{font-size:14px!important;line-height:1.8!important}
+#handoff-design .wx-link strong{font-size:15px}
+#handoff-design .wx-compose{height:64px}
+#handoff-design .handoff-observation:nth-child(2) .handoff-evidence-pair{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+#handoff-design .process-sheet-3{padding-top:88px}
+#handoff-design .handoff-pin .handoff-coordination{grid-template-columns:1fr 1fr;gap:28px;padding:24px;align-items:start}
+#handoff-design .handoff-connecting{display:none}
+#handoff-design .handoff-pin .handoff-contact{padding:0}
+#handoff-design .handoff-pin .handoff-schedule{padding:0 0 0 24px;border:0;border-left:1px solid #deddd5;border-radius:0;background:none}
+#handoff-design .handoff-coordination p{font-size:14px;line-height:1.8}
+#handoff-design .handoff-facts{font-size:14px}
+#handoff-design .handoff-state{font-size:14px}
+/* Quiet closing: three existing questions, one reading column. */
+main>.problem-synthesis{display:grid;grid-template-columns:4fr 8fr;gap:72px;padding:56px 0 88px;border-top:1px solid #deddd5}
+main>.problem-synthesis h2{text-align:left;font-size:28px!important;line-height:1.5!important;margin:0;max-width:13em}
+main>.problem-synthesis dl{display:block;margin:0}
+main>.problem-synthesis dl>div{display:block;padding:24px 0;border-top:1px solid #deddd5}
+main>.problem-synthesis dl>div:first-child{padding-top:0;border:0}
+main>.problem-synthesis dt{font-size:20px;font-weight:500;position:relative;padding-left:40px;line-height:1.65}
+main>.problem-synthesis .problem-number{position:absolute;left:0;top:6px;margin:0}
+main>.problem-synthesis dd{font-size:16px;line-height:1.85;margin:12px 0 0 40px}
+main>.design-question{height:auto!important;min-height:640px!important;padding:88px 32px!important}
+main>.design-question .design-question-copy{opacity:1!important;transform:none!important}
+main>.design-question h2{font-size:clamp(40px,3.2vw,52px)!important;line-height:1.4!important}
+main>.design-question .design-question-art{width:520px;max-width:85%;height:auto;margin-top:38px}
+@media(max-width:900px){
+ #design-premise .premise-copy,#legacy-title.content-legacy>.reading-heading,#handoff-design .handoff-pin .handoff-heading{grid-template-columns:1fr;gap:20px}
+ #legacy-title.content-legacy>.reading-heading h2{font-size:30px!important}
+ #legacy-title.content-legacy .legacy-scroll-track{height:auto!important}
+ #legacy-title.content-legacy .legacy-sticky-stage{position:static}
+ #legacy-title.content-legacy .legacy-story-layout{grid-template-columns:1fr}
+ #legacy-title.content-legacy .legacy-editorial{grid-column:1;grid-row:1;padding:0}
+ #legacy-title.content-legacy .reading-workbench{grid-column:1;grid-row:2}
+ #legacy-title.content-legacy .legacy-story-notes{min-height:0}
+ #legacy-title.content-legacy .legacy-story-note{min-height:0}
+ #legacy-title.content-legacy .reading-canvas{height:600px!important}
+ #legacy-title.content-legacy .legacy-body{padding:16px}
+ #legacy-title.content-legacy .legacy-scene[data-scene='1']{inset:0}
+ #legacy-title.content-legacy .legacy-scene .layer-ask{inset:0!important}
+ #handoff-design .handoff-evidence-pair,#handoff-design .handoff-observation:nth-child(2) .handoff-evidence-pair{grid-template-columns:1fr;gap:24px}
+ #handoff-design .process-sheet-1,#handoff-design .process-sheet-3{padding-top:0}
+ #handoff-design .handoff-pin .handoff-heading{margin-bottom:40px}
+ #handoff-design .handoff-observation{margin-bottom:64px}
+ main>.problem-synthesis{grid-template-columns:1fr;gap:32px;padding-block:40px 64px}
+ main>.problem-synthesis h2{max-width:24em}
+}
+@media(max-width:600px){
+ #design-premise.problem-opening{padding-block:56px}
+ main>.legacy-section.investigation{padding-top:56px}
+ #legacy-title.content-legacy .legacy-person{padding:20px 8px}
+ #legacy-title.content-legacy .person-featured .person-score strong{font-size:24px}
+ #legacy-title.content-legacy .person-featured .person-main strong{font-size:18px}
+ #handoff-design .handoff-heading h2{font-size:28px!important}
+ #handoff-design .handoff-pin .handoff-window-head,#handoff-design .handoff-pin .handoff-product-body{padding:16px}
+ #handoff-design .handoff-pin .handoff-coordination{gap:16px;padding:16px;grid-template-columns:1fr}
+ #handoff-design .handoff-pin .handoff-schedule{padding:16px 0 0;border-left:0;border-top:1px solid #deddd5}
+ #handoff-design .wx-thread{padding:16px}
+ main>.problem-synthesis h2{font-size:26px!important}
+ main>.design-question{min-height:480px!important;padding:64px 24px!important}
+ main>.design-question h2{font-size:28px!important}
+ main>.design-question .design-question-art{width:360px;max-width:100%;margin-top:32px}
+}
+

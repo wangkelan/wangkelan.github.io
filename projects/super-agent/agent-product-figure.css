@@ -1,0 +1,81 @@
+/* Keep the interaction in the original Agent workspace rather than three diagram cards. */
+#experience .agent-product-figure{padding:0!important;background:transparent!important;overflow:visible}
+#experience .agent-product-figure .task-demo{height:680px;grid-template-columns:236px minmax(0,1fr);background:#f5f5f0;border:1px solid #282d2710;border-radius:16px;box-shadow:0 3px 8px #282d2704,0 20px 50px #282d2710}
+#experience .agent-product-figure .task-demo aside{padding:28px 18px;background:#f0f1e9;border-right:1px solid #282d2709}
+#experience .agent-product-figure .task-demo-brand{margin:0 10px 28px}
+#experience .agent-product-figure .task-demo-brand img{width:126px;height:auto}
+#experience .agent-product-figure :is(.task-demo-nav,.task-demo-other,.task-demo-recent,.task-demo-job){font-size:13px;padding:10px}
+#experience .agent-product-figure .task-demo-group{font-size:12px}
+#experience .agent-product-figure .task-demo-job{padding-block:0}
+#experience .agent-product-figure .task-demo:not([data-phase="0"]) .task-demo-job{padding:10px;height:42px}
+#experience .agent-product-figure .task-demo-header{height:66px;padding:0 32px;margin:0;max-width:none;width:auto;background:#f7f7f3;border-bottom:1px solid #282d2709}
+#experience .agent-product-figure .task-demo-title{font-size:14px}
+#experience .agent-product-figure .task-demo-thread{padding:28px 40px;overflow:auto}
+#experience .agent-product-figure .task-demo-bubble{font-size:15px;max-width:510px;padding:14px 18px;background:#e4e9db;color:#282d27;border-radius:12px;margin-bottom:28px}
+#experience .agent-product-figure .task-demo-agent{font-size:14px;gap:10px;transform:none;margin-bottom:12px}
+#experience .agent-product-figure .task-demo-agent img{width:28px;height:28px}
+#experience .agent-product-figure .task-demo-response{font-size:14px;margin:0 0 20px 38px}
+#experience .agent-product-figure .task-demo-jd{min-height:0!important;padding:24px!important;margin:0 0 0 38px!important;background:#fff;border:1px solid #282d2708;border-radius:12px;box-shadow:0 2px 6px #282d2704}
+#experience .agent-product-figure .task-demo-jd[hidden],#experience .agent-product-figure .task-demo-result[hidden]{display:none!important}
+#experience .agent-product-figure .task-demo-jd h4{font-size:22px;margin:16px 0 8px}
+#experience .agent-product-figure .task-demo-jd>p{font-size:13px}
+#experience .agent-product-figure .task-demo-jd-body{font-size:14px;margin:20px 0;line-height:1.8;display:block}
+#experience .agent-product-figure .task-demo-jd-footer{font-size:12px}
+#experience .agent-product-figure .task-demo-publish{font-size:13px;padding:10px 16px}
+#experience .agent-product-figure .task-demo-composer{margin:14px 40px 26px;min-height:52px;background:#fff;font-size:13px;border-color:#282d2710;box-shadow:0 4px 14px #282d2706}
+#experience .agent-product-figure .task-demo-result{position:relative;inset:auto;opacity:1;transform:none;pointer-events:auto;margin-left:38px}
+#experience .agent-product-figure[data-step="3"] :is(.task-demo-bubble,.task-demo-response){display:none}
+#experience .agent-product-figure .task-result-intro{font-size:14px}
+#experience .agent-product-figure .task-demo-result .task-person{background:#fff;padding:22px;border-radius:12px;border-color:#282d270a}
+#experience .agent-product-figure .task-demo-result .task-person-head strong{font-size:20px}
+#experience .agent-product-figure .task-demo-result .task-person p{font-size:13px;line-height:1.7}
+#experience .agent-product-figure .task-demo-result .task-person span{font-size:12px}
+#experience .agent-product-figure .task-match b{font-size:30px}
+#experience .agent-product-figure .task-demo-result .task-team-message{display:flex;margin-top:18px}
+#experience .agent-product-figure .task-team-message p{font-size:13px}
+#experience .agent-product-figure .structure-footer{padding:24px 0 0;background:transparent}
+@media(max-width:800px){
+ #experience .agent-product-figure .task-demo{grid-template-columns:145px minmax(0,1fr);height:650px}
+ #experience .agent-product-figure .task-demo aside{padding:20px 8px}
+ #experience .agent-product-figure .task-demo-brand img{width:105px}
+ #experience .agent-product-figure .task-demo-thread{padding:22px}
+ #experience .agent-product-figure .task-demo-jd{margin-left:0!important}
+ #experience .agent-product-figure .task-demo-result{margin-left:0}
+}
+@media(max-width:550px){
+ #experience .agent-product-figure .task-demo{grid-template-columns:1fr;height:710px}
+ #experience .agent-product-figure .task-demo aside{display:none}
+ #experience .agent-product-figure .task-demo-header{padding:0 18px;height:58px}
+ #experience .agent-product-figure .task-demo-title{font-size:12px}
+ #experience .agent-product-figure .task-demo-header:before{content:'';display:block;width:72px;height:16px;flex-shrink:0;background:url('product/assets/imgGroup1.svg') center/contain no-repeat}
+ #experience .agent-product-figure .task-demo-thread{padding:20px 16px}
+ #experience .agent-product-figure .task-demo-jd{padding:18px!important}
+ #experience .agent-product-figure .task-demo-bubble{font-size:14px}
+ #experience .agent-product-figure .task-demo-response{margin-left:0;font-size:13px}
+ #experience .agent-product-figure .task-demo-composer{margin:10px 16px 18px;font-size:11px}
+ #experience .agent-product-figure .task-demo-result .task-person{padding:16px}
+}
+
+#experience .agent-product-figure .task-demo-jd{height:auto!important;max-width:760px}
+#experience .agent-product-figure .task-demo-jd-footer{margin-top:20px}
+#experience .agent-product-figure .task-demo-main,#experience .agent-product-figure .task-demo-thread{min-height:0}
+#experience .agent-product-figure .task-demo-composer{flex-shrink:0}
+#experience .agent-product-figure:before{display:none}
+
+#experience .agent-product-figure .task-demo{position:relative}
+#experience .agent-demo-pointer{position:absolute;left:0;top:0;z-index:20;width:25px;height:29px;pointer-events:none;opacity:0;transition:opacity .16s}
+#experience .agent-demo-pointer.is-visible{opacity:1}
+#experience .agent-demo-pointer>svg{width:25px;height:29px;filter:drop-shadow(0 2px 2px #282d2720)}
+#experience .agent-demo-pointer>span{position:absolute;top:29px;left:20px;white-space:nowrap;background:var(--vf-brand,#7C8B62);color:#fff;border:1px solid #ffffff80;border-radius:5px 12px 12px 12px;padding:6px 10px;font-size:11px;line-height:1.2;box-shadow:0 3px 10px #282d2715}
+#experience .agent-demo-pointer.label-left>span{left:auto;right:8px}
+#experience .agent-demo-pointer>i{position:absolute;left:-12px;top:-12px;width:30px;height:30px;border:2px solid #7c8b62;border-radius:50%;opacity:0}
+#experience .agent-demo-pointer.is-clicking>i{animation:agent-pointer-press .3s ease-out both}
+@keyframes agent-pointer-press{from{opacity:.7;transform:scale(.3)}to{opacity:0;transform:scale(1.5)}}
+@media(prefers-reduced-motion:reduce){#experience .agent-demo-pointer{display:none}}
+/* A single landscape surrounds the product; the step controls stay on the page. */
+#experience .agent-product-figure .agent-landscape-stage{padding:44px clamp(24px,4vw,64px);border-radius:14px;background:#a7aaa0 url('assets/sisley-meadow.jpg') center 62%/cover no-repeat;overflow:hidden}
+#experience .agent-product-figure .agent-landscape-stage .task-demo{border-color:#ffffff65;border-radius:12px;box-shadow:0 4px 12px #282d2710,0 24px 56px -18px #22271f55}
+@media(max-width:800px){#experience .agent-product-figure .agent-landscape-stage{padding:28px 22px}}
+@media(max-width:550px){#experience .agent-product-figure .agent-landscape-stage{padding:22px 12px;border-radius:10px}#experience .agent-product-figure .agent-landscape-stage .task-demo{border-radius:9px}}
+#experience .agent-product-figure .agent-landscape-stage{position:relative;isolation:isolate;background:#a7aaa0}
+#experience .agent-product-figure .agent-landscape-stage::before{content:"";position:absolute;inset:-3%;z-index:-1;background:url('assets/sisley-meadow.jpg') center 76%/cover no-repeat;filter:saturate(.42) sepia(.16) brightness(1.06);pointer-events:none}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360"><rect width="480" height="360" fill="#e1e4e5"/><g font-family="Microsoft YaHei,PingFang SC,sans-serif" fill="#292b28">
+
+<text x="38" y="53" font-size="13" fill="#6b7275">把分散的工作，组织成产品结构</text>
+<rect x="38" y="81" width="170" height="52" rx="12" fill="#f8f8f5"/><text x="61" y="113" font-size="17">讨论用人需求</text>
+<path d="M123 145v28h114v25" stroke="#8aa0a7" fill="none" stroke-width="1.5"/>
+<text x="257" y="174" font-size="12" fill="#6b7275">确认发布</text>
+<rect x="38" y="198" width="404" height="162" rx="15" fill="#f8f8f5"/>
+<rect x="38" y="198" width="404" height="49" rx="15" fill="#7c8b62"/><path d="M38 230h404v17H38" fill="#7c8b62"/>
+<text x="62" y="229" font-size="18" fill="#fff">AI 全栈工程师</text>
+<path d="M172 266v69m137-69v69" stroke="#e0e5db"/>
+<text x="63" y="287" font-size="15">岗位需求</text><text x="195" y="287" font-size="15">候选人</text><text x="333" y="287" font-size="15">沟通安排</text>
+<text x="63" y="316" font-size="12" fill="#747970">共同的依据</text><text x="195" y="316" font-size="12" fill="#747970">团队的判断</text><text x="333" y="316" font-size="12" fill="#747970">持续的进展</text></g></svg>

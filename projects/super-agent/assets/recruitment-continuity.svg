@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 260" fill="none">
+<!-- A conversation becomes a shared, continuing piece of work. -->
+<path d="M72 98C144 55 225 109 292 68S419 88 492 43 575 30 620 34" stroke="#7C8B62" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 8"/>
+<g transform="translate(-32 12) rotate(-5 156 160)"><rect x="74" y="115" width="164" height="101" rx="10" fill="#c9bcb0"/><rect x="96" y="96" width="164" height="101" rx="10" fill="#f5f2ea"/><path d="M120 121h87m-87 13h62m-62 13h74" stroke="#454b40" stroke-width="2.2" stroke-linecap="round"/><path d="M218 166c0 8-8 14-19 14h-8l-9 8 2-11c-6-3-9-7-9-12 0-8 9-14 21-14s22 6 22 15Z" stroke="#454b40" stroke-width="2" stroke-linejoin="round"/></g>
+<g transform="translate(32 4) rotate(3 322 124)"><rect x="258" y="72" width="133" height="116" rx="10" fill="#d1d0d3"/><rect x="301" y="104" width="43" height="43" rx="9" stroke="#454b40" stroke-width="2.2"/><path d="m312 125 8 8 14-17" stroke="#454b40" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(100 0) rotate(-4 453 104)"><rect x="390" y="52" width="132" height="104" rx="10" fill="#d3d8c5"/><path d="M421 128c1-16 9-25 22-25s22 9 23 25m-12-40c0 8-5 13-11 13s-11-5-11-13 5-12 11-12 11 4 11 12Zm13 15c12 0 19 8 21 21m-7-39c0 7-4 11-10 11s-10-4-10-11 4-11 10-11 10 4 10 11Z" stroke="#454b40" stroke-width="2.1" stroke-linecap="round"/></g>
+<circle cx="72" cy="98" r="8" fill="#7C8B62"/><circle cx="292" cy="68" r="5" fill="#929d80"/><circle cx="492" cy="43" r="5" fill="#929d80"/>
+</svg>

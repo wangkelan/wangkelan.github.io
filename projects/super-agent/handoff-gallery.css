@@ -1,0 +1,209 @@
+.handoff-story .journey[hidden]{display:none}
+
+.handoff-heading{max-width:none;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.handoff-heading>p{margin:0;font-size:15px;line-height:1.9;max-width:470px}
+.handoff-canvas{margin-top:35px}
+.handoff-canvas .process-preview{height:440px;padding:30px 48px;background:#f4f5f0}
+.handoff-canvas .process-sheet{flex-basis:min(67vw,800px)}
+.handoff-canvas .process-sheet-1{flex-basis:min(60vw,700px)}
+.handoff-canvas .process-sheet-2{flex-basis:min(75vw,900px)}
+.handoff-canvas .process-sheet-3{flex-basis:min(62vw,740px)}
+.handoff-canvas .process-sheet-1 .process-preview{background:#f0f3ed}.handoff-canvas .process-sheet-2 .process-preview{background:#edf2f5}.handoff-canvas .process-sheet-3 .process-preview{background:#f5f3eb}
+.handoff-canvas .process-sheet-copy{display:block;padding-top:18px}
+.handoff-canvas .process-sheet-copy h3{font-size:18px;font-weight:500;margin:0 0 10px;color:#293025}
+.handoff-canvas .process-sheet-copy p{font-size:13px;line-height:1.9;max-width:640px;color:#6b7263;margin:0;min-height:50px}
+.handoff-product,.handoff-chat{background:#fff;border:1px solid #dce2d4;border-radius:11px;box-shadow:0 2px 3px #29351f05,0 15px 28px -23px #29351f35;width:100%;max-width:570px;justify-self:center;overflow:hidden}
+.handoff-window-head{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid #e7ebdf;font-size:13px;background:#fafbf7}.handoff-window-head strong{font-weight:500}.handoff-window-head span{font-size:10px;color:#7f8775}
+.handoff-product-body{padding:18px 22px}.handoff-list-label{display:flex;justify-content:space-between;font-size:10px;color:#89917f;margin-bottom:9px}
+.handoff-person{display:flex;align-items:center;gap:12px;padding:14px 0;border-bottom:1px solid #edf0e7;font-size:13px}.handoff-person i,.handoff-record i{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#eaf0df;color:#7c8b62;flex:none}.handoff-person svg,.handoff-record svg{width:20px;height:20px}.handoff-person strong{font-weight:500}.handoff-person small{display:block;font-size:10px;color:#828a78;margin-top:5px}.handoff-person b{margin-left:auto;font:20px TaskAldrich,sans-serif;color:#7c8b62}
+.handoff-share{font-size:11px;display:flex;align-items:center;justify-content:space-between;margin-top:16px;color:#677b50}.handoff-share svg{width:18px;height:18px}
+.handoff-chat{max-width:490px;background:#f4f5f1}.handoff-chat-body{padding:20px}.handoff-message{display:flex;align-items:flex-start;gap:10px;font-size:12px;margin-bottom:18px}.handoff-message:last-child{margin:0}.handoff-message>i{width:28px;height:28px;display:grid;place-items:center;background:#e0e6d6;border-radius:7px;flex:none;color:#758265}.handoff-message svg{width:18px;height:18px}.handoff-message small{font-size:9px;color:#8a9082;display:block;margin-bottom:5px}.handoff-message p{font-size:11px!important;line-height:1.7!important;padding:10px 12px;margin:0!important;background:#fff;border-radius:0 8px 8px;color:#4e5845}.handoff-shared-person{padding:13px;background:white;border:1px solid #e3e8da;border-radius:7px;margin-top:7px}.handoff-shared-person strong{font-size:13px;font-weight:500}.handoff-shared-person span{display:block;font-size:10px;color:#7d8771;margin:6px 0}.handoff-shared-person em{display:block;font-style:normal;font-size:9px;color:#98a08f;border-top:1px solid #edf0e6;padding-top:8px}.is-customer{justify-content:flex-end}.is-customer>div{max-width:80%}.is-customer p{background:#e0ebcf;border-radius:8px 0 8px 8px}.is-customer small{text-align:right}
+.handoff-coordination{display:grid;grid-template-columns:1fr 46px 1fr;align-items:center;width:100%;gap:8px}.handoff-contact,.handoff-schedule{background:#fff;padding:25px;border:1px solid #dce3e5;border-radius:9px;box-shadow:0 12px 20px -20px #2b465345;font-size:13px}.handoff-coordination strong{font-weight:500}.handoff-coordination p{font-size:12px;line-height:1.85;color:#65757d;margin:22px 0}.handoff-contact>div{padding:12px;background:#eaf0e1;border-radius:7px;font-size:12px;color:#5a6b48;margin:22px 0}.handoff-contact small{font-size:10px;color:#88937d}.handoff-connecting svg{width:32px;height:24px;color:#9caeb5}.handoff-time{background:#f0f5f8;border-radius:8px;padding:17px;display:flex;flex-direction:column;gap:7px;color:#5e7c8c}.handoff-time span,.handoff-time small{font-size:11px}.handoff-time b{font-size:27px;font-weight:500}
+.handoff-record{display:flex;gap:12px;align-items:center;padding:8px 0 20px;font-size:15px}.handoff-record strong{font-weight:500}.handoff-record span{display:block;font-size:11px;color:#879078;margin-top:5px}.handoff-state{display:flex;align-items:center;gap:16px;padding:15px 0;border-block:1px solid #e8eddf;font-size:12px;color:#8b9380}.handoff-state svg{width:24px;height:16px;color:#a5af98}.handoff-state strong{font-weight:500;color:#667b50}.handoff-facts{font-size:11px;margin:12px 0}.handoff-facts>div{display:grid;grid-template-columns:85px 1fr;padding:8px 0}.handoff-facts dt{color:#8b9381}.handoff-facts dd{margin:0;color:#4e5b43}
+.handoff-story .journey-caption{font-size:11px;margin:24px 0 0;color:#8b9081}.handoff-story .handoff-insight{border:0;border-top:1px solid #dcdfd4;padding:26px 0 0;margin:36px 0 0;max-width:none;display:grid;grid-template-columns:1fr 2fr;gap:40px}.handoff-story .handoff-insight p{font-size:18px;line-height:1.85;margin:0;max-width:730px}
+@media(max-width:800px){.handoff-heading{grid-template-columns:1fr;gap:20px}.handoff-canvas .process-sheet,.handoff-canvas .process-sheet-1,.handoff-canvas .process-sheet-2,.handoff-canvas .process-sheet-3{flex-basis:88vw}.handoff-canvas .process-preview{height:430px;padding:16px}.handoff-window-head{padding:13px;font-size:12px}.handoff-window-head span{font-size:9px}.handoff-product-body{padding:14px}.handoff-chat-body{padding:14px}.handoff-coordination{grid-template-columns:1fr;gap:7px}.handoff-contact,.handoff-schedule{padding:16px}.handoff-coordination p{margin:10px 0;font-size:11px}.handoff-contact>div{margin:10px 0;padding:8px}.handoff-contact small{display:none}.handoff-connecting{height:20px;display:grid;place-items:center}.handoff-connecting svg{transform:rotate(90deg);height:18px}.handoff-time{display:flex;flex-direction:row;align-items:center;justify-content:space-between;padding:12px}.handoff-time b{font-size:22px}.handoff-canvas .process-sheet-copy p{min-height:75px}.handoff-canvas .process-gallery-controls{gap:3px}.handoff-canvas .process-dock{gap:0;padding:3px}.handoff-canvas .process-dock button{font-size:10px;padding:0 8px}.handoff-canvas .process-gallery-controls>.process-prev,.handoff-canvas .process-gallery-controls>.process-next{width:20px}.handoff-story .handoff-insight{grid-template-columns:1fr;gap:10px}.handoff-story .handoff-insight p{font-size:16px}}
+
+.handoff-story{overflow:visible}
+.handoff-runway{height:420vh;position:relative}
+.handoff-pin{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;justify-content:center;gap:22px;padding:32px 0;box-sizing:border-box}
+.handoff-pin .handoff-heading{margin:0;align-items:center;gap:48px}
+.handoff-pin .handoff-heading h2{font-size:clamp(26px,2.6vw,38px);line-height:1.35;letter-spacing:-.7px}
+.handoff-pin .handoff-heading h2 br{display:none}
+.handoff-pin .handoff-heading>p{font-size:13px;line-height:1.8}
+.handoff-pin .handoff-canvas{margin-top:0}
+.handoff-pin .process-gallery{display:block;height:min(62vh,590px);overflow:hidden;perspective:1500px;padding:0;cursor:default;touch-action:pan-y}
+.handoff-pin .process-sheet{position:absolute;left:50%;top:18px;width:min(70vw,840px);margin-left:max(-35vw,-420px);transform-origin:center center;will-change:transform}
+.handoff-pin .process-preview{height:min(43vh,420px);min-height:300px;padding:22px 42px}
+.handoff-pin .process-sheet-copy{padding:14px 6px 0}
+.handoff-pin .process-sheet-copy h3{font-size:17px;margin-bottom:6px}
+.handoff-pin .process-sheet-copy p{font-size:12px;line-height:1.8;min-height:0}
+.handoff-pin .process-gallery-controls{margin:8px 0 0}
+@media(max-width:800px){
+ .handoff-runway{height:380svh}
+ .handoff-pin{height:100svh;padding:20px 0;gap:16px}
+ .handoff-pin .handoff-heading{display:block}.handoff-pin .handoff-heading h2{font-size:25px}.handoff-pin .handoff-heading h2 br{display:block}.handoff-pin .handoff-heading>p{display:none}
+ .handoff-pin .process-gallery{height:calc(100svh - 155px);min-height:460px}
+ .handoff-pin .process-sheet{width:86vw;margin-left:-43vw;top:8px}
+ .handoff-pin .process-preview{height:calc(100svh - 285px);max-height:440px;min-height:330px;padding:14px}
+ .handoff-pin .process-sheet-copy h3{font-size:16px}.handoff-pin .process-sheet-copy p{font-size:11px}
+}
+@media(max-height:650px) and (min-width:801px){
+ .handoff-pin{padding:12px 0;gap:8px}.handoff-pin .handoff-heading h2{font-size:24px}
+ .handoff-pin .process-gallery{height:calc(100vh - 100px)}.handoff-pin .process-preview{height:calc(100vh - 220px);min-height:240px;padding:10px 42px}
+ .handoff-pin .handoff-person{padding:7px 0}.handoff-pin .handoff-product-body{padding:10px 20px}
+}
+@media(min-width:801px) and (min-height:651px) and (max-height:850px){
+ .handoff-pin .handoff-person{padding:9px 0}.handoff-pin .handoff-product-body{padding:12px 20px}
+ .handoff-pin .handoff-chat-body{padding:12px}.handoff-pin .handoff-message{margin-bottom:10px}
+ .handoff-pin .process-preview{min-height:340px;padding:12px 42px}
+ .handoff-pin .process-gallery{height:calc(100vh - 180px)}
+}
+/* Spatial composition study: only the handoff sequence. */
+.handoff-pin .process-sheet{width:min(56vw,680px);margin-left:0;translate:-50% 0;top:20px}
+.handoff-pin .process-sheet-1{width:min(36vw,390px)}
+.handoff-pin .process-sheet-2{width:min(62vw,740px)}
+.handoff-pin .process-sheet-3{width:min(43vw,480px)}
+.handoff-pin .process-sheet .process-preview{background:transparent;border:0;border-radius:0;box-shadow:none;padding:0;overflow:visible;align-items:end}
+.handoff-pin .handoff-product{max-width:none;border-radius:6px;border-color:#e3e4dc;box-shadow:0 2px 5px #25301d06}
+.handoff-pin .handoff-window-head{background:#f4f4ef}
+.handoff-pin .process-sheet-0 .handoff-product-body{padding:22px 26px}
+.handoff-pin .process-sheet-0 .handoff-person{padding:18px 0}
+.handoff-pin .handoff-chat{max-width:none;border-radius:7px;box-shadow:0 2px 5px #25301d06;background:#f1f3ee}
+.handoff-pin .handoff-chat-body{padding:20px 16px}
+.handoff-pin .handoff-coordination{align-items:end;grid-template-columns:1fr 44px 1fr;gap:12px;padding-bottom:24px}
+.handoff-pin .handoff-contact{background:transparent;border:0;box-shadow:none;padding:20px 0 20px 10px}
+.handoff-pin .handoff-schedule{background:#fff;border:1px solid #e4e7e6;box-shadow:none;border-radius:4px;padding:24px}
+.handoff-pin .handoff-connecting{align-self:center}
+.handoff-pin .handoff-time{background:#edf3f6;border-radius:3px}
+.handoff-pin .process-sheet-copy{padding:20px 0 0;max-width:620px}
+.handoff-pin .process-sheet-1 .process-sheet-copy{max-width:370px}
+.handoff-pin .process-dock{background:transparent;border:0;box-shadow:none;gap:14px}
+.handoff-pin .process-dock button{border-radius:0;padding:0 0 6px;height:auto;color:#85867e;background:transparent;border-bottom:1px solid transparent}
+.handoff-pin .process-dock button[aria-current='step']{background:transparent;border-bottom-color:#7c8b62;color:#3d4931}
+@media(min-width:801px) and (max-height:850px){
+ .handoff-pin .process-sheet-0 .handoff-product-body{padding:12px 22px}.handoff-pin .process-sheet-0 .handoff-person{padding:11px 0}
+ .handoff-pin .handoff-chat-body{padding:12px 16px}.handoff-pin .handoff-message{margin-bottom:10px}
+}
+@media(max-width:800px){
+ .handoff-pin .process-sheet{width:86vw}.handoff-pin .process-sheet-1{width:78vw}.handoff-pin .process-sheet-2{width:84vw}.handoff-pin .process-sheet-3{width:81vw}
+ .handoff-pin .process-sheet-0 .handoff-product-body{padding:16px}.handoff-pin .process-sheet-0 .handoff-person{padding:14px 0}
+ .handoff-pin .handoff-coordination{grid-template-columns:1fr;gap:9px;padding-bottom:0}.handoff-pin .handoff-contact{padding:14px 0}.handoff-pin .handoff-schedule{padding:17px}
+ .handoff-pin .process-dock{gap:13px}.handoff-pin .process-dock button{font-size:10px;padding:0 0 6px}
+ .handoff-pin .process-sheet-copy{padding-top:17px}
+}
+/* A wide product view hands off to a narrow conversation, then an open composition. */
+@media(min-width:801px){
+ .handoff-pin .process-sheet-0{width:min(55vw,720px)}
+ .handoff-pin .process-sheet-1{width:min(32vw,400px)}
+ .handoff-pin .process-sheet-2{width:min(61vw,760px)}
+ .handoff-pin .process-sheet-3{width:min(39vw,470px)}
+ .handoff-pin .process-sheet-1 .handoff-chat-body{padding:18px 15px}
+ .handoff-pin .process-sheet-1 .process-sheet-copy p{max-width:320px}
+}
+/* Opaque paper planes: a waiting scene must not show through its foreground. */
+.handoff-pin .process-sheet .process-preview{background:#faf9f6}
+.handoff-pin .process-sheet-copy{background:#faf9f6}
+/* Keep the waiting layers legible as whole headers, not scattered controls. */
+.handoff-pin .process-sheet .process-preview{align-items:start}
+.handoff-pin .handoff-coordination-window{width:100%;background:#fff;border:1px solid #e3e4dc;border-radius:6px;overflow:hidden}
+.handoff-pin .handoff-coordination-window .handoff-coordination{padding:20px 24px;align-items:center;gap:16px;grid-template-columns:1fr 28px 1fr}
+.handoff-pin .handoff-coordination-window .handoff-contact{padding:0}
+.handoff-pin .handoff-coordination-window .handoff-schedule{border:0;background:transparent;padding:0}
+.handoff-pin .handoff-coordination-window .handoff-contact>div{margin:18px 0}
+.handoff-pin .handoff-coordination-window .handoff-time{padding:14px}
+@media(max-width:800px){.handoff-pin .handoff-coordination-window .handoff-coordination{grid-template-columns:1fr;padding:14px;gap:8px}.handoff-pin .handoff-coordination-window .handoff-contact>div{margin:10px 0}}
+.handoff-pin .handoff-product-body,.handoff-pin .handoff-chat-body,.handoff-pin .handoff-coordination-window .handoff-coordination{opacity:var(--scene-detail,1)}
+@media(min-width:801px) and (min-height:651px){.handoff-pin .process-preview{height:420px;min-height:420px}.handoff-pin .process-gallery{height:550px;min-height:550px}}
+.handoff-pin .handoff-person{border-radius:4px}
+.handoff-pin .process-dock button{transition:color 160ms,border-color 160ms}
+.handoff-pin .process-dock button:hover{color:#354a28;border-bottom-color:#b4bfa5}
+.handoff-pin .process-gallery-controls>button:hover:not(:disabled){color:#354a28}
+.handoff-pin .process-gallery-controls button:focus-visible{outline:2px solid #7c8b62;outline-offset:5px}
+/* Pointer-led feedback on the product surface; captions and the gallery stay still. */
+.handoff-pin .process-preview>.handoff-product,
+.handoff-pin .process-preview>.handoff-chat,
+.handoff-pin .process-preview>.handoff-coordination-window{position:relative;top:5px;transition:transform 420ms cubic-bezier(.22,1,.36,1),box-shadow 420ms ease,border-color 300ms ease}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ .handoff-pin .is-current .process-preview>.handoff-product:hover,
+ .handoff-pin .is-current .process-preview>.handoff-chat:hover,
+ .handoff-pin .is-current .process-preview>.handoff-coordination-window:hover{transform:translateY(-3px);border-color:#ccd2c4;box-shadow:0 2px 3px #26302005,0 10px 18px -13px #26302030}
+}
+@media(prefers-reduced-motion:reduce){
+ .handoff-pin .process-preview>*{transition:none!important}
+}
+
+/* Continuous paper-window gallery. All four scenes share a quiet neutral base. */
+.handoff-pin .process-gallery{perspective:1800px;isolation:isolate}
+.handoff-pin .process-sheet{top:46px}
+.handoff-pin .process-sheet .process-preview{background:transparent}
+.handoff-pin .process-sheet-copy{background:transparent}
+.handoff-pin .process-preview>.handoff-product,
+.handoff-pin .process-preview>.handoff-chat,
+.handoff-pin .process-preview>.handoff-coordination-window{height:100%;top:0;box-sizing:border-box;border:1px solid #deddd6;border-radius:12px;background:#f7f6f2;box-shadow:0 2px 4px #29282005,0 14px 26px -22px #29282035;overflow:hidden}
+.handoff-pin .handoff-window-head{height:54px;box-sizing:border-box;padding:0 22px;background:#eeede7;border-color:#deddd6;color:#292b27}
+.handoff-pin .handoff-window-head strong{font-weight:600;font-size:13px}
+.handoff-pin .handoff-window-head span{color:#818078}
+.handoff-pin .handoff-product-body{padding:22px 26px}
+.handoff-pin .handoff-list-label{color:#85837b}
+.handoff-pin .handoff-person{border-color:#e3e1d9;border-radius:0;gap:14px}
+.handoff-pin .handoff-person i,.handoff-pin .handoff-record i{background:#e8e7df;color:#777c6d}
+.handoff-pin .handoff-person strong{font-size:14px;font-weight:600;color:#30322d}
+.handoff-pin .handoff-person small,.handoff-pin .handoff-record span{color:#85837b}
+.handoff-pin .handoff-person b{font-family:Arial,sans-serif;font-size:23px;font-weight:500;font-variant-numeric:tabular-nums;color:#7c8b62;letter-spacing:-.6px}
+.handoff-pin .handoff-share{color:#667354}
+.handoff-pin .handoff-chat-body{background:#efeee8;height:calc(100% - 54px);box-sizing:border-box;padding:20px 16px}
+.handoff-pin .handoff-message>i{background:#dddcd4;color:#74766d}
+.handoff-pin .handoff-message small{color:#828178}
+.handoff-pin .handoff-message p{background:#faf9f5;color:#484940}
+.handoff-pin .is-customer p{background:#454d3f;color:#f4f3ec}
+.handoff-pin .handoff-shared-person{background:#faf9f5;border-color:#dfded6;padding:14px}
+.handoff-pin .handoff-shared-person span,.handoff-pin .handoff-shared-person em{color:#818078;border-color:#e4e2d9}
+.handoff-pin .handoff-coordination-window .handoff-coordination{height:calc(100% - 54px);box-sizing:border-box;padding:26px;gap:24px}
+.handoff-pin .handoff-coordination p{color:#73736c}
+.handoff-pin .handoff-contact>div{background:#e7e8df;color:#4e5943}
+.handoff-pin .handoff-time{background:#dfe4e5;color:#455a62;border-radius:8px;padding:22px!important}
+.handoff-pin .handoff-time b{font-size:34px;letter-spacing:-1px;font-variant-numeric:tabular-nums}
+.handoff-pin .handoff-state{border-color:#deddd5;color:#838279}
+.handoff-pin .handoff-state strong{color:#667354}
+.handoff-pin .handoff-facts>div{padding:14px 0}
+.handoff-pin .handoff-facts dt{color:#838279}.handoff-pin .handoff-facts dd{color:#42473d}
+.handoff-pin .process-sheet-copy h3{color:#30332d}.handoff-pin .process-sheet-copy p{color:#797a72}
+.handoff-pin .process-dock button,.handoff-pin .process-dock button:hover,.handoff-pin .process-dock button[aria-current='step']{border-bottom:0;text-decoration:none}
+@media(max-width:800px){
+ .handoff-pin .process-sheet{top:28px}
+ .handoff-pin .handoff-window-head{padding:0 14px;height:46px}
+ .handoff-pin .handoff-chat-body{height:calc(100% - 46px);padding:14px}
+ .handoff-pin .handoff-coordination-window .handoff-coordination{height:calc(100% - 46px);padding:14px;gap:6px}
+ .handoff-pin .handoff-time{padding:12px!important}.handoff-pin .handoff-time b{font-size:24px}
+ .handoff-pin .handoff-facts>div{padding:10px 0}
+}
+
+@media(min-width:801px) and (min-height:651px){.handoff-pin .process-gallery{height:580px;min-height:580px}}
+/* WeChat structure, toned to the surrounding editorial palette. */
+.handoff-pin .process-preview>.wechat-window{display:flex;background:#f7f6f2;border-color:#deddd6;border-radius:12px;font-family:inherit;max-width:none}
+.wx-rail{position:relative;flex:0 0 42px;background:#e8e7df;display:flex;align-items:center;flex-direction:column;gap:24px;padding-top:16px}
+.wx-account,.wx-avatar{display:grid;place-items:center;flex-shrink:0;background:#d7dbcf;color:#59634d;border-radius:4px;width:28px;height:28px;font-size:12px}
+.wx-brand{width:25px;height:25px;color:#7c8b62}.wx-contacts svg{width:22px;height:22px;color:#777}.wx-menu{position:absolute;bottom:18px;color:#777;font-size:16px}
+.wx-main{display:flex;flex-direction:column;min-width:0;flex:1}
+.wx-head{height:51px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:0 17px;border-bottom:1px solid #e2e0d8;color:#30322d;background:#f7f6f2}
+.wx-head strong{font-size:13px;font-weight:500}.wx-head strong span{color:#888}.wx-head>span{font-size:22px;letter-spacing:2px}
+.wx-thread{flex:1;min-height:0;padding:10px 14px 12px;overflow:hidden;background:#efeee8}
+.wx-thread time{display:block;text-align:center;color:#98968d;font-size:9px;margin-bottom:11px}
+.wx-message{display:flex;align-items:flex-start;gap:8px}.wx-message>div{min-width:0;max-width:calc(100% - 36px)}
+.wx-message small{display:block;color:#88867d;font-size:9px;margin:0 0 5px}
+.wx-message .wx-avatar{background:#dcd6ca;color:#7a7060}
+.wx-message p{position:relative;margin:0!important;padding:8px 10px;background:#faf9f5;color:#42453c!important;border:1px solid #e5e3db;border-radius:4px;font-size:11px!important;line-height:1.65!important}
+.wx-in p:before{content:"";position:absolute;left:-5px;top:11px;width:7px;height:7px;background:#faf9f5;transform:rotate(45deg)}
+.wx-link{margin-top:7px;padding:10px 11px 0;background:#faf9f5;border:1px solid #dfded6;border-radius:4px;transition:box-shadow 180ms,border-color 180ms,transform 180ms}
+.wx-link strong{display:block;font-size:12px;color:#30322d;font-weight:500;line-height:1.6}.wx-link>span{display:block;font-size:10px;color:#85837b;line-height:1.5;margin:4px 0 9px}
+.wx-link footer{border-top:1px solid #e5e3db;color:#8e8b80;font-size:9px;padding:6px 0;display:flex;align-items:center;gap:5px}.wx-link footer b{font-size:12px;line-height:14px;text-align:center;width:14px;height:14px;background:#7c8b62;color:white;font-weight:400;border-radius:3px}
+.wx-out{justify-content:flex-end;margin-top:17px}.wx-out .wx-avatar{background:#d7dbcf;color:#59634d}.wx-out p{background:#dce2d0;border-color:#d4dbc8}.wx-out p:after{content:"";position:absolute;right:-5px;top:11px;width:7px;height:7px;background:#dce2d0;transform:rotate(45deg)}
+.wx-compose{height:65px;flex:none;background:#f7f6f2;border-top:1px solid #dfded6;padding:8px 14px;position:relative;box-sizing:border-box}.wx-tools{display:flex;align-items:center;gap:15px;color:#777;font-size:19px;height:19px}.wx-tools svg{width:17px;height:17px}.wx-send{position:absolute;right:14px;bottom:9px;padding:3px 12px;background:#e9e8e1;border-radius:3px;color:#a09e94;font-size:10px}
+.wx-link:focus-visible{outline:2px solid #7c8b62;outline-offset:3px}
+@media(hover:hover){.wx-link:hover{border-color:#bac2af;box-shadow:0 3px 8px #0000000b;transform:translateY(-2px)}.wx-message p:hover{filter:brightness(.98)}}
+@media(prefers-reduced-motion:no-preference){
+.handoff-pin .process-sheet-1.is-current .wx-link{animation:wx-arrive 450ms 180ms both cubic-bezier(.22,1,.36,1)}
+.handoff-pin .process-sheet-1.is-current .wx-out{animation:wx-arrive 450ms 750ms both cubic-bezier(.22,1,.36,1)}
+@keyframes wx-arrive{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+}
+@media(max-width:800px){.wx-rail{flex-basis:34px}.wx-head{padding:0 10px}.wx-thread{padding:9px 9px}.wx-message{gap:6px}.wx-message p{font-size:10px!important;padding:7px 8px}.wx-avatar{width:24px;height:24px}.wx-message>div{max-width:calc(100% - 30px)}.wx-link{padding:8px 9px 0}.wx-link strong{font-size:11px}.wx-compose{height:52px}.wx-out{margin-top:12px}}

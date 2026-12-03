@@ -1,0 +1,68 @@
+/* Product display materials: neutral shell, white content, restrained depth. */
+:root{--product-shell:#f4f4ef;--product-paper:#fff;--product-line:rgba(40,45,39,.075);--product-shadow:0 2px 5px rgba(40,45,39,.025),0 16px 44px rgba(40,45,39,.075);--product-radius:16px}
+main :is(.action-window,.team-workspace,.decision-product,.rp,.pd,.lr-workspace,.overview-demo-shell,.fw-window){border-color:var(--product-line);border-radius:var(--product-radius);box-shadow:var(--product-shadow);background-color:var(--product-shell)}
+main :is(.candidate-card,.lr-card,.intent-card,.rp-panel,.datetime-panel,.time-panel){border-color:var(--product-line);border-radius:12px;background-color:var(--product-paper);box-shadow:0 1px 3px rgba(40,45,39,.025)}
+#legacy-title .legacy-scene :is(.layer-list,.layer-detail){border-color:var(--product-line)!important;border-radius:14px!important;box-shadow:var(--product-shadow)}
+#candidate-iteration .lr-card{background:#fff;border-color:var(--product-line);border-radius:14px;box-shadow:0 2px 6px #282d2704}
+#handoff-design .hm-scene>div,#handoff-design .process-preview>:is(.handoff-product,.wechat-window,.handoff-coordination-window){border:1px solid var(--product-line);border-radius:16px;box-shadow:var(--product-shadow);background:#f6f6f2;overflow:hidden}
+#handoff-design :is(.wx-head,.handoff-window-head,.hm-relay-main>header){width:auto;max-width:none;margin:0;align-self:stretch;box-sizing:border-box;border-radius:0;background:#f7f7f3;border-bottom:1px solid var(--product-line);color:#282d27}
+#handoff-design .hm-scene .wx-head{padding:18px 28px;height:62px;flex-shrink:0}
+#handoff-design .wx-main{background:#f1f2ec}
+#handoff-design .wx-thread{background:#f1f2ec}
+#handoff-design .wx-message{gap:12px}
+#handoff-design .wx-message>div{max-width:calc(100% - 44px)}
+#handoff-design .wx-message p{border:1px solid rgba(40,45,39,.035);border-radius:9px;padding:12px 15px;background:#fff;box-shadow:0 1px 2px #282d2705;color:#3f4740!important;line-height:1.7!important}
+#handoff-design .wx-out p{background:#e1e8d8;border-color:#dbe3d1}
+#handoff-design .wx-in p:before{background:#fff;width:6px;height:6px;left:-3px;top:15px}
+#handoff-design .wx-out p:after{background:#e1e8d8;width:6px;height:6px;right:-3px;top:15px}
+#handoff-design .wx-message small{font-size:11px;line-height:1.5;margin-bottom:7px;color:#82867d}
+#handoff-design .wx-avatar{width:30px;height:32px;border-radius:6px;background:#e2e3da;color:#62685f;font-size:12px}
+#handoff-design .wx-link{padding:16px 18px 0;margin-top:10px;background:#fff;border:1px solid var(--product-line);border-radius:10px;box-shadow:0 2px 5px #282d2705;min-width:240px}
+#handoff-design .wx-link strong{font-weight:500;line-height:1.5}
+#handoff-design .wx-link>span{margin:7px 0 14px;color:#7d8378}
+#handoff-design .wx-link footer{border-color:var(--product-line);padding:10px 0;font-size:10px}
+#handoff-design .hm-composer{background:#fafaf7;border-color:var(--product-line);padding-inline:24px}
+#handoff-design .hm-composer b{border-radius:6px;background:#e9ede5;padding:7px 16px;font-weight:500}
+#handoff-design .hm-relay{background:#f1f2ec!important}
+#handoff-design .hm-conversations{background:#ebede5;border-color:var(--product-line)}
+#handoff-design .hm-conversations>[data-chat].is-current{background:#dce3d3}
+#handoff-design .hm-chat-search{border-color:var(--product-line)}
+#handoff-design .hm-relay-main>header{padding-inline:24px}
+#handoff-design .hm-relay-conversation{padding:24px}
+#handoff-design .handoff-product-body{background:#fafaf7}
+#handoff-design .handoff-person{border-color:var(--product-line)}
+#handoff-design .handoff-person:first-of-type{border-radius:10px}
+#handoff-design .handoff-state,#handoff-design .handoff-facts>div{border-color:var(--product-line)}
+#handoff-design .hm-action{border-radius:7px;box-shadow:0 1px 2px #282d2710}
+@media(max-width:700px){
+ #handoff-design .hm-scene>div,#handoff-design .process-preview>:is(.handoff-product,.wechat-window,.handoff-coordination-window){border-radius:12px}
+ #handoff-design .wx-message{gap:8px}
+ #handoff-design .wx-message>div{max-width:calc(100% - 38px)}
+ #handoff-design .wx-link{min-width:0;padding:12px 12px 0}
+ #handoff-design .wx-link>span{margin-bottom:10px}
+ #handoff-design .wx-link footer{padding:8px 0}
+ #handoff-design .hm-relay-conversation{padding:14px 12px}
+ #handoff-design .hm-composer{padding-inline:12px}
+ #handoff-design .wx-message p{padding:10px 12px}
+}
+
+/* The draft study is an editorial composition: preserve space around all three columns. */
+#task-entry-rules .pd{padding:32px clamp(24px,3vw,44px) 30px;box-sizing:border-box;overflow:visible}
+#task-entry-rules .pd-composition{padding:0 0 32px;gap:clamp(24px,2.5vw,40px);grid-template-columns:minmax(0,1fr) minmax(0,1.85fr) minmax(0,1fr)}
+#task-entry-rules .pd-intents,#task-entry-rules .pd-draft-wrap,#task-entry-rules .pd-annotations{min-width:0}
+#task-entry-rules .pd-outcome{padding:10px 0 0;gap:0 6px}
+#task-entry-rules .pd-draft{box-sizing:border-box;width:100%}
+@media(max-width:1100px) and (min-width:601px){
+ #task-entry-rules .pd-composition{grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:28px}
+ #task-entry-rules .pd-annotations{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;border-top:1px solid var(--product-line);padding-top:24px}
+ #task-entry-rules .pd-annotation,#task-entry-rules .pd-annotation:first-child,#task-entry-rules .pd-annotation:last-child{padding:0;border:0}
+}
+@media(max-width:600px){
+ #task-entry-rules .pd{padding:24px 18px}
+ #task-entry-rules .pd-composition{gap:26px;padding-bottom:24px}
+ #task-entry-rules .pd-intents{grid-template-columns:1fr;gap:22px}
+ #task-entry-rules .pd-draft{padding:22px 18px}
+ #task-entry-rules .pd-salary{gap:10px;flex-wrap:wrap}
+ #task-entry-rules .pd-draft-footer{align-items:flex-start;flex-wrap:wrap}
+ #task-entry-rules .pd-draft-hint{min-width:120px}
+}

@@ -1,0 +1,8 @@
+/* Only close space left by removed secondary copy. */
+#project-overview .overview-note{display:block;font-size:var(--type-support)!important;line-height:1.8!important;color:var(--type-muted)!important;max-width:64em;margin:24px 0 32px}
+#legacy-title.content-legacy .reading-caption{display:none;padding:0;margin:0}
+#prototype-as-product-work .rp .rp-scene{padding-top:0}
+
+/* The task-entry demonstration ends with its existing outcome, without a secondary disclosure. */
+#task-entry-rules .pd{margin-bottom:0}
+#task-entry-rules .pd-outcome{padding-bottom:0}

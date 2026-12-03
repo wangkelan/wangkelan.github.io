@@ -1,0 +1,34 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="223" height="223" viewBox="0 0 223 223" fill="none" xmlns="http://www.w3.org/2000/svg">
+<foreignObject x="-9.1" y="-9.1" width="241.2" height="241.2"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(4.55px);clip-path:url(#bgblur_0_0_5_clip_path);height:100%;width:100%"></div></foreignObject><g id="Ellipse 25" filter="url(#filter0_ii_0_5)" data-figma-bg-blur-radius="9.1">
+<circle cx="111.5" cy="111.5" r="111" fill="url(#paint0_linear_0_5)" fill-opacity="0.96" stroke="url(#paint1_linear_0_5)"/>
+</g>
+<defs>
+<filter id="filter0_ii_0_5" x="-9.1" y="-9.1" width="241.2" height="241.2" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="2" operator="erode" in="SourceAlpha" result="effect1_innerShadow_0_5"/>
+<feOffset dy="-5"/>
+<feGaussianBlur stdDeviation="3.45"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.530448 0 0 0 0 0.663488 0 0 0 0 1 0 0 0 0.25 0"/>
+<feBlend mode="screen" in2="shape" result="effect1_innerShadow_0_5"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="4" operator="erode" in="SourceAlpha" result="effect2_innerShadow_0_5"/>
+<feOffset dx="3" dy="9"/>
+<feGaussianBlur stdDeviation="21.7"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.35 0"/>
+<feBlend mode="screen" in2="effect1_innerShadow_0_5" result="effect2_innerShadow_0_5"/>
+</filter>
+<clipPath id="bgblur_0_0_5_clip_path" transform="translate(9.1 9.1)"><circle cx="111.5" cy="111.5" r="111.5"/>
+</clipPath><linearGradient id="paint0_linear_0_5" x1="111.5" y1="0" x2="111.5" y2="223" gradientUnits="userSpaceOnUse">
+<stop stop-color="#8E33FE"/>
+<stop offset="1" stop-color="#C39BFA" stop-opacity="0.8"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_5" x1="111.5" y1="0" x2="111.5" y2="223" gradientUnits="userSpaceOnUse">
+<stop stop-color="#EEB6F3"/>
+<stop offset="1" stop-color="#BE92FF"/>
+</linearGradient>
+</defs>
+</svg>

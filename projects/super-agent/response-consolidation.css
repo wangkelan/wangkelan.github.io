@@ -1,0 +1,10 @@
+/* One continuous story, with the confirmation decision explained once. */
+#agent-response-rules .ra-execute header>p{font-size:17px;line-height:1.9;color:#3f4740;max-width:26em;margin:24px 0 0}
+#agent-response-rules .ra-closing-principle{max-width:800px;margin:64px auto 0;padding:0;text-align:center;font-size:23px;line-height:1.7;color:#282d27;font-weight:500}
+#agent-response-rules .response-legacy-anchor{all:unset!important;display:block!important;width:0!important;height:0!important;scroll-margin-top:100px!important}
+#agent-response-rules .response-legacy-anchor::before,#agent-response-rules .response-legacy-anchor::after{content:none!important;display:none!important}
+@media(max-width:700px){
+ #agent-response-rules .ra-execute header>p{font-size:16px;line-height:1.85;margin-top:18px}
+ #agent-response-rules .ra-closing-principle{margin-top:36px;text-align:left;font-size:20px;line-height:1.75}
+ #agent-response-rules .ra-closing-principle br{display:none}
+}

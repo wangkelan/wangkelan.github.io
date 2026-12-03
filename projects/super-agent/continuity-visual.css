@@ -1,0 +1,153 @@
+/* Live HTML product figures: native text sizes, no screenshot scaling. */
+#recruitment-continuity{max-width:1240px!important;width:100%!important;margin:100px auto 0!important;padding:0 0 72px!important;color:#282d27;background:none!important}
+#recruitment-continuity *{box-sizing:border-box}
+#recruitment-continuity p{font-size:16px!important;line-height:1.85!important;color:#62685f;margin:0}
+#recruitment-continuity .cv-heading{text-align:center;margin:0 0 64px}
+#recruitment-continuity .cv-heading h2{font-size:32px!important;line-height:1.5!important;font-weight:500!important;letter-spacing:-.7px;margin:0 0 16px!important}
+#recruitment-continuity h3{font-size:27px!important;line-height:1.5!important;font-weight:500!important;letter-spacing:-.4px;margin:0 0 20px}
+#recruitment-continuity .cv-intro{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center;margin:0 0 32px}
+#recruitment-continuity .cv-intro h3{margin:0}
+#recruitment-continuity .cv-intro p{max-width:490px;font-size:15px!important}
+#recruitment-continuity figure{margin:0;min-width:0}
+#recruitment-continuity figcaption{display:flex;justify-content:space-between;gap:20px;color:#8a8e80;font-size:12px;line-height:1.7;margin-top:18px}
+#recruitment-continuity figcaption a{color:#697955;white-space:nowrap}
+#recruitment-continuity .cv-window{--cv-paper:#faf9f6;--cv-surface:#f0eee7;--cv-line:#e3e2d9;--cv-muted:#858a7c;background:#eae9e2;border:1px solid #deded5;border-radius:18px;padding:0 7px 7px;box-shadow:0 2px 3px #383d2c05,0 14px 28px -22px #383d2c32,0 28px 48px -38px #383d2c25;font:14px/1.6 Inter,"PingFang SC","Microsoft YaHei",sans-serif;color:#3f4740}
+#recruitment-continuity .cv-window p{font-family:inherit;font-size:14px!important;line-height:1.75!important;color:#767c6e}
+#recruitment-continuity .cv-window strong{font-weight:550}
+#recruitment-continuity .ra-browser-bar{height:46px;display:flex;align-items:center;gap:18px;padding:0 12px;color:#7c8076;font:12px/1.4 Inter,"Microsoft YaHei",sans-serif}
+#recruitment-continuity .ra-window-dots{display:flex;gap:7px;flex-shrink:0}
+#recruitment-continuity .ra-window-dots i{width:9px;height:9px;border-radius:50%;background:#c7c9bf}
+#recruitment-continuity .ra-browser-nav{display:flex;gap:14px}
+#recruitment-continuity .ra-browser-nav img,#recruitment-continuity .ra-refresh{width:14px;height:14px;opacity:.55}
+#recruitment-continuity .ra-back{transform:rotate(180deg)}
+#recruitment-continuity .ra-address{height:29px;border-radius:7px;background:#f4f3ed;flex:1;max-width:62%;margin:auto;display:flex;align-items:center;justify-content:center}
+#recruitment-continuity .ra-refresh{margin-left:auto}
+#recruitment-continuity .cv-app{background:var(--cv-surface);border:1px solid var(--cv-line);border-radius:12px;overflow:hidden}
+#recruitment-continuity .cv-window svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.5;flex:none}
+#recruitment-continuity .cv-ops-layout{display:grid;grid-template-columns:254px minmax(0,1fr)}
+#recruitment-continuity .cv-task-rail{padding:30px 17px 22px;background:#f6f5ee;border-right:1px solid var(--cv-line);display:flex;flex-direction:column}
+#recruitment-continuity .cv-logo{width:132px;height:auto;margin:4px 14px 35px}
+#recruitment-continuity .cv-rail-label{color:var(--cv-muted);font-size:12px;margin:0 14px 7px}
+#recruitment-continuity .cv-rail-heading{font-size:18px;font-weight:550;margin:0 14px 18px}
+#recruitment-continuity .cv-task{padding:17px 14px;border-radius:10px;margin-bottom:8px}
+#recruitment-continuity .cv-task.selected{background:#e7ebdd}
+#recruitment-continuity .cv-task strong{display:block;font-size:14px;margin-bottom:7px}
+#recruitment-continuity .cv-task span,#recruitment-continuity .cv-task small{display:block;font-size:12px;color:#8a8f80;line-height:1.7}
+#recruitment-continuity .cv-task.selected span,#recruitment-continuity .cv-task.selected small{color:#7b846b}
+#recruitment-continuity .cv-rail-person{margin: auto 14px 0;padding-top:24px;display:flex;gap:10px;align-items:center;font-size:13px}
+#recruitment-continuity .cv-rail-person span{color:var(--cv-muted);font-size:12px}
+#recruitment-continuity .cv-topline{min-height:64px;background:#f8f7f1;padding:20px 27px;border-bottom:1px solid var(--cv-line);display:flex;align-items:center;justify-content:space-between;gap:18px;font-size:13px}
+#recruitment-continuity .cv-topline>span:first-child{display:flex;align-items:center;gap:10px}
+#recruitment-continuity .cv-topline>span:last-child{color:var(--cv-muted);font-size:12px}
+#recruitment-continuity .cv-topline svg{width:12px;height:12px;color:#979c8e}
+#recruitment-continuity .cv-task-content{padding:30px 36px 32px}
+#recruitment-continuity .cv-person{display:flex;align-items:center;justify-content:space-between;gap:20px}
+#recruitment-continuity .cv-person strong{font-size:24px;line-height:1.4}
+#recruitment-continuity .cv-person p{font-size:13px!important;color:var(--cv-muted);margin-top:7px}
+#recruitment-continuity .cv-badge{background:#e5eada;color:#6e7c59;border-radius:6px;padding:6px 11px;font-size:12px;white-space:nowrap}
+#recruitment-continuity .cv-request{display:flex;align-items:baseline;gap:15px;margin:22px 0 25px;font-size:12px;color:var(--cv-muted)}
+#recruitment-continuity .cv-request p{font-size:13px!important}
+#recruitment-continuity .cv-form{padding:28px;background:var(--cv-paper);border-radius:16px;box-shadow:0 14px 26px -24px #3b432c60}
+#recruitment-continuity .cv-form-title{font-size:20px;font-weight:550;line-height:1.5;margin-bottom:9px}
+#recruitment-continuity .cv-form>p{font-size:13px!important}
+#recruitment-continuity .cv-slots{margin:27px 0 20px;display:grid;gap:12px}
+#recruitment-continuity .cv-slot{display:grid;grid-template-columns:53px 1fr 1fr;gap:14px;align-items:center}
+#recruitment-continuity .cv-slot-index{font-size:12px;color:var(--cv-muted)}
+#recruitment-continuity .cv-field{height:43px;border:1px solid #e0e1d7;border-radius:7px;background:#fdfcf9;padding:10px 13px;display:flex;align-items:center;justify-content:space-between;font-size:14px;font-variant-numeric:tabular-nums}
+#recruitment-continuity .cv-field svg{width:15px;height:15px;color:#94998a}
+#recruitment-continuity .cv-settings{display:flex;gap:22px;align-items:center;font-size:13px;color:#777e6c}
+#recruitment-continuity .cv-settings>span{display:flex;align-items:center;gap:7px}
+#recruitment-continuity .cv-settings small{font-size:11px;margin-left:auto;color:#969b8d}
+#recruitment-continuity .cv-form-foot{border-top:1px solid var(--cv-line);padding-top:22px;margin-top:25px;display:flex;justify-content:space-between;gap:16px;align-items:center}
+#recruitment-continuity .cv-form-foot>span:first-child{font-size:12px;color:var(--cv-muted)}
+#recruitment-continuity .cv-primary{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;background:#7c8b62;color:#fff;border-radius:8px;padding:11px 17px;font-size:13px;font-weight:550;line-height:1.5}
+#recruitment-continuity .cv-story{display:grid;grid-template-columns:1.35fr .8fr;gap:80px;align-items:center;margin-top:100px}
+#recruitment-continuity .cv-story-copy{max-width:350px}
+#recruitment-continuity .cv-story-copy>p{font-size:15px!important}
+#recruitment-continuity .cv-conclusion{margin-top:22px!important;color:#4d5a40!important}
+#recruitment-continuity .cv-client-content{padding:25px}
+#recruitment-continuity .cv-list-title{font-size:16px;font-weight:550;margin-bottom:18px;display:flex;gap:12px;align-items:center}
+#recruitment-continuity .cv-list-title>span{font-size:12px;font-weight:400;color:var(--cv-muted)}
+#recruitment-continuity .cv-candidate{background:var(--cv-paper);border-radius:14px;padding:24px;box-shadow:0 12px 22px -23px #3b432c75}
+#recruitment-continuity .cv-candidate+.cv-candidate{margin-top:16px}
+#recruitment-continuity .cv-card-head{display:flex;align-items:center;justify-content:space-between;gap:15px}
+#recruitment-continuity .cv-card-head strong{font-size:21px}
+#recruitment-continuity .cv-card-head>span{font-size:12px;color:var(--cv-muted)}
+#recruitment-continuity .cv-card-head .cv-attention{color:#8d7950;background:#f0eddf;padding:4px 9px;border-radius:5px}
+#recruitment-continuity .cv-available{margin:20px 0 7px;font-size:15px;font-variant-numeric:tabular-nums}
+#recruitment-continuity .cv-available>span{font-size:12px;color:var(--cv-muted);margin-left:6px}
+#recruitment-continuity .cv-candidate p{font-size:13px!important}
+#recruitment-continuity .cv-card-foot{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-top:21px;border-top:1px solid var(--cv-line);padding-top:17px}
+#recruitment-continuity .cv-card-foot>span:first-child{display:flex;align-items:center;font-size:12px;color:#82916b;gap:5px}
+#recruitment-continuity .cv-card-foot svg{width:12px;height:12px}
+#recruitment-continuity .cv-passive{box-shadow:none}
+#recruitment-continuity .cv-history{grid-template-columns:.8fr 1.35fr}
+#recruitment-continuity .cv-history-content{padding:28px}
+#recruitment-continuity .cv-text-action{font-size:12px;color:#7c8b62}
+#recruitment-continuity .cv-record-label{display:flex;justify-content:space-between;margin:29px 0 0;padding:17px 0;border-top:1px solid var(--cv-line);font-size:15px;font-weight:500}
+#recruitment-continuity .cv-record-label>span{font-size:12px;font-weight:400;color:var(--cv-muted)}
+#recruitment-continuity .cv-record{display:grid;grid-template-columns:53px 1fr;gap:20px;padding:19px 0;border-top:1px solid var(--cv-line)}
+#recruitment-continuity .cv-record>span{font-size:13px;color:var(--cv-muted);font-variant-numeric:tabular-nums}
+#recruitment-continuity .cv-record small{display:block;font-size:11px;margin-top:3px;color:#a0a495}
+#recruitment-continuity .cv-record strong{font-size:14px}
+#recruitment-continuity .cv-record p{font-size:12px!important;margin:6px 0}
+#recruitment-continuity .cv-closing{display:grid;grid-template-columns:1.2fr 1fr;gap:65px;margin-top:64px;border-top:1px solid #dedfd5;padding-top:26px}
+#recruitment-continuity .cv-closing>p{font-size:15px!important;max-width:530px}
+#recruitment-continuity details{border:0;background:none;padding:0;margin:0;box-shadow:none;font-size:13px;color:#62685f}
+#recruitment-continuity summary{cursor:pointer;background:none;border:0;list-style-position:outside;margin-left:15px;padding:3px 0}
+#recruitment-continuity details p{font-size:13px!important;margin-top:14px}
+#recruitment-continuity a:focus-visible,#recruitment-continuity summary:focus-visible{outline:2px solid #7c8b62;outline-offset:5px}
+@media(max-width:1000px){#recruitment-continuity .cv-ops-layout{grid-template-columns:205px minmax(0,1fr)}#recruitment-continuity .cv-task-content{padding:26px}#recruitment-continuity .cv-task-rail{padding-inline:10px}#recruitment-continuity .cv-form{padding:22px}#recruitment-continuity .cv-story{gap:40px}}
+@media(max-width:800px){
+#recruitment-continuity{margin-top:64px!important;padding-bottom:48px!important}
+#recruitment-continuity .cv-heading{text-align:left;margin-bottom:38px}
+#recruitment-continuity .cv-heading h2{font-size:27px!important;max-width:12em}
+#recruitment-continuity h3{font-size:24px!important;margin-bottom:16px}
+#recruitment-continuity .cv-intro{grid-template-columns:1fr;gap:16px;margin-bottom:26px}
+#recruitment-continuity .cv-task-rail{display:none}
+#recruitment-continuity .cv-ops-layout{grid-template-columns:1fr}
+#recruitment-continuity .cv-story,#recruitment-continuity .cv-history{grid-template-columns:1fr;gap:26px;margin-top:60px}
+#recruitment-continuity .cv-story-copy{grid-row:1;max-width:none}
+#recruitment-continuity .cv-closing{grid-template-columns:1fr;gap:24px;margin-top:48px}
+}
+@media(max-width:500px){
+#recruitment-continuity .cv-window{padding:0 4px 4px;border-radius:13px}
+#recruitment-continuity .ra-browser-bar{height:36px;padding:0 8px;gap:10px;font-size:10px}
+#recruitment-continuity .ra-browser-nav,#recruitment-continuity .ra-refresh{display:none}
+#recruitment-continuity .ra-window-dots{gap:5px}
+#recruitment-continuity .ra-window-dots i{width:7px;height:7px}
+#recruitment-continuity .ra-address{max-width:none;height:24px}
+#recruitment-continuity .cv-topline{padding:16px;font-size:12px;min-height:54px;gap:8px}
+#recruitment-continuity .cv-topline>span:first-child{gap:5px}
+#recruitment-continuity .cv-topline>span:last-child{font-size:11px}
+#recruitment-continuity .cv-task-content{padding:22px 14px 16px}
+#recruitment-continuity .cv-person{gap:10px}
+#recruitment-continuity .cv-person strong{font-size:22px}
+#recruitment-continuity .cv-person p{font-size:11px!important}
+#recruitment-continuity .cv-badge{font-size:11px;padding:5px 8px}
+#recruitment-continuity .cv-request{display:block;margin:18px 0}
+#recruitment-continuity .cv-request p{margin-top:6px;font-size:12px!important}
+#recruitment-continuity .cv-form{padding:20px 15px;border-radius:12px}
+#recruitment-continuity .cv-form-title{font-size:18px}
+#recruitment-continuity .cv-form>p{font-size:12px!important}
+#recruitment-continuity .cv-slots{margin-top:22px;gap:14px}
+#recruitment-continuity .cv-slot{grid-template-columns:1.2fr 1fr;gap:7px 9px}
+#recruitment-continuity .cv-slot-index{grid-column:1/-1;font-size:11px}
+#recruitment-continuity .cv-field{padding:9px 10px;font-size:13px;height:40px}
+#recruitment-continuity .cv-field svg{width:13px;height:13px}
+#recruitment-continuity .cv-settings{gap:15px;flex-wrap:wrap;font-size:12px}
+#recruitment-continuity .cv-settings small{margin-left:0;font-size:10px}
+#recruitment-continuity .cv-form-foot{flex-direction:column;align-items:stretch;gap:12px;padding-top:18px;margin-top:20px}
+#recruitment-continuity .cv-form-foot>span:first-child{font-size:11px}
+#recruitment-continuity figcaption{font-size:11px;gap:14px}
+#recruitment-continuity .cv-client-content,#recruitment-continuity .cv-history-content{padding:18px 14px}
+#recruitment-continuity .cv-candidate{padding:20px 16px}
+#recruitment-continuity .cv-card-head{gap:10px}
+#recruitment-continuity .cv-card-head strong{font-size:20px}
+#recruitment-continuity .cv-card-head>span{font-size:11px}
+#recruitment-continuity .cv-available{font-size:14px}
+#recruitment-continuity .cv-available>span{display:block;margin:5px 0 0}
+#recruitment-continuity .cv-record{gap:12px;grid-template-columns:43px 1fr}
+#recruitment-continuity .cv-record strong{font-size:13px}
+#recruitment-continuity .cv-record p{font-size:11px!important}
+}

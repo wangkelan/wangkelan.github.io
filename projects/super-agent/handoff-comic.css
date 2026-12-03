@@ -1,0 +1,82 @@
+/* Four human actions, supported by existing product evidence. */
+#handoff-design .handoff-evidence-pair,#handoff-design .handoff-observation:nth-child(2) .handoff-evidence-pair{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:start}
+#handoff-design .process-sheet{padding:0!important;min-width:0}
+#handoff-design .comic-intro{display:flex;flex-direction:column;align-items:center;margin-bottom:28px}
+#handoff-design .comic-intro img{width:280px;height:242px;object-fit:contain;mix-blend-mode:multiply}
+#handoff-design .comic-intro h4{font-size:20px;font-weight:500;line-height:1.6;margin:18px 0 0;color:#282d27;text-align:center}
+#handoff-design .handoff-observation{padding-bottom:48px;border-bottom:1px solid #dedfd6}
+#handoff-design .handoff-observation:last-child{border-bottom:0;padding-bottom:0}
+#handoff-design .handoff-pin .process-preview>div{border-radius:8px;box-shadow:0 8px 22px #282d2706;background:#fdfcf9}
+#handoff-design .handoff-pin .handoff-talent .handoff-person:nth-child(n+4){display:none}
+#handoff-design .handoff-talent .handoff-person{border:0}
+#handoff-design .handoff-pin .handoff-window-head{padding:16px 22px}
+#handoff-design .handoff-pin .handoff-product-body{padding:18px 22px}
+#handoff-design .handoff-pin .handoff-talent .handoff-person{padding:20px 10px;border-radius:5px}
+#handoff-design .handoff-list-tools{margin-bottom:16px}
+#handoff-design .handoff-share{padding-top:16px;margin-top:12px}
+#handoff-design .wx-rail,#handoff-design .wx-compose{display:none}
+#handoff-design .wechat-window{display:block}
+#handoff-design .wx-head{padding:16px 22px}
+#handoff-design .wx-thread{padding:18px 22px;min-height:0}
+#handoff-design .wx-thread>time{display:none}
+#handoff-design .wx-message{margin:0 0 14px}
+#handoff-design .wx-message:last-child{margin-bottom:0}
+#handoff-design .wx-message p{font-size:14px!important;padding:10px 12px}
+#handoff-design .wx-link{padding:12px}
+#handoff-design .handoff-pin .handoff-coordination{padding:22px;gap:22px}
+#handoff-design .handoff-coordination strong{font-size:17px;font-weight:500}
+#handoff-design .handoff-time{padding:18px;background:#e9ede5}
+#handoff-design .handoff-time b{font-size:30px}
+#handoff-design .handoff-facts>div{padding:12px 0}
+@media(max-width:800px){
+ #handoff-design .handoff-evidence-pair,#handoff-design .handoff-observation:nth-child(2) .handoff-evidence-pair{grid-template-columns:1fr;gap:48px}
+ #handoff-design .comic-intro{margin-bottom:22px}
+ #handoff-design .comic-intro img{width:240px;height:208px}
+ #handoff-design .comic-intro h4{font-size:18px}
+ #handoff-design .handoff-pin .handoff-coordination{grid-template-columns:1fr}
+}
+
+#handoff-design .comic-intro img{mask-image:linear-gradient(to right,transparent,#000 7%,#000 93%,transparent),linear-gradient(to bottom,transparent,#000 7%,#000 93%,transparent);mask-composite:intersect}
+
+/* Editorial rhythm: one heading, a readable measure, then the evidence. */
+#handoff-design .handoff-pin .handoff-heading{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center;margin-bottom:48px;padding-bottom:32px}
+#handoff-design .handoff-heading h2{margin:0;max-width:none;font-size:32px!important;font-weight:500!important;line-height:1.45!important;letter-spacing:-.025em!important}
+#handoff-design .handoff-title-prefix{display:block;margin-bottom:12px;font-size:14px;line-height:1.5;font-weight:400;letter-spacing:0;color:#62685f}
+#handoff-design .handoff-title-line{display:block;white-space:nowrap}
+#handoff-design .handoff-pin .handoff-heading>p{max-width:30em;margin:0;font-size:17px!important;line-height:1.85!important;letter-spacing:0;color:#3f4740;text-wrap:balance}
+#handoff-design .handoff-observation>h3{font-size:24px!important;font-weight:500!important;line-height:1.5;margin:0 0 14px;letter-spacing:-.015em}
+#handoff-design .handoff-observation>p{max-width:36em;margin:0 0 28px;font-size:16px!important;line-height:1.85!important;letter-spacing:0;color:#3f4740;text-wrap:balance}
+#handoff-design .comic-intro{margin-bottom:24px}
+#handoff-design .comic-intro h4{font-size:18px!important;font-weight:500!important;line-height:1.65;margin:12px 0 0;letter-spacing:0;text-wrap:balance}
+#handoff-design .handoff-observation{margin-bottom:64px;padding-bottom:48px}
+@media(max-width:800px){
+ #handoff-design .handoff-pin .handoff-heading{grid-template-columns:1fr;gap:20px;margin-bottom:36px;padding-bottom:28px}
+ #handoff-design .handoff-heading h2{font-size:28px!important}
+ #handoff-design .handoff-pin .handoff-heading>p{font-size:16px!important;max-width:36em}
+ #handoff-design .handoff-observation>h3{font-size:22px!important}
+ #handoff-design .handoff-observation>p{margin-bottom:24px}
+ #handoff-design .comic-intro h4{font-size:17px!important}
+}
+
+
+/* Keep the introduction together rather than splitting it across the spread. */
+#handoff-design .handoff-pin .handoff-heading{display:block;margin-bottom:44px;padding-bottom:32px}
+#handoff-design .handoff-heading h2{font-size:32px!important;line-height:1.5!important;max-width:100%}
+#handoff-design .handoff-title-prefix{margin-bottom:12px}
+#handoff-design .handoff-title-line{display:inline;white-space:normal}
+#handoff-design .handoff-pin .handoff-heading>p{max-width:42em;margin:18px 0 0;font-size:16px!important;line-height:1.85!important;text-wrap:pretty}
+@media(max-width:800px){
+ #handoff-design .handoff-heading h2{font-size:28px!important;max-width:18em}
+ #handoff-design .handoff-pin .handoff-heading{margin-bottom:32px;padding-bottom:28px}
+ #handoff-design .handoff-pin .handoff-heading>p{margin-top:16px}
+}
+
+#handoff-design .handoff-pin .handoff-heading>p{max-width:38em;text-wrap:balance}
+
+
+#handoff-design .handoff-pin .handoff-heading>p{max-width:none;width:auto;text-wrap:wrap;white-space:normal}
+
+/* The delivery consultant is the viewer in both the film and the evidence panel. */
+#handoff-design .wx-self{margin-top:0}
+#handoff-design .wx-self .wx-link{margin-left:auto;text-align:left}
+#handoff-design .wx-client{margin-top:18px;justify-content:flex-start}

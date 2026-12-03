@@ -1,0 +1,689 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>xMatrix｜全栈工程师用人标准校准</title>
+  <style>
+    :root {
+      --brand: #7C8B62;
+      --brand-strong: #56613F;
+      --brand-deep: #364126;
+      --brand-soft: #E4E8DA;
+      --brand-softest: #EDF0E7;
+      --app: #F1EFE8;
+      --surface: #FAF9F5;
+      --surface-2: #F7F5EF;
+      --text: #252722;
+      --body: #30322D;
+      --secondary: #5C6058;
+      --tertiary: #686C63;
+      --disabled: #9B9B93;
+      --border: #D8D5CC;
+      --border-soft: #E5E2D9;
+      --warning-bg: #F7EBD7;
+      --warning: #8D560C;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body { min-height: 100%; }
+
+    body {
+      margin: 0;
+      display: grid;
+      place-items: center;
+      min-height: 100vh;
+      padding: 18px;
+      background:
+        radial-gradient(circle at 18% 12%, rgba(124,139,98,.11), transparent 31%),
+        linear-gradient(145deg, #E9EAE4, #F4F2EC 60%, #E7E9E1);
+      color: var(--text);
+      font-family: "PingFang SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    button, textarea { font: inherit; }
+    button { -webkit-tap-highlight-color: transparent; }
+
+    .phone {
+      width: min(390px, calc(100vw - 20px));
+      height: min(844px, calc(100vh - 20px));
+      min-height: 720px;
+      overflow: hidden;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      border: 2px solid #31342E;
+      border-radius: 38px;
+      background: var(--app);
+      box-shadow: 0 24px 60px rgba(42,47,38,.18);
+    }
+
+    .status-bar {
+      height: 34px;
+      flex: 0 0 34px;
+      padding: 10px 20px 0;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: -.15px;
+    }
+
+    .status-icons { display: flex; align-items: center; gap: 6px; }
+    .signal { display: flex; gap: 2px; }
+    .signal i { width: 4px; height: 4px; display: block; border-radius: 50%; background: var(--text); }
+
+    .topbar {
+      height: 64px;
+      flex: 0 0 64px;
+      padding: 0 14px;
+      display: grid;
+      grid-template-columns: 44px 1fr 44px;
+      align-items: center;
+      border-bottom: 1px solid var(--border-soft);
+      background: rgba(250,249,245,.86);
+      backdrop-filter: blur(16px);
+    }
+
+    .icon-button {
+      width: 44px;
+      height: 44px;
+      padding: 0;
+      border: 0;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      color: var(--text);
+      background: transparent;
+      cursor: pointer;
+    }
+
+    .icon-button:active { background: var(--brand-softest); }
+    .icon-button svg { width: 21px; height: 21px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+
+    .job-title { min-width: 0; text-align: center; }
+    .job-title strong { display: block; font-size: 15px; line-height: 21px; font-weight: 600; }
+    .job-title span { margin-top: 1px; display: flex; align-items: center; justify-content: center; gap: 5px; color: var(--tertiary); font-size: 10px; line-height: 16px; }
+    .job-title i { width: 6px; height: 6px; border-radius: 50%; background: var(--brand); box-shadow: 0 0 0 3px rgba(124,139,98,.12); }
+
+    .job-state {
+      min-height: 48px;
+      flex: 0 0 48px;
+      padding: 0 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--brand-softest);
+      border-bottom: 1px solid rgba(124,139,98,.10);
+    }
+
+    .job-state-copy { min-width: 0; display: flex; align-items: center; gap: 8px; }
+    .job-state-mark { width: 22px; height: 22px; flex: 0 0 22px; display: grid; place-items: center; border-radius: 7px; background: var(--brand-soft); color: var(--brand-strong); }
+    .job-state-mark svg { width: 13px; height: 13px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .job-state-copy b { display: block; color: var(--brand-deep); font-size: 12px; line-height: 17px; font-weight: 600; }
+    .job-state-copy small { display: block; color: var(--tertiary); font-size: 9px; line-height: 13px; }
+    .jd-link { min-width: 70px; height: 34px; padding: 0 11px; border: 1px solid rgba(86,97,63,.18); border-radius: 999px; background: var(--surface); color: var(--brand-strong); font-size: 11px; font-weight: 600; cursor: pointer; }
+
+    .conversation {
+      flex: 1;
+      min-height: 0;
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      scrollbar-width: none;
+      padding: 14px 16px 96px;
+    }
+    .conversation::-webkit-scrollbar { display: none; }
+
+    .date { margin: 0 0 14px; text-align: center; color: var(--disabled); font-size: 11px; line-height: 18px; }
+
+    .agent-row { display: grid; grid-template-columns: 28px 1fr; gap: 9px; align-items: start; }
+    .agent-avatar {
+      width: 28px;
+      height: 28px;
+      margin-top: 1px;
+      display: grid;
+      place-items: center;
+      position: relative;
+      border-radius: 9px;
+      background: var(--brand-soft);
+      color: var(--brand-strong);
+    }
+    .agent-avatar::before { content: ""; position: absolute; width: 9px; height: 6px; border: 1.5px solid currentColor; border-radius: 3px; top: 10px; left: 9px; }
+    .agent-avatar::after { content: ""; position: absolute; width: 2px; height: 2px; border-radius: 50%; background: currentColor; top: 12px; left: 12px; box-shadow: 4px 0 0 currentColor; }
+    .agent-name { margin-bottom: 5px; display: flex; align-items: center; gap: 6px; color: var(--secondary); font-size: 11px; line-height: 18px; }
+    .agent-name b { color: var(--body); font-weight: 600; }
+    .ai-badge { padding: 1px 5px; border-radius: 5px; background: var(--brand-softest); color: var(--brand-strong); font-size: 9px; }
+    .agent-copy { margin: 0; color: var(--body); font-size: 14px; line-height: 22px; }
+
+    .calibration {
+      margin: 16px 0 0 37px;
+      padding: 16px;
+      border: 1px solid var(--border-soft);
+      border-radius: 18px;
+      background: var(--surface);
+      box-shadow: 0 7px 22px rgba(49,56,43,.07);
+    }
+
+    .calibration-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+    .calibration-head h2 { margin: 0; font-size: 15px; line-height: 22px; font-weight: 600; }
+    .selection-count { flex: 0 0 auto; color: var(--brand-strong); font-size: 11px; font-weight: 600; }
+    .selection-count strong { font-size: 14px; }
+    .helper { margin: 4px 0 12px; color: var(--secondary); font-size: 12px; line-height: 18px; }
+
+    .criteria-input-wrap { position: relative; }
+    #criteriaInput {
+      width: 100%;
+      min-height: 128px;
+      max-height: 128px;
+      resize: none;
+      display: block;
+      padding: 12px 12px 30px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      outline: 0;
+      background: var(--surface-2);
+      color: var(--body);
+      font-size: 13px;
+      line-height: 20px;
+      transition: border-color .16s ease, box-shadow .16s ease, background .16s ease;
+    }
+    #criteriaInput::placeholder { color: #8B8F86; }
+    #criteriaInput:focus { border-color: var(--brand-strong); background: var(--surface); box-shadow: 0 0 0 3px rgba(86,97,63,.10); }
+    .criteria-input-wrap.has-overflow #criteriaInput { padding-right: 52px; }
+    .edit-note { position: absolute; right: 10px; bottom: 8px; color: var(--disabled); font-size: 10px; pointer-events: none; }
+    .expand-input {
+      width: 44px;
+      height: 44px;
+      padding: 0;
+      position: absolute;
+      right: 3px;
+      top: 3px;
+      border: 0;
+      border-radius: 10px;
+      display: none;
+      place-items: center;
+      background: rgba(247,245,239,.92);
+      color: var(--secondary);
+      cursor: pointer;
+    }
+    .criteria-input-wrap.has-overflow .expand-input { display: grid; }
+    .expand-input:active { background: var(--brand-soft); color: var(--brand-deep); }
+    .expand-input svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+
+    .suggestion-head { min-height: 44px; margin-top: 8px; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .suggestion-head span { color: var(--secondary); font-size: 11px; line-height: 18px; }
+    .refresh {
+      min-width: 82px;
+      height: 44px;
+      padding: 0 3px 0 10px;
+      border: 0;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 5px;
+      background: transparent;
+      color: var(--brand-strong);
+      font-size: 11px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .refresh svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; transition: transform .22s ease; }
+    .refresh.spinning svg { transform: rotate(180deg); }
+
+    .chips { min-height: 102px; display: flex; flex-wrap: wrap; align-content: flex-start; gap: 8px 7px; }
+    .chip {
+      min-height: 36px;
+      padding: 7px 11px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: var(--surface);
+      color: var(--body);
+      font-size: 12px;
+      line-height: 18px;
+      cursor: pointer;
+      transition: background .16s ease, color .16s ease, border-color .16s ease, transform .12s ease;
+    }
+    .chip:active { transform: scale(.98); }
+    .chip[aria-pressed="true"] { padding-left: 9px; border-color: var(--brand); background: var(--brand-soft); color: var(--brand-deep); font-weight: 600; }
+    .chip[aria-pressed="true"]::before { content: "✓"; margin-right: 5px; }
+
+    .page-dots { height: 22px; display: flex; align-items: center; justify-content: center; gap: 5px; }
+    .page-dots i { width: 5px; height: 5px; border-radius: 99px; background: #C9CCC3; transition: width .18s ease, background .18s ease; }
+    .page-dots i.active { width: 16px; background: var(--brand); }
+
+    .submit {
+      width: 100%;
+      height: 46px;
+      margin-top: 4px;
+      border: 0;
+      border-radius: 14px;
+      background: var(--brand-strong);
+      color: var(--surface);
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: opacity .16s ease, transform .12s ease, background .16s ease;
+    }
+    .submit:disabled { background: #D5D7D0; color: #888C84; cursor: default; }
+    .submit:not(:disabled):active { background: var(--brand-deep); transform: translateY(1px); }
+    .privacy { margin: 8px 0 0; color: var(--disabled); text-align: center; font-size: 10px; line-height: 16px; }
+
+    .composer {
+      position: absolute;
+      z-index: 5;
+      left: 12px;
+      right: 12px;
+      bottom: 8px;
+      height: 54px;
+      padding: 0 8px 0 14px;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      border-radius: 999px;
+      background: var(--surface);
+      box-shadow: 0 8px 28px rgba(49,56,43,.15);
+    }
+    .composer-plus, .composer-mic, .composer-send { width: 38px; height: 38px; flex: 0 0 38px; padding: 0; border: 0; border-radius: 50%; display: grid; place-items: center; color: var(--secondary); cursor: pointer; }
+    .composer-plus { background: var(--surface-2); font-size: 24px; font-weight: 300; }
+    .composer-mic { background: var(--brand-soft); color: var(--brand-strong); }
+    .composer-send { background: #D5D7D0; color: var(--surface); }
+    .composer svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+    .composer-placeholder { min-width: 0; flex: 1; overflow: hidden; color: #8B8F86; font-size: 12px; white-space: nowrap; text-overflow: ellipsis; }
+
+    .toast {
+      position: absolute;
+      z-index: 20;
+      left: 50%;
+      bottom: 76px;
+      min-width: 190px;
+      max-width: calc(100% - 48px);
+      padding: 10px 14px;
+      border-radius: 12px;
+      background: rgba(48,50,45,.94);
+      color: var(--surface);
+      text-align: center;
+      font-size: 12px;
+      line-height: 18px;
+      opacity: 0;
+      transform: translate(-50%, 8px);
+      pointer-events: none;
+      transition: opacity .18s ease, transform .18s ease;
+    }
+    .toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+    .success-card { display: none; margin: 16px 0 0 37px; padding: 16px; border-radius: 18px; background: var(--brand-softest); color: var(--body); }
+    .success-card.show { display: block; animation: enter .22s ease-out both; }
+    .success-card b { display: block; color: var(--brand-deep); font-size: 14px; line-height: 21px; }
+    .success-card p { margin: 5px 0 0; color: var(--secondary); font-size: 12px; line-height: 19px; }
+    @keyframes enter { from { opacity: 0; transform: translateY(7px); } to { opacity: 1; transform: none; } }
+
+    .editor-view {
+      position: absolute;
+      z-index: 30;
+      inset: 0;
+      display: flex;
+      align-items: flex-end;
+      background: rgba(37,39,34,0);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity .22s ease, background .22s ease, visibility .22s ease;
+    }
+    .editor-view.open {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      background: rgba(37,39,34,.42);
+    }
+    .editor-sheet {
+      width: 100%;
+      height: min(74%, 630px);
+      min-height: 500px;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      border-radius: 24px 24px 0 0;
+      background: var(--app);
+      box-shadow: 0 -12px 36px rgba(37,39,34,.20);
+      transform: translateY(100%);
+      transition: transform .26s ease-out;
+    }
+    .editor-view.open .editor-sheet { transform: translateY(0); }
+    .sheet-handle {
+      width: 40px;
+      height: 4px;
+      flex: 0 0 4px;
+      margin: 10px auto 2px;
+      border-radius: 999px;
+      background: #C8C9C1;
+    }
+    .editor-top {
+      min-height: 60px;
+      flex: 0 0 60px;
+      padding: 0 10px;
+      display: grid;
+      grid-template-columns: 48px 1fr 64px;
+      align-items: center;
+      border-bottom: 1px solid var(--border-soft);
+      background: var(--app);
+    }
+    .editor-back {
+      width: 48px;
+      height: 48px;
+      padding: 0;
+      border: 0;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: transparent;
+      color: var(--text);
+      cursor: pointer;
+    }
+    .editor-back:active { background: var(--brand-softest); }
+    .editor-back svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+    .editor-title { text-align: center; }
+    .editor-title b { display: block; font-size: 15px; line-height: 21px; font-weight: 600; }
+    .editor-title small { display: block; margin-top: 1px; color: var(--tertiary); font-size: 10px; line-height: 15px; }
+    .editor-done {
+      min-width: 60px;
+      height: 48px;
+      padding: 0 8px;
+      border: 0;
+      border-radius: 12px;
+      background: transparent;
+      color: var(--brand-strong);
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .editor-done:active { background: var(--brand-softest); }
+    .editor-body { flex: 1; min-height: 0; padding: 20px 16px 16px; display: flex; flex-direction: column; }
+    .editor-guidance { margin: 0 4px 12px; color: var(--secondary); font-size: 12px; line-height: 19px; }
+    #expandedInput {
+      width: 100%;
+      flex: 1;
+      min-height: 260px;
+      resize: none;
+      padding: 16px;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      outline: 0;
+      background: var(--surface);
+      color: var(--body);
+      font-size: 15px;
+      line-height: 24px;
+    }
+    #expandedInput:focus { border-color: var(--brand-strong); box-shadow: 0 0 0 3px rgba(86,97,63,.10); }
+    .editor-footnote { margin: 10px 4px 0; color: var(--disabled); font-size: 11px; line-height: 17px; }
+
+    @media (max-width: 430px) {
+      body { padding: 0; background: var(--app); }
+      .phone { width: 100vw; height: 100dvh; min-height: 640px; border: 0; border-radius: 0; box-shadow: none; }
+    }
+
+    @media (max-width: 365px) {
+      .calibration { margin-left: 0; }
+      .agent-row { grid-template-columns: 26px 1fr; gap: 8px; }
+      .agent-avatar { width: 26px; height: 26px; }
+      .agent-avatar::before { left: 8px; top: 9px; }
+      .agent-avatar::after { left: 11px; top: 11px; }
+      .chip { padding-inline: 9px; font-size: 11px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <main class="phone" aria-label="xMatrix 全栈工程师招聘任务">
+    <div class="status-bar" aria-hidden="true">
+      <span>9:41</span>
+      <span class="status-icons"><span class="signal"><i></i><i></i><i></i></span><span>Wi-Fi</span><span>92%</span></span>
+    </div>
+
+    <header class="topbar">
+      <button class="icon-button" aria-label="打开菜单">
+        <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+      </button>
+      <div class="job-title">
+        <strong>全栈工程师</strong>
+        <span><i></i>新 JD 已发布 · 可管理</span>
+      </div>
+      <button class="icon-button" aria-label="更多操作">
+        <svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1"></circle><circle cx="12" cy="12" r="1"></circle><circle cx="19" cy="12" r="1"></circle></svg>
+      </button>
+    </header>
+
+    <div class="job-state">
+      <div class="job-state-copy">
+        <span class="job-state-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M6 3h9l3 3v15H6zM15 3v4h4M9 12h6M9 16h6"></path></svg>
+        </span>
+        <span><b>JD 已生成</b><small>正在校准候选人筛选标准</small></span>
+      </div>
+      <button class="jd-link" type="button">查看 JD</button>
+    </div>
+
+    <section class="conversation" id="conversation">
+      <div class="date">今天</div>
+
+      <div class="agent-row">
+        <span class="agent-avatar" aria-hidden="true"></span>
+        <div>
+          <div class="agent-name"><b>招聘助理</b><span class="ai-badge">AI</span></div>
+          <p class="agent-copy">JD 已经生成。为了让后续推荐更接近你的真实用人标准，除了学历、年限等基础门槛，请再告诉我：你判断一位候选人是否值得推进时，最看重的三条标准是什么？</p>
+        </div>
+      </div>
+
+      <section class="calibration" id="calibration" aria-labelledby="calibrationTitle">
+        <div class="calibration-head">
+          <h2 id="calibrationTitle">补充三条核心标准</h2>
+          <span class="selection-count">已选 <strong id="count">0</strong> 条</span>
+        </div>
+        <p class="helper">点击下方建议即可填入，可多选，也可以直接输入或修改。</p>
+
+        <div class="criteria-input-wrap">
+          <textarea id="criteriaInput" aria-label="最看重的三条候选人标准" placeholder="例如：真正做过能自主规划、调用工具并完成业务任务的生产级 Agent……"></textarea>
+          <button class="expand-input" id="expandInput" type="button" aria-label="展开编辑" aria-expanded="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5"></path></svg>
+          </button>
+          <span class="edit-note">内容可编辑</span>
+        </div>
+
+        <div class="suggestion-head">
+          <span>Agent 根据 JD 优先推荐</span>
+          <button class="refresh" id="refresh" type="button" aria-label="换一批推荐标准">
+            <span>换一批 <b id="pageLabel">1/3</b></span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5M6.1 9a7 7 0 0 1 11.7-2L20 12M4 12l2.2 5a7 7 0 0 0 11.7-2"></path></svg>
+          </button>
+        </div>
+
+        <div class="chips" id="chips" aria-live="polite"></div>
+        <div class="page-dots" id="dots" aria-hidden="true"><i class="active"></i><i></i><i></i></div>
+
+        <button class="submit" id="submit" type="button" disabled>确认并生成筛选方向</button>
+        <p class="privacy">提交后，Agent 会将你的表达归纳为 3 个可用于搜索和排序的方向</p>
+      </section>
+
+      <section class="success-card" id="success" aria-live="polite">
+        <b>已收到，我会先整理成三个筛选方向</b>
+        <p>下一步会用边界样本与你快速校准，再开始推荐真实候选人。</p>
+      </section>
+    </section>
+
+    <section class="editor-view" id="editorView" aria-hidden="true" aria-label="核心标准编辑抽屉">
+      <div class="editor-sheet" role="dialog" aria-modal="true" aria-labelledby="editorSheetTitle">
+        <span class="sheet-handle" aria-hidden="true"></span>
+        <header class="editor-top">
+          <button class="editor-back" id="editorBack" type="button" aria-label="收起并保留内容">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+          </button>
+          <div class="editor-title"><b id="editorSheetTitle">编辑核心标准</b><small>已选 <span id="expandedCount">0</span> 条建议</small></div>
+          <button class="editor-done" id="editorDone" type="button">完成</button>
+        </header>
+        <div class="editor-body">
+          <p class="editor-guidance">可以继续补充、删减或调整措辞。收起后会保留当前内容。</p>
+          <textarea id="expandedInput" aria-label="展开编辑最看重的候选人标准"></textarea>
+          <p class="editor-footnote">Agent 会结合全部反馈，归纳为三个用于人才搜索和排序的核心方向。</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="composer" aria-hidden="true">
+      <button class="composer-plus" type="button" tabindex="-1">＋</button>
+      <span class="composer-placeholder">继续补充招聘要求…</span>
+      <button class="composer-mic" type="button" tabindex="-1">
+        <svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"></rect><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3M9 21h6"></path></svg>
+      </button>
+      <button class="composer-send" type="button" tabindex="-1">
+        <svg viewBox="0 0 24 24"><path d="M12 19V5M6.5 10.5 12 5l5.5 5.5"></path></svg>
+      </button>
+    </div>
+
+  </main>
+
+  <script>
+    const groups = [
+      [
+        ["生产级 AI Agent", "亲自参与过生产级 AI Agent 的设计、开发和上线，而不只是调用大模型 API 或完成 Demo。"],
+        ["自主执行型 Agent", "做过能够自主规划、多步骤执行、调用工具并完成业务任务的 Agent，而不只是 RAG 问答或固定工作流。"],
+        ["Engineer Lead 带队", "实际承担过工程团队的任务拆解、技术决策、Code Review、质量管理和成员培养。"],
+        ["端到端项目 Owner", "独立主导过复杂项目从需求澄清、方案设计、开发实施到上线运维和结果复盘的完整流程。"],
+        ["高并发生产经验", "负责过日活万级或 QPS 500 以上的真实生产系统，并实际处理过性能瓶颈、容量规划和扩容问题。"]
+      ],
+      [
+        ["Agent 核心模块开发", "不仅负责管理或技术选型，还亲自开发过 Agent 编排、工具调用、状态管理、评测或异常恢复等核心模块。"],
+        ["Python + Node.js 双栈", "Python 和 Node.js 都具备真实生产开发经验，而不是只精通其中一种、另一种仅能维护。"],
+        ["云平台与生产运维", "能够独立负责云资源、CI/CD、监控告警、故障处理和生产值班，而不依赖专职运维团队。"],
+        ["早期创业团队经验", "在 A 轮前或小型创业团队工作过，能够在资源有限、需求变化快、职责边界不清晰的环境中独立推进。"],
+        ["分布式架构能力", "能够独立设计微服务、缓存、消息队列、数据库和异步任务方案，并清晰说明技术取舍。"]
+      ],
+      [
+        ["正式人员管理", "正式管理过工程师，并负责过招聘、绩效反馈、晋升或团队建设，而不只是担任项目技术负责人。"],
+        ["保持较高编码占比", "即使承担 Lead 职责，仍能亲自完成核心模块开发、疑难问题排查和关键代码评审。"],
+        ["B2B SaaS 工程经验", "做过多租户、权限、订阅计费、数据隔离等 B2B SaaS 核心能力，并理解企业客户交付要求。"],
+        ["全栈交付能力", "核心能力偏后端，但能够使用 React 或 Vue 独立完成前端模块、接口联调和全链路功能交付。"],
+        ["产品与算法协作", "能够与产品、算法团队共同拆解业务目标、制定技术路线并推动版本按期上线。"]
+      ]
+    ];
+
+    const input = document.getElementById("criteriaInput");
+    const inputWrap = document.querySelector(".criteria-input-wrap");
+    const expandInput = document.getElementById("expandInput");
+    const editorView = document.getElementById("editorView");
+    const editorBack = document.getElementById("editorBack");
+    const editorDone = document.getElementById("editorDone");
+    const expandedInput = document.getElementById("expandedInput");
+    const expandedCount = document.getElementById("expandedCount");
+    const chips = document.getElementById("chips");
+    const count = document.getElementById("count");
+    const refresh = document.getElementById("refresh");
+    const pageLabel = document.getElementById("pageLabel");
+    const dots = [...document.querySelectorAll("#dots i")];
+    const submit = document.getElementById("submit");
+    const success = document.getElementById("success");
+    const calibration = document.getElementById("calibration");
+    const conversation = document.getElementById("conversation");
+    const selected = new Map();
+    let page = 0;
+
+    function renderChips() {
+      chips.innerHTML = "";
+      groups[page].forEach(([label, detail]) => {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "chip";
+        button.textContent = label;
+        button.setAttribute("aria-pressed", selected.has(label) ? "true" : "false");
+        button.addEventListener("click", () => toggleCriterion(label, detail));
+        chips.appendChild(button);
+      });
+      pageLabel.textContent = `${page + 1}/3`;
+      dots.forEach((dot, index) => dot.classList.toggle("active", index === page));
+    }
+
+    function toggleCriterion(label, detail) {
+      if (selected.has(label)) {
+        const original = selected.get(label);
+        selected.delete(label);
+        const lines = input.value.split("\n").filter(line => line.trim() !== original.trim());
+        input.value = lines.join("\n").replace(/^\s+|\s+$/g, "");
+      } else {
+        const line = `• ${detail}`;
+        selected.set(label, line);
+        input.value = input.value.trim() ? `${input.value.trim()}\n${line}` : line;
+      }
+      updateState();
+      renderChips();
+      input.focus({ preventScroll: true });
+    }
+
+    function updateState() {
+      count.textContent = selected.size;
+      expandedCount.textContent = selected.size;
+      submit.disabled = !input.value.trim();
+      requestAnimationFrame(updateExpandControl);
+    }
+
+    function updateExpandControl() {
+      const hasOverflow = input.scrollHeight > input.clientHeight + 2;
+      inputWrap.classList.toggle("has-overflow", hasOverflow);
+      expandInput.setAttribute("aria-expanded", editorView.classList.contains("open") ? "true" : "false");
+    }
+
+    function openEditor() {
+      expandedInput.value = input.value;
+      editorView.classList.add("open");
+      editorView.setAttribute("aria-hidden", "false");
+      expandInput.setAttribute("aria-expanded", "true");
+      setTimeout(() => expandedInput.focus(), 40);
+    }
+
+    function closeEditor() {
+      input.value = expandedInput.value;
+      editorView.classList.remove("open");
+      editorView.setAttribute("aria-hidden", "true");
+      expandInput.setAttribute("aria-expanded", "false");
+      updateState();
+      setTimeout(() => input.focus({ preventScroll: true }), 20);
+    }
+
+    refresh.addEventListener("click", () => {
+      page = (page + 1) % groups.length;
+      refresh.classList.add("spinning");
+      setTimeout(() => refresh.classList.remove("spinning"), 240);
+      renderChips();
+    });
+
+    input.addEventListener("input", updateState);
+    expandInput.addEventListener("click", openEditor);
+    expandedInput.addEventListener("input", () => {
+      input.value = expandedInput.value;
+      updateState();
+    });
+    editorBack.addEventListener("click", closeEditor);
+    editorDone.addEventListener("click", closeEditor);
+    editorView.addEventListener("click", event => {
+      if (event.target === editorView) closeEditor();
+    });
+    document.addEventListener("keydown", event => {
+      if (event.key === "Escape" && editorView.classList.contains("open")) closeEditor();
+    });
+
+    submit.addEventListener("click", () => {
+      if (!input.value.trim()) return;
+      calibration.hidden = true;
+      success.classList.add("show");
+      setTimeout(() => conversation.scrollTo({ top: conversation.scrollHeight, behavior: "smooth" }), 10);
+    });
+
+    renderChips();
+    updateExpandControl();
+  </script>
+</body>
+</html>

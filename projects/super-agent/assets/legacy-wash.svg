@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+<defs>
+ <filter id="wash" x="-25%" y="-25%" width="150%" height="150%"><feTurbulence type="fractalNoise" baseFrequency=".013 .021" numOctaves="3" seed="18" result="noise"/><feDisplacementMap in="SourceGraphic" in2="noise" scale="68"/><feGaussianBlur stdDeviation="9"/></filter>
+ <filter id="paper"><feTurbulence type="fractalNoise" baseFrequency=".65" numOctaves="3" seed="4"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".055"/></feComponentTransfer><feBlend in="SourceGraphic" mode="multiply"/></filter>
+</defs>
+<rect width="1200" height="900" fill="#e9e5d9"/>
+<g filter="url(#wash)">
+ <path d="M-100 140 Q300 -130 590 140 T1300 40 L1330 480 Q950 330 660 460 T-80 570Z" fill="#c3cbb6" opacity=".75"/>
+ <path d="M-80 650 Q140 320 410 490 T950 640 L1220 950H-80Z" fill="#d5b99d" opacity=".57"/>
+ <path d="M830 -80 Q560 200 850 390 T1190 800 L1300 -80Z" fill="#8faaa2" opacity=".28"/>
+ <path d="M-90 740 Q320 520 680 710 T1290 710" fill="none" stroke="#f6efdf" stroke-width="116" opacity=".55"/>
+</g>
+<rect width="1200" height="900" fill="#f2eadb" opacity=".16" filter="url(#paper)"/>
+</svg>

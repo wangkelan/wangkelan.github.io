@@ -1,0 +1,92 @@
+/* Round 1: shared editorial foundation. Content, scene geometry and motion stay local. */
+:root{
+ --vf-width:1360px;--portfolio-width:var(--vf-width);--vf-reading:640px;
+ --layout-columns:12;--layout-gutter:clamp(28px,3vw,56px);--layout-gap:clamp(24px,2.5vw,40px);
+ --vf-chapter-space:104px;--space-section:clamp(88px,6vw,112px);--space-module:48px;
+ --type-hero:clamp(48px,3.6vw,56px);--type-section:clamp(34px,2.5vw,40px);
+ --type-subheading:clamp(24px,1.8vw,28px);--type-card:20px;
+ --type-body:17px;--type-support:14px;--type-caption:14px;--type-micro:13px;
+ --type-leading:1.85;--type-heading-leading:1.35;--type-paragraph-gap:20px;
+ --case-heading:var(--type-section);--case-subheading:var(--type-subheading);
+ --vf-radius-stage:12px;--vf-shadow:0 3px 16px rgb(40 45 39 / .035);
+}
+body{font-family:var(--vf-font);color:var(--vf-ink);background:#faf9f6}
+/* Different compositions share edges, rather than becoming identical columns. */
+main>:is(#project-overview,.legacy-section,.problem-synthesis,#experience,#task-entry-rules,#candidate-reading),
+.case-completion>:is(#agent-response-rules,#action-design,#team-design,#delivery-design,#candidate-iteration,#product-scope-depth,#outcome){
+ width:calc(100% - var(--layout-gutter)*2)!important;max-width:var(--vf-width)!important;margin-inline:auto!important;box-sizing:border-box;
+}
+main>.legacy-section{padding-top:var(--space-section);padding-bottom:0}
+#legacy-title.content-legacy{width:100%!important;max-width:none!important;margin-inline:0!important;margin-bottom:var(--space-section)}
+#design-premise.problem-opening{padding-block:var(--space-section);padding-inline:max(var(--layout-gutter),calc((100% - var(--vf-width))/2));margin-top:0}
+#design-premise .premise-copy{max-width:var(--vf-width);margin-inline:auto;gap:var(--layout-gap)}
+#project-overview.overview-crafted{padding-block:var(--space-section)}
+#project-overview.overview-crafted .overview-intro{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--layout-gap);row-gap:20px}
+#project-overview.overview-crafted .overview-intro :is(h2,p){grid-column:1/10}
+#project-overview.overview-crafted .overview-concept{grid-column:10/13;grid-row:1/3}
+#project-overview.overview-crafted .overview-facts{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--layout-gap);margin-top:48px!important}
+#project-overview.overview-crafted .overview-facts>div:nth-child(1){grid-column:span 3}
+#project-overview.overview-crafted .overview-facts>div:nth-child(2){grid-column:span 5}
+#project-overview.overview-crafted .overview-facts>div:nth-child(3){grid-column:span 4}
+:is(#experience,#candidate-reading,#action-design,#team-design).design-chapter,
+:is(#task-entry-rules,#agent-response-rules,#delivery-design,#product-scope-depth,#outcome){padding-block:var(--space-section)!important}
+#candidate-iteration .ie-act{padding-block:var(--space-section)}
+/* Narrative scale only. Embedded product UI remains at its native density. */
+.case-opening.hg-hero h1{font-size:var(--type-hero)!important;font-weight:500!important;line-height:1.25!important;letter-spacing:-.035em}
+main h2:not(:where(.structure-figure *,.pd *,.rp *,.decision-product *,.action-window *,.team-workspace *,.review-demo *,.reading-workbench *,.hg-preview *,.av-stage *,.review-comparison *,.ra-candidate *)){
+ font-family:var(--vf-font);font-size:var(--type-section)!important;font-weight:500!important;line-height:1.35!important;letter-spacing:-.025em!important;text-wrap:balance;
+}
+main h3:not(:where(.structure-figure *,.pd *,.rp *,.decision-product *,.action-window *,.team-workspace *,.review-demo *,.reading-workbench *,.hg-preview *,.av-stage *,.review-comparison *,.ra-candidate *,.handoff-window *,.handoff-contact *,.handoff-schedule *,.handoff-record *)){
+ font-weight:500!important;line-height:1.45!important;
+}
+#experience .design-turn-copy h2,:is(#candidate-reading,#action-design,#team-design)>.chapter-opening h2{font-weight:500!important;font-size:var(--type-section)!important;line-height:1.35!important}
+#project-overview .overview-intro h2{max-width:24em}
+#project-overview .overview-facts dt{font-size:20px!important;font-weight:500!important}
+#candidate-iteration :is(.ie-intro,.ie-change-heading,.ie-rhythm-copy) p{font-size:17px!important;line-height:1.85!important;color:var(--vf-body)!important}
+#candidate-iteration .ie-rhythm-copy h3{font-size:var(--type-subheading)!important}
+:is(#task-entry-rules,#agent-response-rules,#recruitment-continuity,#attention-and-resume,#product-scope-depth)>.analysis-heading h2,
+#candidate-iteration #ie-rhythms-title{font-size:var(--type-subheading)!important;line-height:1.45!important;font-weight:500!important}
+:is(.analysis-heading,.chapter-intro,.contribution-heading) p{margin-top:20px}
+#agent-response-rules .ra-read,#agent-response-rules .ra-follow,#recruitment-continuity,#attention-and-resume{max-width:100%;box-sizing:border-box}
+/* Preserve the old-product story, remove its two decorative offset sheets. */
+#legacy-title.content-legacy .legacy-story-layout{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--layout-gap);align-items:start}
+#legacy-title.content-legacy .legacy-editorial{grid-column:1/5;grid-row:1;padding-top:12px}
+#legacy-title.content-legacy .reading-workbench{grid-column:5/13;grid-row:1}
+#legacy-title.content-legacy .legacy-editorial .reading-heading h2{font-size:clamp(30px,2.2vw,36px)!important;line-height:1.4!important;font-weight:500!important;letter-spacing:-.035em!important;margin-bottom:20px}
+#legacy-title.content-legacy .reading-heading h2 span{white-space:normal;text-wrap:balance}
+#legacy-title.content-legacy .legacy-editorial .content-lead{font-size:17px!important;line-height:1.85!important;max-width:23em}
+#legacy-title.content-legacy .legacy-editorial .reading-heading{margin-bottom:40px}
+#legacy-title.content-legacy .legacy-editorial .legacy-story-note h3{font-size:18px!important;line-height:1.5!important}
+#legacy-title.content-legacy .legacy-editorial .legacy-story-note.is-current button{font-weight:500}
+#legacy-title.content-legacy .reading-canvas{margin:0!important;background:transparent!important;border:0;box-shadow:none;border-radius:10px}
+#legacy-title.content-legacy .reading-canvas::before,#legacy-title.content-legacy .reading-canvas::after{display:none!important}
+#legacy-title.content-legacy .legacy-scene{background:transparent!important;border:0;box-shadow:none;border-radius:10px}
+#legacy-title.content-legacy .legacy-scene .layer-list,#legacy-title.content-legacy .legacy-scene .layer-detail{inset:0!important;border:1px solid #e2dfd8;border-radius:10px}
+/* One quiet surrounding surface; do not restyle cards inside product screenshots. */
+#project-overview .overview-product>button{border-radius:10px;box-shadow:none}
+#experience.task-decision-chapter .structure-figure{border-radius:12px;background:#f1f0eb;padding:24px;border:0;box-shadow:none}
+#experience.task-decision-chapter .structure-grid{background:none;border:0;box-shadow:none;padding:0}
+#delivery-design .contribution-primary figure{background:none;padding:0;box-shadow:none}
+#candidate-iteration .ie-hero-card{box-shadow:none}
+@media(max-width:1100px){
+ #project-overview.overview-crafted .overview-intro :is(h2,p){grid-column:1/9}
+ #project-overview.overview-crafted .overview-concept{grid-column:9/13}
+}
+@media(max-width:900px){
+ :root{--layout-gutter:24px;--layout-gap:24px;--space-section:72px;--type-section:32px;--type-body:16px}
+ #legacy-title.content-legacy .legacy-story-layout{grid-template-columns:1fr}
+ #legacy-title.content-legacy .legacy-editorial{grid-column:1;grid-row:1}
+ #legacy-title.content-legacy .reading-workbench{grid-column:1;grid-row:2}
+ #project-overview.overview-crafted .overview-facts{grid-template-columns:1fr}
+ #project-overview.overview-crafted .overview-facts>div:nth-child(n){grid-column:1}
+}
+@media(max-width:600px){
+ :root{--layout-gutter:20px;--type-hero:40px;--type-section:30px;--type-subheading:24px;--space-section:64px}
+ #project-overview.overview-crafted .overview-intro{grid-template-columns:1fr}
+ #project-overview.overview-crafted .overview-intro :is(h2,p),#project-overview.overview-crafted .overview-concept{grid-column:1;grid-row:auto}
+ #project-overview.overview-crafted .overview-concept{max-width:220px;justify-self:center}
+ #legacy-title.content-legacy .legacy-editorial .reading-heading h2{font-size:28px!important}
+}
+/* Keep in-page anchor spacing after removing the chapter directory. */
+
+#project-overview,#design-premise,#experience,#agent-response-rules,#attention-and-resume,#candidate-iteration{scroll-margin-top:40px}

@@ -1,0 +1,13 @@
+打开 index.html 即可预览。将整个 portfolio 文件夹一起移动，或将其中的内容放到 GitHub Pages 的发布目录。网站无需安装依赖或构建。
+
+首页和项目
+index.html 是首页。搜索现有英文标题即可编辑对应文案。四个项目的详情分别是 super-agent.html、mobile.html、music.html、liuyu.html。文件中的 story 段落对应左侧章节目录。项目文案为根据现有资料整理的初稿，可直接覆盖。
+
+更换封面
+在 assets 下新建 media 文件夹，放入图片或 MP4。找到对应项目的 mount 元素，保留外层 mount 和 stage，将 stage 内的占位内容替换为 <img src="assets/media/文件名.webp" alt="画面说明">。详情里的 empty-figure 也可以替换为图片。视频使用 <video controls playsinline preload="metadata" src="assets/media/文件名.mp4"></video>。自动播放须尊重减少动态偏好。
+
+更多创作
+playground.html 是更多创作页面，已有视觉设计、设计规范、工具与 Skill 三个分类。每个分类目前为明确的占位区。后续可将对应 creative-placeholder 元素替换为作品图片、视频或详情链接。首页 index.html 中的 creative-links 是三个分类入口。
+
+样式与交互
+assets/style.css 集中定义字体、颜色、断点、字块、项目和详情页排版。assets/site.js 负责拖动、放大、快捷跳转、主题和占位动效。顶部与底部都是各 HTML 文件中的普通链接。字体和像素插图均保存在 assets 中。

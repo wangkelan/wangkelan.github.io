@@ -1,0 +1,200 @@
+
+#handoff-design .handoff-demo{margin:0 0 72px}
+#handoff-design .hm-stage{position:relative;height:590px;overflow:hidden;border-radius:12px;background:#a7aaa0 url('assets/monet-seine-giverny.jpg') center 65%/cover;isolation:isolate}
+#handoff-design .hm-scene{position:absolute;inset:36px max(32px,calc((100% - 940px)/2)) 70px;display:flex;align-items:center;opacity:0;visibility:hidden;transform:translateY(18px) scale(.985);transition:opacity .28s ease,transform .42s cubic-bezier(.22,1,.36,1),visibility .28s;pointer-events:none}
+#handoff-design .hm-scene.is-active{opacity:1;visibility:visible;transform:none}
+#handoff-design .hm-scene>div{width:100%;max-height:100%;overflow:hidden;border:1px solid #dedfd5;border-radius:10px;box-shadow:0 16px 40px #20281e30;background:#faf9f6}
+#handoff-design .hm-scene .handoff-window-head{padding:18px 28px}
+#handoff-design .hm-scene .handoff-product-body{padding:18px 28px}
+#handoff-design .hm-scene .handoff-talent .handoff-person{padding:14px 10px;display:flex!important}
+#handoff-design .hm-scene .handoff-person>div:first-of-type{flex:1}
+#handoff-design .hm-scene .handoff-person>b{font-size:26px}
+#handoff-design .hm-scene .handoff-person strong{font-size:18px}
+#handoff-design .hm-scene .handoff-share{margin-top:8px;padding-top:12px}
+#handoff-design .hm-action{color:#fff;background:#7c8b62;border-radius:6px;padding:9px 18px!important;margin-left:auto;width:max-content;font-size:14px;transition:background .3s,box-shadow .3s}
+#handoff-design .hm-click .hm-scene.is-active .hm-action{background:#5f704e;box-shadow:0 0 0 5px #7c8b6226}
+#handoff-design .hm-scene .wx-head{padding:20px 28px;background:#f7f7f2}
+#handoff-design .hm-scene .wx-thread{padding:28px;min-height:320px}
+#handoff-design .hm-scene .wx-link{max-width:540px}
+#handoff-design .hm-scene .wx-message p{font-size:16px!important}
+#handoff-design .hm-scene .wx-client,#handoff-design .hm-scene .handoff-time{opacity:0;transform:translateY(10px);transition:opacity .45s,transform .55s}
+#handoff-design .hm-scene .hm-reveal{opacity:1;transform:none}
+#handoff-design .hm-scene .handoff-coordination{padding:32px;gap:40px}
+#handoff-design .hm-scene .handoff-coordination p{font-size:16px;line-height:1.8}
+#handoff-design .hm-scene .handoff-time{margin-top:24px}
+#handoff-design .hm-scene .handoff-facts>div{padding:10px 0}
+#handoff-design .hm-scene .handoff-state{padding:16px 0;margin:12px 0}
+#handoff-design .hm-note{position:absolute;bottom:20px;left:24px;right:24px;text-align:center;font-size:15px;line-height:1.6;color:#fff;text-shadow:0 1px 6px #000;pointer-events:none}
+#handoff-design .hm-cursor{position:absolute;left:0;top:0;width:26px;height:30px;z-index:8;pointer-events:none;transition:opacity .2s;filter:drop-shadow(0 2px 2px #0004)}
+#handoff-design .hm-cursor svg{width:100%;height:100%}
+#handoff-design .hm-cursor i{position:absolute;left:-14px;top:-14px;width:32px;height:32px;border:2px solid #7c8b62;border-radius:50%;opacity:0}
+#handoff-design .hm-click .hm-cursor i{animation:hm-press .5s ease-out both}
+@keyframes hm-press{from{opacity:.85;transform:scale(.3)}to{opacity:0;transform:scale(1.7)}}
+#handoff-design .hm-controls{display:flex;justify-content:space-between;gap:32px;margin-top:20px;align-items:center}
+#handoff-design .hm-steps{display:flex;gap:28px}
+#handoff-design .hm-controls button{position:relative;padding:8px 0 12px;border:0;background:none;color:#62685f;font:inherit;font-size:14px;cursor:pointer}
+#handoff-design .hm-controls button:focus-visible{outline:2px solid #7c8b62;outline-offset:5px}
+#handoff-design .hm-steps button span{font-size:12px;margin-right:8px;color:#7c8b62}
+#handoff-design .hm-steps button i{position:absolute;bottom:0;left:0;height:2px;width:var(--progress,0);background:#7c8b62}
+#handoff-design .hm-steps button[aria-current=step]{color:#282d27}
+#handoff-design .hm-playback{display:flex;gap:24px;flex-shrink:0}
+@media(max-width:700px){
+ #handoff-design .hm-stage{height:620px;border-radius:8px}
+ #handoff-design .hm-scene{inset:20px 12px 72px;align-items:center}
+ #handoff-design .hm-scene .handoff-window-head,#handoff-design .hm-scene .handoff-product-body{padding:16px}
+ #handoff-design .hm-scene .handoff-job-select{font-size:10px}
+ #handoff-design .hm-scene .handoff-person strong{font-size:16px}
+ #handoff-design .hm-scene .handoff-person>b{font-size:23px}
+ #handoff-design .hm-scene .handoff-coordination{grid-template-columns:1fr;padding:18px;gap:16px}
+ #handoff-design .hm-scene .handoff-schedule{padding:16px 0 0;border-left:0;border-top:1px solid #dedfd5}
+ #handoff-design .hm-scene .handoff-coordination p{font-size:14px;margin:10px 0}
+ #handoff-design .hm-scene .handoff-time{margin-top:12px;padding:12px;display:flex;align-items:center;gap:14px}
+ #handoff-design .hm-scene .handoff-time b{font-size:26px}
+ #handoff-design .hm-scene .wx-thread{padding:16px;min-height:0}
+ #handoff-design .hm-scene .wx-message p{font-size:14px!important}
+ #handoff-design .hm-controls{flex-wrap:wrap;gap:12px;margin-top:12px}
+ #handoff-design .hm-steps{gap:14px;justify-content:space-between;width:100%}
+ #handoff-design .hm-steps button{font-size:12px}
+ #handoff-design .hm-steps button span{display:none}
+ #handoff-design .hm-playback{margin-left:auto}
+ #handoff-design .hm-note{font-size:13px;bottom:22px;left:16px;right:16px}
+ #handoff-design .handoff-demo{margin-bottom:48px}
+}
+@media(prefers-reduced-motion:reduce){#handoff-design .hm-scene,#handoff-design .hm-scene *{transition:none!important}#handoff-design .hm-cursor{display:none}}
+#handoff-design .hm-scenes svg{width:18px;height:18px;flex-shrink:0}
+#handoff-design .hm-stage{background:#a7aaa0}
+#handoff-design .hm-stage::before{content:"";position:absolute;inset:-3%;z-index:-1;background:url('assets/monet-seine-giverny.jpg') center 65%/cover;filter:saturate(.32) sepia(.23) brightness(1.04)}
+#handoff-design .hm-scene .handoff-job-select{display:flex;align-items:center;gap:14px;padding:9px 12px;white-space:nowrap}
+#handoff-design .hm-scene .handoff-window-head{min-height:60px;box-sizing:border-box}
+#handoff-design .hm-scene .wx-brand{width:26px;height:26px}
+@media(max-width:700px){#handoff-design .hm-scene .handoff-test-status,#handoff-design .hm-scene .handoff-list-label>span:last-child{display:none}#handoff-design .hm-scene .handoff-job-select{gap:5px;padding:7px}#handoff-design .hm-scene .handoff-list-tools{gap:12px}}
+
+/* Named demonstration pointer, inspired by Aceternity Following Pointer. */
+#handoff-design .hm-scene>div{will-change:transform}
+#handoff-design .hm-cursor{width:25px;height:29px;filter:none}
+#handoff-design .hm-cursor>svg{filter:drop-shadow(0 2px 2px #282d2726)}
+#handoff-design .hm-pointer-label{position:absolute;left:22px;top:27px;display:flex;align-items:center;gap:8px;white-space:nowrap;background:var(--vf-brand,#7C8B62);color:#fff;border:1px solid #ffffff80;border-radius:5px 13px 13px 13px;padding:7px 10px;font-size:12px;font-weight:500;line-height:1.2;box-shadow:0 3px 10px #282d271a}
+#handoff-design .hm-pointer-label>span{font-size:10px;font-weight:400;opacity:.75;border-left:1px solid #ffffff50;padding-left:8px}
+#handoff-design .label-left .hm-pointer-label{left:auto;right:8px;border-radius:13px 5px 13px 13px}
+#handoff-design .label-above .hm-pointer-label{top:auto;bottom:30px}
+#handoff-design .hm-scene .wx-client,#handoff-design .hm-scene .handoff-time{transition:opacity .28s,transform .35s}
+
+/* Continuous edit: app context, shared object transition, and deliberate input beats. */
+#handoff-design .hm-stage{height:650px;background:#c4c8bd;transition:background .7s}
+#handoff-design .hm-stage::before{transition:opacity .7s;opacity:.65}
+#handoff-design .hm-wechat .hm-stage{background:#d6dcd3}
+#handoff-design .hm-wechat .hm-stage::before{opacity:.16}
+#handoff-design .hm-platform{position:absolute;top:22px;left:32px;display:flex;align-items:center;gap:16px;z-index:5;color:#282d27}
+#handoff-design .hm-platform b{font-size:18px;letter-spacing:.02em;font-weight:600}
+#handoff-design .hm-platform span{font-size:13px;border-left:1px solid #62685f60;padding-left:16px}
+#handoff-design .hm-scene{inset:72px max(32px,calc((100% - 940px)/2)) 76px;transition:none;will-change:transform,opacity}
+#handoff-design .hm-note{color:#282d27;text-shadow:none;font-size:14px;bottom:22px}
+#handoff-design .hm-composer{display:flex;gap:16px;align-items:center;padding:14px 24px;min-height:62px;border-top:1px solid #dedfd5;background:#faf9f6;box-sizing:border-box}
+#handoff-design .hm-composer>span{flex:1;font-size:14px;line-height:1.7;min-height:24px}
+#handoff-design .hm-composer b{font-size:12px;font-weight:500;color:#65734f;padding:5px 12px;background:#e9ede5;border-radius:4px}
+#handoff-design .hm-composer.is-sent>span{visibility:hidden}
+#handoff-design .is-typing::after{content:'';display:inline-block;width:1px;height:1em;background:#7c8b62;vertical-align:-.1em;margin-left:2px}
+#handoff-design .hm-scene .wx-thread{min-height:290px;padding:20px 28px}
+#handoff-design .hm-scene .wx-self p{min-height:27px;transition:opacity .25s}
+#handoff-design .hm-scene .handoff-contact p,#handoff-design .hm-scene .handoff-schedule p{min-height:58px}
+#handoff-design .hm-scene .handoff-contact>div{transition:opacity .3s}
+#handoff-design .hm-scene .handoff-facts dd{min-height:28px;min-width:120px}
+#handoff-design .hm-transfer{position:absolute;left:0;top:0;z-index:7;display:none;flex-direction:column;gap:10px;padding:22px;box-sizing:border-box;border-radius:9px;background:#faf9f6;box-shadow:0 18px 40px #282d2730;border-left:3px solid #7c8b62;pointer-events:none;will-change:transform}
+#handoff-design .hm-transfer strong{font-size:22px;font-weight:600}
+#handoff-design .hm-transfer span{font-size:14px;color:#62685f}
+#handoff-design .hm-transfer small{font-size:11px;color:#7c8b62;border-top:1px solid #e5e5dc;padding-top:10px}
+@media(max-width:700px){
+ #handoff-design .hm-stage{height:700px}
+ #handoff-design .hm-scene{inset:70px 12px 78px}
+ #handoff-design .hm-platform{top:24px;left:20px;gap:10px}
+ #handoff-design .hm-platform b{font-size:16px}
+ #handoff-design .hm-platform span{font-size:11px;padding-left:10px}
+ #handoff-design .hm-composer{padding:12px;min-height:85px;gap:8px}
+ #handoff-design .hm-composer>span{font-size:12px}
+ #handoff-design .hm-scene .wx-thread{min-height:0;padding:16px}
+ #handoff-design .hm-scene .handoff-contact p,#handoff-design .hm-scene .handoff-schedule p{min-height:48px}
+}
+@media(prefers-reduced-motion:reduce){#handoff-design .hm-stage,#handoff-design .hm-stage::before{transition:none}}
+
+#handoff-design .hm-scene .handoff-facts dd.is-typing{background:#e9ede5;box-shadow:0 0 0 5px #e9ede5;border-radius:2px}
+
+/* Coordination happens in separate conversations, never in a unified scheduler. */
+#handoff-design .hm-relay{display:flex;height:440px;background:#eeede7!important}
+#handoff-design .hm-conversations{width:190px;flex-shrink:0;background:#e3e4dd;border-right:1px solid #d7d9d0}
+#handoff-design .hm-chat-search{height:60px;box-sizing:border-box;padding:20px;color:#62685f;font-size:14px;border-bottom:1px solid #d7d9d0}
+#handoff-design .hm-conversations>[data-chat]{display:flex;align-items:center;gap:12px;padding:18px 14px;transition:background .25s}
+#handoff-design .hm-conversations>[data-chat].is-current{background:#cdd5c4}
+#handoff-design .hm-conversations i{font-style:normal;display:grid;place-items:center;width:34px;height:34px;background:#f7f7f1;border-radius:4px;color:#65734f}
+#handoff-design .hm-conversations b{font-size:14px;font-weight:500;display:block}
+#handoff-design .hm-conversations small{font-size:11px;color:#62685f;display:block;margin-top:5px}
+#handoff-design .hm-relay-main{display:flex;flex-direction:column;min-width:0;flex:1}
+#handoff-design .hm-relay-main>header{height:60px;box-sizing:border-box;padding:18px 22px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #dedfd5;background:#f5f4ef}
+#handoff-design .hm-relay-main>header strong{font-size:16px;font-weight:500}
+#handoff-design .hm-relay-main>header>span{font-size:11px;color:#62685f}
+#handoff-design .hm-relay-viewport{position:relative;flex:1;min-height:0;overflow:hidden}
+#handoff-design .hm-relay-conversation{position:absolute;inset:0;padding:24px;opacity:0;transform:translateX(24px);visibility:hidden;transition:opacity .18s,transform .32s,visibility .18s}
+#handoff-design .hm-relay-conversation.is-current{opacity:1;transform:none;visibility:visible}
+#handoff-design .hm-relay-sent,#handoff-design .hm-relay-answer{opacity:0;transform:translateY(8px);transition:opacity .25s,transform .3s}
+#handoff-design .hm-relay .is-visible{opacity:1;transform:none}
+#handoff-design .hm-relay .wx-message{margin:0 0 18px}
+#handoff-design .hm-relay .wx-message p{font-size:14px!important}
+#handoff-design .hm-relay-history{opacity:.65;margin-bottom:24px}
+#handoff-design .hm-relay-history .hm-relay-answer{opacity:1;transform:none}
+#handoff-design .hm-relay .hm-composer{min-height:74px}
+@media(max-width:700px){
+ #handoff-design .hm-relay{height:505px;flex-direction:column}
+ #handoff-design .hm-conversations{display:flex;width:auto;border-right:0;border-bottom:1px solid #d7d9d0}
+ #handoff-design .hm-chat-search{display:none}
+ #handoff-design .hm-conversations>[data-chat]{flex:1;gap:8px;padding:12px 10px}
+ #handoff-design .hm-conversations i{width:26px;height:28px;font-size:12px}
+ #handoff-design .hm-conversations b{font-size:12px}
+ #handoff-design .hm-conversations small{font-size:10px}
+ #handoff-design .hm-relay-main{min-height:0}
+ #handoff-design .hm-relay-main>header{padding:12px;height:46px}
+ #handoff-design .hm-relay-main>header strong{font-size:14px}
+ #handoff-design .hm-relay-conversation{padding:14px 12px}
+ #handoff-design .hm-relay .wx-message p{font-size:12px!important;padding:8px!important}
+ #handoff-design .hm-relay-history{margin-bottom:16px}
+ #handoff-design .hm-relay .wx-message{margin-bottom:12px}
+}
+
+/* Briefly isolate the addressee, then restore the conversation as the lens settles. */
+#handoff-design .hm-scene[data-scene="1"] .wx-thread{opacity:calc(1 - var(--context-focus,0)*.5);transition:opacity .15s}
+#handoff-design .hm-relay .hm-relay-viewport{opacity:calc(1 - var(--context-focus,0)*.45)}
+#handoff-design .hm-relay.is-establishing .hm-conversations>[data-chat]:not(.is-current){opacity:.55}
+#handoff-design .hm-conversations>[data-chat]{transition:background .35s,opacity .35s}
+
+#handoff-design .hm-relay-previous .wx-client{opacity:1;transform:none}
+#handoff-design .hm-relay-previous>time{display:none}
+
+/* Keep the demonstration caption and navigation on the portfolio type scale. */
+#handoff-design .hm-note{
+ font-family:var(--vf-font)!important;
+ font-size:18px;
+ font-weight:500;
+ line-height:1.6;
+ letter-spacing:.02em;
+ color:#3f4740;
+ bottom:23px;
+ text-wrap:balance;
+}
+#handoff-design .hm-controls{margin-top:22px;gap:28px}
+#handoff-design .hm-controls button{
+ font-family:var(--vf-font)!important;
+ font-size:16px;
+ font-weight:400;
+ line-height:1.5;
+ letter-spacing:0;
+ padding:10px 0 14px;
+ color:#62685f;
+}
+#handoff-design .hm-steps{gap:28px}
+#handoff-design .hm-steps button span{font-size:13px;font-weight:400;font-variant-numeric:tabular-nums;color:#858b7e;margin-right:9px}
+#handoff-design .hm-steps button[aria-current=step]{font-weight:500;color:#282d27}
+#handoff-design .hm-playback button{font-size:14px}
+@media(max-width:700px){
+ #handoff-design .hm-note{font-size:16px;line-height:1.65;bottom:20px;left:20px;right:20px;letter-spacing:0}
+ #handoff-design .hm-controls{margin-top:14px;gap:8px}
+ #handoff-design .hm-steps{gap:12px}
+ #handoff-design .hm-controls button{font-size:14px;padding:10px 0 12px}
+}

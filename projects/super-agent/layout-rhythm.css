@@ -1,0 +1,55 @@
+/* Reading columns stay quiet; photographic and product evidence open outward. */
+#handoff-design .handoff-recap{padding:44px 0 0;border-top:1px solid #dedfd6}
+#handoff-design .handoff-recap ol{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px;list-style:none;padding:0;margin:0}
+#handoff-design .handoff-recap li{position:relative;min-width:0;text-align:center}
+#handoff-design .handoff-recap img{display:block;width:min(100%,220px);height:190px;object-fit:contain;margin:0 auto 20px;mix-blend-mode:multiply;mask-image:linear-gradient(to right,transparent,#000 7%,#000 93%,transparent)}
+#handoff-design .handoff-recap li p{margin:0;font-size:18px!important;line-height:1.6!important;font-weight:500;color:#282d27}
+#handoff-design .handoff-recap li:not(:last-child)::after{content:'›';position:absolute;right:-25px;top:82px;font-size:26px;line-height:1;color:#929b84;font-weight:300}
+#handoff-design .handoff-recap .handoff-recap-conclusion{margin:36px auto 0;text-align:center;max-width:42em;color:#62685f;font-size:17px!important;line-height:1.8!important;text-wrap:balance}
+@media(max-width:760px){
+ #handoff-design .handoff-recap{padding-top:24px}
+ #handoff-design .handoff-recap ol{grid-template-columns:1fr;gap:20px}
+ #handoff-design .handoff-recap li{display:flex;align-items:center;gap:20px;text-align:left}
+ #handoff-design .handoff-recap img{width:104px;height:90px;margin:0;flex-shrink:0}
+ #handoff-design .handoff-recap li p{font-size:17px!important}
+ #handoff-design .handoff-recap li:not(:last-child)::after{content:'⌄';left:45px;right:auto;top:86px;font-size:18px}
+ #handoff-design .handoff-recap .handoff-recap-conclusion{margin-top:28px;font-size:16px!important}
+}
+#handoff-design .handoff-pin .handoff-heading{display:block;text-align:center;max-width:860px;margin:0 auto 48px;padding:0;border:0}
+#handoff-design .handoff-heading h2{max-width:none;margin:0 auto;text-wrap:balance}
+#handoff-design .handoff-pin .handoff-heading>p{max-width:38em;margin:22px auto 0;text-wrap:balance}
+@media(max-width:760px){
+ #handoff-design .handoff-pin .handoff-heading{margin-bottom:32px}
+ #handoff-design .handoff-pin .handoff-heading>p{margin-top:18px;max-width:30em}
+}
+@media (min-width:1000px){
+ main>#legacy-product-intro.legacy-pv{width:86%;max-width:1760px;padding:104px 0 96px}
+ #legacy-product-intro .lp-heading{margin-bottom:56px!important}
+ #legacy-product-intro .lp-slide{grid-template-columns:minmax(0, .9fr) minmax(0,1.1fr);gap:clamp(64px,6vw,132px)}
+ #legacy-product-intro .lp-cover{height:clamp(520px,38vw,720px);border-radius:16px}
+ #legacy-product-intro .lp-copy{padding:24px 0 16px}
+ #legacy-product-intro .lp-copy h3{font-size:clamp(32px,2.55vw,48px)!important;line-height:1.45!important;margin-bottom:32px!important}
+ #legacy-product-intro .lp-copy p{font-size:clamp(19px,1.2vw,22px)!important;line-height:1.85!important;max-width:25em}
+ #legacy-product-intro .lp-play{font-size:18px;gap:16px}
+ #legacy-product-intro .lp-play-symbol{width:48px;height:48px}
+ #legacy-product-intro .lp-footer{margin-top:28px}
+ #legacy-product-intro .lp-footer nav button{width:48px;height:48px}
+ /* Full workspace scenes get more room than the argument above them. */
+ #experience .agent-product-figure,
+ #handoff-design .handoff-demo{width:min(92vw,1760px)!important;max-width:none!important;margin-left:calc(50% - min(46vw,880px))!important;margin-right:0!important;box-sizing:border-box}
+ #experience .agent-product-figure .task-demo{height:clamp(680px,43vw,800px)}
+ #handoff-design .hm-stage{height:clamp(590px,37vw,710px)}
+ #handoff-design .hm-scene{inset:44px max(48px,calc((100% - 1180px)/2)) 76px}
+ /* An asymmetric close study between the wide workspace scenes. */
+ main>#candidate-reading.content-candidate{width:84%!important;max-width:1560px!important}
+ #candidate-reading .candidate-reading-desk{grid-template-columns:minmax(0,1.35fr) minmax(300px,.65fr);gap:clamp(48px,5vw,96px)}
+}
+@media (min-width:1700px){
+ #legacy-product-intro .lp-heading{margin-bottom:64px!important}
+ #legacy-product-intro .lp-cover-play{width:60px;height:60px;left:32px;bottom:32px}
+}
+@media (max-width:999px) and (min-width:761px){
+ main>#legacy-product-intro.legacy-pv{width:auto;padding-inline:40px}
+ #legacy-product-intro .lp-slide{gap:36px;grid-template-columns:1fr 1fr}
+ #legacy-product-intro .lp-cover{height:460px}
+}

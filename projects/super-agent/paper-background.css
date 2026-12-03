@@ -1,0 +1,8 @@
+/* Fine, static paper grain belongs to editorial grounds, never over the UI. */
+:root{--portfolio-paper:#faf9f6;--portfolio-grain:url('assets/paper-grain.svg?v=subtle2');--paper:var(--portfolio-paper);--folio-paper:var(--portfolio-paper)}
+body,.case-opening,.hero-atmosphere,.legacy-section,.investigation,.reading-study,.handoff-story,.scope-shift,.task-story{background-color:var(--portfolio-paper);background-image:var(--portfolio-grain);background-size:192px 192px;background-repeat:repeat}
+.hero-atmosphere:before,.hero-atmosphere:after{display:none}
+main>.scope-shift{background-color:transparent;background-image:none}
+.case-completion>.lifecycle-chapter{background-color:#eeeee5;background-image:var(--portfolio-grain);background-size:192px 192px}
+.case-completion>.case-finale{background-color:#e5e5de;background-image:var(--portfolio-grain);background-size:192px 192px}
+@media(forced-colors:active){body,.case-opening,.hero-atmosphere,.legacy-section,.investigation,.reading-study,.handoff-story,.scope-shift,.task-story,.case-completion>.lifecycle-chapter,.case-completion>.case-finale{background-image:none}}

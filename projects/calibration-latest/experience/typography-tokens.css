@@ -1,0 +1,34 @@
+/* Shared type scale. Narrative and product UI intentionally use separate tokens. */
+:root{
+ --type-hero:clamp(48px,4.2vw,60px);
+ --type-section:clamp(36px,2.7vw,42px);
+ --type-subheading:clamp(24px,2vw,28px);
+ --type-card:20px;
+ --type-body:18px;
+ --type-support:16px;
+ --type-caption:14px;
+ --type-micro:12px;
+ --type-leading:1.8;
+ --type-heading-leading:1.28;
+ --type-paragraph-gap:1em;
+ --type-ink:#292f27;
+ --type-copy:#495143;
+ --type-muted:#5d6555;
+ --type-olive:#53613f;
+ --ui-title:21px;
+ --ui-name:17px;
+ --ui-body:15px;
+ --ui-label:14px;
+ --ui-meta:13px;
+ --ui-leading:1.65;
+}
+@media(max-width:800px){:root{
+ --type-hero:clamp(36px,7.2vw,48px);
+ --type-section:clamp(28px,5.5vw,36px);
+ --type-subheading:24px;
+ --type-card:19px;
+ --type-body:16px;
+ --type-support:16px;
+ --ui-name:16px;
+ --ui-title:20px;
+}}

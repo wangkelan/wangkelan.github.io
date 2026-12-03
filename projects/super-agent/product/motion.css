@@ -1,0 +1,43 @@
+/* Calm, responsive transitions. No blur, staggered text, or forced waiting. */
+.select-menu{transform-origin:top center;animation:menu-arrive 160ms cubic-bezier(.22,1,.36,1)}
+@keyframes menu-arrive{from{opacity:0;transform:translateY(-4px) scale(.99)}to{opacity:1;transform:none}}
+.radio-row{position:relative;isolation:isolate}
+.radio-row .selection-plate{position:absolute;left:0;top:0;pointer-events:none;background:var(--surface);border-radius:6px;box-shadow:0 1px 3px #25272214;transition:transform 240ms cubic-bezier(.22,1,.36,1),width 240ms cubic-bezier(.22,1,.36,1);z-index:-1}
+.arrange-dialog .radio-row label:has(input:checked){background:transparent;box-shadow:none}
+.candidate-drawer{overflow:hidden;min-width:0}
+.candidate-drawer>.drawer-head,.candidate-drawer>.drawer-tabs,.candidate-drawer>.drawer-tools,.candidate-drawer>.drawer-cards{min-width:439px}
+button{ -webkit-tap-highlight-color:transparent }
+.action-primary,.action-outline,.small-icon,.send{transition:background-color 140ms ease,opacity 140ms ease,transform 120ms ease}
+.action-primary:not(:disabled):active,.action-outline:not(:disabled):active,.send:not(:disabled):active{transform:scale(.98)}
+.select-option{transition:background-color 100ms ease}
+@media(prefers-reduced-motion:reduce){.select-menu{animation:none}.radio-row .selection-plate,.action-primary,.action-outline,.small-icon,.send,.select-option{transition:none}button:active{transform:none!important}}
+.drawer-tabs{position:relative}.moving-tab-line{position:absolute;bottom:-1px;height:2px;background:var(--core);transform-origin:left;pointer-events:none}
+/* Sidebar and workspace move together; never remove the sidebar before its exit. */
+body:not(.tasks-mode):not(.extra-mode) .sidebar,
+body.thread-mode .sidebar{display:flex;transform:translateX(0);opacity:1;visibility:visible;transition:transform 300ms cubic-bezier(.22,1,.36,1),opacity 180ms ease,visibility 0s}
+body.collapsed:not(.tasks-mode):not(.extra-mode) .sidebar,
+body.thread-mode.collapsed .sidebar{display:flex;transform:translateX(-100%);opacity:0;visibility:hidden;pointer-events:none;transition:transform 300ms cubic-bezier(.22,1,.36,1),opacity 180ms ease,visibility 0s 300ms}
+.main{transition:margin-left 300ms cubic-bezier(.22,1,.36,1)}
+.thread-view,.composer-wrap,.chat-scene{transition:left 300ms cubic-bezier(.22,1,.36,1)}
+body:not(.tasks-mode):not(.extra-mode) .restore,body.thread-mode .restore{display:grid;opacity:0;visibility:hidden;pointer-events:none;transition:opacity 140ms ease,visibility 0s 140ms}
+body.collapsed:not(.tasks-mode):not(.extra-mode) .restore,body.thread-mode.collapsed .restore{opacity:1;visibility:visible;pointer-events:auto;transition:opacity 180ms ease 80ms,visibility 0s}
+.thread-scroll,.drawer-cards,.report-body{scrollbar-gutter:stable}
+@media(prefers-reduced-motion:reduce){body .sidebar,body .restore,.main,.thread-view,.composer-wrap,.chat-scene{transition:none!important}}
+.thread-head{padding-left:0;transition:padding-left 300ms cubic-bezier(.22,1,.36,1)}
+.collapsed .thread-head{padding-left:40px}
+@media(prefers-reduced-motion:reduce){.thread-head{transition:none}}
+
+/* Composer grows from its anchored bottom edge; text and tools share one surface. */
+.composer{position:relative;display:block;max-width:calc(100% - 48px);transition:width 280ms cubic-bezier(.22,1,.36,1),height 280ms cubic-bezier(.22,1,.36,1),border-radius 280ms cubic-bezier(.22,1,.36,1),border-color 160ms ease}
+.composer #prompt{position:absolute;left:48px;top:12px;width:calc(100% - 130px);height:24px;padding:0;border:0;outline:none!important;box-shadow:none!important;resize:none;background:transparent;color:var(--text);font:14px/24px "PingFang SC","Microsoft YaHei",sans-serif;overflow-y:auto;transition:left 280ms cubic-bezier(.22,1,.36,1),width 280ms cubic-bezier(.22,1,.36,1),height 280ms cubic-bezier(.22,1,.36,1),top 280ms cubic-bezier(.22,1,.36,1)}
+.composer #prompt::placeholder{color:var(--secondary)}
+.composer>button{position:absolute;bottom:8px;width:30px;height:30px}
+.composer>#attach{left:10px}.composer>button[aria-label="语音输入"]{right:46px}.composer>.send{right:10px}
+.composer.is-expanded{width:600px;height:112px;border-radius:20px}
+.composer.is-expanded #prompt{left:16px;top:14px;width:calc(100% - 32px);height:46px}
+.chat-mode .composer #prompt{top:16px}.chat-mode .composer>button{bottom:12px}
+.chat-mode .composer.is-expanded{width:740px;height:120px;border-radius:20px}
+.chat-mode .composer.is-expanded #prompt{top:14px;height:50px}
+.shortcuts{transition:margin-top 280ms cubic-bezier(.22,1,.36,1)}
+body.composer-expanded .shortcuts{margin-top:176px}
+@media(prefers-reduced-motion:reduce){.composer,.composer #prompt,.shortcuts{transition:none!important}}

@@ -1,0 +1,111 @@
+/* Keep the original product shell mounted while a server-backed conversation is open. */
+#local-flow{position:fixed;inset:0 0 0 calc(60px + var(--sidebar-width,240px));background:var(--app);z-index:1}
+#local-flow[hidden],#mobile-menu,#mobile-shade{display:none}
+.collapsed #local-flow{left:60px}
+@media(min-width:701px){
+  .local-thread.collapsed{--restore-size:32px}
+  .local-thread.collapsed .restore{left:84px;top:20px;width:var(--restore-size);height:var(--restore-size);place-items:center}
+  .local-thread.collapsed #local-flow{--thread-title-inset:calc(var(--restore-size) + 12px)}
+}
+.local-thread .main,.local-thread .composer-wrap,.local-thread .chat-scene,.local-thread .free-history{display:none!important}
+.entering-thread :is(.main,.composer-wrap,.chat-scene,.free-history){visibility:hidden}
+.sidebar a[data-local-id]{color:inherit;text-decoration:none;display:flex;align-items:center}
+.sidebar a[data-local-id].active{background:var(--soft);color:var(--brand)}
+.sidebar a[data-local-id]:hover{background:#eeede6}
+:is(#tasks,#recent) :is(.task,.recent-item){font-size:16px;line-height:24px;height:40px;min-height:40px}
+:is(#tasks,#recent) :is(.task,.recent-item)>span:first-child{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:700px){
+  .rail,.sidebar,.restore{display:none!important}
+  #mobile-menu{display:grid;place-items:center;position:fixed;top:12px;left:10px;width:34px;height:34px;border-radius:8px;background:var(--sidebar);z-index:70}
+  .mobile-nav .sidebar{display:flex!important;left:0;width:250px;z-index:72}
+  .mobile-nav #mobile-shade{display:block;position:fixed;inset:0;background:#25272238;z-index:71}
+  #local-flow,.collapsed #local-flow{left:0}
+  .main,.collapsed .main{margin:0;min-width:0;padding:59px 17px 100px}
+  .columns{grid-template-columns:minmax(0,1fr)}
+  .main .recommendations{height:auto}.main .recommendation{min-height:72px}
+  .chat-mode .chat-scene,.collapsed .chat-scene{left:0;top:clamp(80px,18dvh,160px)}
+  .chat-inner{width:100%;max-width:calc(100% - 36px)}.chat-inner h1{font-size:23px}.shortcut{width:100%;padding-left:6px}
+  .composer-wrap,.collapsed .composer-wrap{left:0;min-width:0;padding:0 18px}
+  .chat-mode .composer-wrap{top:calc(clamp(80px,18dvh,160px) + 108px);left:0;padding:0 18px}
+  .chat-mode .composer,.composer-wrap .composer{max-width:100%}
+  .chat-inner .shortcuts{margin-top:116px}body.composer-expanded .shortcuts{margin-top:184px}
+  .task-scene,.free-history,.thread-view{left:0!important}.task-inner{width:100%;padding:0 16px;overflow-x:auto}.free-history-head{padding-left:32px}
+}
+
+
+.free-agent .follow-question{display:block;margin:10px 0 0 auto}
+
+.thread-main { container: conversation / inline-size; }
+.thread-collaborators { display: flex; align-items: center; gap: 12px; }
+.thread-head .cx-avatars[role="group"] {
+  --portrait-size: 32px;
+  --portrait-gap: -9px;
+  flex: none;
+  inline-size: calc(var(--portrait-size) + var(--avatar-steps) * (var(--portrait-size) + 3px));
+  align-items: center;
+  isolation: isolate;
+}
+.thread-head .cx-avatar-overlap,
+.thread-head .cx-avatar-overlap .cx-avatar:not(:last-child) { margin-right: 0; }
+.thread-head .cx-avatars :is(.cx-avatar, .cx-members-more) {
+  width: var(--portrait-size);
+  height: var(--portrait-size);
+  border: 2px solid var(--app);
+  transition: margin-inline-start 230ms cubic-bezier(.22,.8,.3,1), transform 180ms ease-out;
+}
+.thread-head .cx-avatar-overlap .cx-avatar + .cx-avatar,
+.thread-head .cx-avatars .cx-members-more { margin-inline-start: var(--portrait-gap); }
+.thread-head .cx-avatars .cx-members-more {
+  background: #e5e6de;
+  color: var(--secondary);
+  font-size: 12px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+.thread-head .cx-members-more[hidden] { display: none; }
+.thread-head .cx-avatars:has(:focus-visible) { --portrait-gap: 3px; }
+.thread-head .cx-avatars :focus-visible { z-index: 1; }
+@media (hover:hover) and (pointer:fine) {
+  .thread-head .cx-avatars:hover { --portrait-gap: 3px; }
+  .thread-head .cx-avatars button:hover { transform: translateY(-1px) scale(1.06); z-index: 1; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .thread-head .cx-avatars :is(.cx-avatar, .cx-members-more) { transition: none; }
+  .thread-head .cx-avatars button:hover { transform: none; }
+}
+@container conversation (max-width: 595px) {
+  .thread-head {
+    display: grid;
+    grid-template-columns: minmax(0,1fr) auto auto;
+    grid-template-areas: "title candidates menu" "members members members";
+    gap: 5px 8px;
+    height: auto;
+    min-height: 92px;
+    padding-block: 8px;
+  }
+  .thread-title { grid-area: title; }
+  .thread-head .show-candidates { grid-area: candidates; }
+  .thread-head #job-menu { grid-area: menu; }
+  .thread-collaborators { grid-area: members; }
+}
+@media (max-width: 700px) {
+  .thread-head { margin-inline: 14px; }
+  .thread-head .thread-title { padding-inline-start: 36px; }
+}
+@media(max-height:780px){.chat-mode:not(.free-history-mode) .chat-scene{padding-bottom:36px}}
+
+dialog.copy-picker{padding:22px;width:min(380px,calc(100% - 32px));border:1px solid var(--line);border-radius:16px;color:var(--text);background:var(--surface,#faf9f5);box-shadow:0 12px 50px #292c2420}
+.copy-picker::backdrop{background:#25272238}
+.copy-picker h2{margin:0 0 14px;font-size:18px;font-weight:550}
+.copy-picker>div{display:grid;max-height:55dvh;overflow:auto}
+.copy-picker button{padding:9px 12px;text-align:left;border-radius:8px;font:inherit}
+.copy-picker button:hover,.copy-picker button:focus-visible{background:var(--soft)}
+.copy-picker [data-close]{display:block;margin:12px 0 0 auto;color:var(--brand)}
+
+.composer-wrap .request-status{position:absolute;inset:auto 0 calc(100% + 5px);display:flex;align-items:center;justify-content:center;gap:8px;margin:0;color:var(--secondary);font-size:13px}
+.chat-mode .composer-wrap .request-status{inset:calc(100% + 5px) 0 auto}
+.composer-wrap .request-status::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--core)}
+@media(prefers-reduced-motion:no-preference){
+  .composer-wrap .request-status::before{animation:request-pulse 1.3s ease-in-out infinite alternate}
+  @keyframes request-pulse{to{opacity:.35}}
+}

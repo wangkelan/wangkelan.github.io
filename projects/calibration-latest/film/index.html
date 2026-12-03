@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light">
+<title>xMatrix · 三份简历，用人偏好校准</title><link rel="stylesheet" href="film.css?v=greige-1"><script defer src="film.js?v=criteria-3"></script></head>
+<body><main class="player" aria-label="从 JD 发布到三份简历的用人判断，15 秒无声短片">
+<div class="screen">
+<div class="stage" role="img" aria-label="全栈工程师 JD 发布后，Agent 推送三份模拟样板。沈嘉言的产品有用户，缺本人开发核心模块的证据，不合适。许致远开发过核心模块，架构和运维职责待核实，可能合适。周奕川的公司项目有用户，Agent 开发来自个人项目，不合适。校准后，寻访要查明本人实现过哪段逻辑、这段逻辑是否在同一职业项目交付给真实用户；架构与运维分工不清时保留人选并追问。">
+<div class="canvas" aria-hidden="true">
+  <header class="mastmark"><img src="assets/xmatrix.svg" alt=""><span>用人偏好校准</span></header>
+  <section class="workspace">
+    <header class="job"><h1>全栈工程师</h1><span class="published"><i></i>JD 已发布</span></header>
+    <div class="workbody">
+      <div class="queue">
+        <div class="queue-head"><h2>样板简历</h2><span>3 份</span></div>
+        <ul class="sample-list"></ul>
+      </div>
+      <div class="reading">
+        <div class="excerpts"></div>
+        <div class="judgment">
+          <div class="choices"><span>合适</span><span>可能合适</span><span>不合适</span></div>
+          <div class="reasons"></div>
+        </div>
+      </div>
+      <section class="conclusion">
+        <h2>校准后的寻访标准</h2>
+        <p>原 JD「有 AI Agent 方向的实际开发经验」</p>
+        <dl>
+          <div><dt>本人开发</dt><dd>能讲清自己实现的工具调用、状态管理或失败重试。</dd></div>
+          <div><dt>上线使用</dt><dd>同一个职业项目里，这段逻辑已上线，能指出谁在用。</dd></div>
+          <div><dt>待核实</dt><dd>做过核心模块但职责不清，保留并追问：谁定架构？上线后谁负责？</dd></div>
+        </dl>
+      </section>
+    </div>
+  </section>
+</div>
+</div>
+<nav class="controls" aria-label="短片播放控制">
+ <button id="toggle" type="button" aria-label="播放短片" title="播放或暂停"><svg viewBox="0 0 24 24"><path class="play-icon" d="M8 5.5 19 12 8 18.5Z"/><g class="pause-icon"><path d="M7 5h3v14H7zM14 5h3v14h-3z"/></g></svg></button>
+ <output id="clock" aria-hidden="true">0:00 / 0:15</output>
+ <input id="seek" type="range" min="0" max="15" value="0" step=".01" aria-label="短片进度，秒">
+ <button id="replay" type="button" aria-label="从头重播" title="从头重播"><svg viewBox="0 0 24 24" fill="none"><path d="M5.5 10a7 7 0 1 1 1.1 6.7M5 5.7V10h4.3"/></svg></button>
+ <button id="expand" type="button" aria-label="全屏观看" title="全屏观看"><svg viewBox="0 0 24 24" fill="none"><path d="M9 5H5v4m10-4h4v4M5 15v4h4m10-4v4h-4"/></svg></button>
+</nav>
+</div>
+</main></body></html>

@@ -1,0 +1,90 @@
+/* Historical candidate detail: identity, verdict, then assessment dimensions. */
+#legacy-title .layer-detail .layer-toolbar{background:#f1efe8;height:40px;font-size:11px}
+#legacy-title .layer-toolbar .read-back,#legacy-title .layer-toolbar .read-ask,#legacy-title .layer-toolbar .read-close{display:flex!important}
+#legacy-title .read-ask{font-size:11px;color:#65734f}
+#legacy-title .detail-evidence{height:calc(100% - 40px);background:#f1efe8}
+#legacy-title .legacy-report.candidate-detail{padding:16px;background:#f1efe8;min-height:100%;box-sizing:border-box}
+#legacy-title .candidate-profile{display:flex;align-items:center;gap:12px;padding:18px;background:#fbfaf7;border-radius:10px}
+#legacy-title .candidate-profile-avatar{display:grid;place-items:center;width:40px;height:40px;flex:none;border-radius:50%;background:#e2e4d8;color:#8b927d}
+#legacy-title .candidate-profile-avatar svg{width:24px;height:24px}
+#legacy-title .candidate-profile-copy{min-width:0;flex:1}
+#legacy-title .candidate-profile-copy>div{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+#legacy-title .candidate-profile h3{font-size:16px;line-height:1.4;margin:0;color:#30352c}
+#legacy-title .candidate-profile-copy span{font-size:10px;color:#72776b}
+#legacy-title .candidate-profile-copy p{font-size:10px;line-height:1.7;color:#8a8d81;margin:7px 0 0}
+#legacy-title .candidate-profile-copy p span{margin-left:12px;color:inherit}
+#legacy-title .resume-chip{display:inline-flex;align-items:center;gap:3px;color:#7c8b62!important;padding:2px 6px;border:1px solid #d8ddcd;border-radius:4px}
+#legacy-title .resume-chip svg{width:10px;height:10px}
+#legacy-title .candidate-profile-action{display:flex;flex-direction:column;align-items:flex-end;gap:7px;font-size:9px;color:#919589;flex:none}
+#legacy-title .interview-room{background:#7c8b62;color:#fff;padding:7px 20px;border-radius:5px;font-size:10px}
+#legacy-title .candidate-verdict{display:grid;grid-template-columns:100px 100px minmax(0,1fr);gap:5px;margin:12px 0;padding:5px;background:#fbfaf7;border-radius:10px}
+#legacy-title .candidate-verdict>div,#legacy-title .candidate-verdict>p{background:#ebede4;border-radius:6px;margin:0}
+#legacy-title .verdict-recommend,#legacy-title .verdict-score{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:12px;color:#7c8b62}
+#legacy-title .verdict-recommend svg{width:27px;height:27px}
+#legacy-title .verdict-recommend strong{font-size:10px;font-weight:500}
+#legacy-title .verdict-score strong{font-size:26px;font-weight:550;line-height:1.1;font-variant-numeric:tabular-nums}
+#legacy-title .verdict-score span{font-size:9px}
+#legacy-title .candidate-verdict>p{padding:14px;font-size:11px;line-height:1.85;color:#767f68}
+#legacy-title .candidate-metrics{padding:18px;background:#fbfaf7;border-radius:10px}
+#legacy-title .candidate-metrics-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px;gap:12px}
+#legacy-title .candidate-metrics-heading h4{margin:0;font-size:13px;font-weight:600}
+#legacy-title .candidate-metrics-heading>span{font-size:9px;color:#a0a296}
+#legacy-title .candidate-metric-group+.candidate-metric-group{margin-top:18px}
+#legacy-title .candidate-group-heading{display:flex;gap:8px;align-items:baseline;margin-bottom:9px}
+#legacy-title .candidate-group-heading h4{margin:0;font-size:11px;font-weight:500}
+#legacy-title .candidate-group-heading>span{font-size:9px;color:#9b9d91}
+#legacy-title .candidate-group-heading>strong{font-size:14px;color:#7c8b62;font-weight:600}
+#legacy-title .candidate-group-heading small{font-size:9px;font-weight:400}
+#legacy-title .candidate-metric-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+#legacy-title .candidate-metric{padding:10px;background:#f0efe9;border-radius:5px;min-width:0}
+#legacy-title .candidate-metric>div:first-child{display:flex;justify-content:space-between;gap:8px;font-size:10px;color:#696e61}
+#legacy-title .candidate-metric b{font-size:11px;color:#7c8b62;font-weight:500;white-space:nowrap}
+#legacy-title .candidate-metric small{font-size:8px;margin-left:2px;color:#a3a596}
+#legacy-title .candidate-meter{height:3px;background:#deded4;margin-top:9px;border-radius:2px;overflow:hidden}
+#legacy-title .candidate-meter i{display:block;height:100%;border-radius:2px}
+/* Ask AI is an attached drawer, with the candidate page still visible behind it. */
+#legacy-title .reading-workbench .layer-ask{inset:24px 24px 24px auto!important;width:46%;max-width:420px;min-width:290px;border-radius:0 12px 12px 0;border-left:1px solid #d4d7ca;transform:none!important;translate:105% 0!important;transition:translate 520ms cubic-bezier(.22,1,.36,1),opacity 200ms ease;box-shadow:-12px 0 26px -18px #343a3655!important}
+#legacy-title .legacy-pinned .reading-workbench[data-step='2'] .layer-detail{opacity:1!important;translate:0 0!important;pointer-events:none!important}
+#legacy-title .legacy-pinned .reading-workbench[data-step='2'] .layer-ask{translate:0 0!important;opacity:1!important}
+#legacy-title .layer-ask .layer-toolbar{background:#f9f8f4;height:44px;padding:0 18px}
+#legacy-title .layer-ask .ask-evidence{height:calc(100% - 44px)}
+#legacy-title .layer-ask .legacy-ai{padding:22px 18px;height:100%;box-sizing:border-box;display:flex;flex-direction:column;background:#f9f8f4}
+#legacy-title .layer-ask .ai-identity strong{font-size:15px}
+#legacy-title .layer-ask .legacy-ai>p{font-size:11px;line-height:1.9;margin:12px 0 18px}
+#legacy-title .layer-ask .ai-context{font-size:11px;padding:10px;border:0;border-radius:6px;gap:6px;flex-wrap:wrap}
+#legacy-title .layer-ask .ai-context span{font-size:9px;margin-left:auto}
+#legacy-title .layer-ask .ai-prompts button{font-size:11px;padding:12px 0;line-height:1.8}
+#legacy-title .layer-ask .legacy-ai-composer{padding:12px;flex-shrink:0;margin-top:auto}
+#legacy-title .layer-ask .ai-answer{font-size:11px;line-height:1.9}
+@media(max-width:1100px){#legacy-title .reading-workbench .layer-ask{inset:18px 18px 18px auto!important}}
+@media(max-width:540px){
+ #legacy-title .legacy-report.candidate-detail{padding:10px}
+ #legacy-title .candidate-profile{padding:12px;gap:8px;flex-wrap:wrap}
+ #legacy-title .candidate-profile-avatar{width:30px;height:30px}
+ #legacy-title .candidate-profile-copy>div{gap:6px}
+ #legacy-title .candidate-profile h3{font-size:14px}
+ #legacy-title .candidate-profile-copy p span{display:none}
+ #legacy-title .candidate-profile-action{display:none}
+ #legacy-title .candidate-verdict{grid-template-columns:1fr 1fr}
+ #legacy-title .candidate-verdict>p{grid-column:1/-1;font-size:10px;padding:10px}
+ #legacy-title .verdict-recommend,#legacy-title .verdict-score{padding:8px;flex-direction:row;gap:8px}
+ #legacy-title .verdict-score strong{font-size:22px}
+ #legacy-title .candidate-metrics{padding:12px}
+ #legacy-title .candidate-metrics-heading>span{display:none}
+ #legacy-title .candidate-metric-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #legacy-title .candidate-metric{padding:8px}
+ #legacy-title .reading-workbench .layer-ask{inset:12px 12px 12px auto!important;width:calc(100% - 46px);min-width:0}
+}
+#legacy-title .candidate-profile{width:100%;max-width:none;margin:0;box-sizing:border-box;padding:14px 18px}
+#legacy-title .candidate-metrics-heading{margin-bottom:12px}
+#legacy-title .candidate-metric-group+.candidate-metric-group{margin-top:12px}
+#legacy-title .candidate-metric{padding:8px 10px}
+#legacy-title .candidate-group-heading{margin-bottom:7px}
+#legacy-title .candidate-verdict>p{padding:12px 14px}
+
+/* A native toolbar action, without the extra outlined button shell. */
+#legacy-title .layer-toolbar .read-ask{background:transparent;border:0;box-shadow:none;border-radius:5px;padding:6px 8px;gap:7px;min-height:30px;font-size:12px;font-weight:500;color:#53594c;text-decoration:none;transition:background-color 160ms ease,color 160ms ease}
+#legacy-title .layer-toolbar .read-ask svg{order:-1;width:15px;height:15px;color:#7c8b62}
+#legacy-title .layer-toolbar .read-ask:hover{background:#e5e7dc;color:#30392a;box-shadow:none;text-decoration:none}
+#legacy-title .layer-toolbar .read-ask:active{background:#dce1d0}
+#legacy-title .layer-toolbar .read-ask:focus-visible{outline:2px solid #7c8b62;outline-offset:2px}

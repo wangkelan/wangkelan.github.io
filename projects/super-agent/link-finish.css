@@ -1,0 +1,17 @@
+/* Text actions use color and weight, never underlines. */
+a,button,a *,button *,u,ins{ text-decoration:none!important; }
+.hero-case-link,.hero-case-link:hover,.opening-product a,
+.evidence-controls button,.role-switch button,.review-demo .review-demo-tabs button,
+.structure-progress button,.handoff-pin .process-dock button,.om-timeline button{border-bottom-color:transparent!important}
+.legacy-controls button::after,.underline{display:none!important}
+.evidence-controls button[aria-selected=true],.role-switch button.active,
+.structure-progress button[aria-current=true],.handoff-pin .process-dock button[aria-current=step],
+.om-timeline button[aria-current=true]{font-weight:600}
+
+/* One reading entry, with its directional cue attached to the label. */
+.hero-actions{margin-top:28px}
+.hero-actions .hero-case-link{gap:8px;padding:8px 4px;margin:0;color:#65705e;border:0}
+.hero-actions .hero-case-link svg{width:16px;height:16px;transform:none;transition:transform .2s ease}
+.hero-actions .hero-case-link:hover{color:#394732}
+.hero-actions .hero-case-link:hover svg{transform:translateY(2px)}
+@media(prefers-reduced-motion:reduce){.hero-actions .hero-case-link:hover svg{transform:none}}

@@ -1,0 +1,31 @@
+(() => {
+ const chapter=document.querySelector('#team-design');
+ const layout=chapter?.querySelector('.team-layout'), workspace=layout?.querySelector('.team-workspace');
+ if(!workspace)return;
+ chapter.querySelector('.collaboration-reasoning')?.remove();
+ chapter.querySelector('.team-heading>p').textContent='讨论、候选人提及与操作结果留在同一岗位。团队共享上下文，按各自权限继续推进招聘。';
+ // Keep legacy permission targets mounted for the existing prototype handlers.
+ const aside=layout.querySelector('.collaboration-details');aside.hidden=true;
+ const header=workspace.querySelector('header');
+ const faces=header.querySelector('.face-stack'),badge=header.querySelector('#role-badge');
+ const presence=document.createElement('div');presence.className='team-presence';
+ presence.innerHTML='<span class="team-presence-count">3 人协作中</span><span aria-hidden="true">·</span>';
+ presence.append(badge);header.querySelector('strong').after(presence);
+ const names=['kelan','陈悦','林晓'];
+ faces.querySelectorAll('i').forEach((face,i)=>{face.setAttribute('role','img');face.setAttribute('aria-label',names[i]);});
+ const results=document.createElement('span');results.className='team-results';results.textContent='查看候选人';header.append(results);
+ const articles=workspace.querySelectorAll('.team-feed article');
+ articles.forEach((article,i)=>{article.classList.add('team-message');article.querySelector('.person-photo').setAttribute('aria-hidden','true');if(i===2)article.classList.add('team-message-self');});
+ const quote=document.createElement('blockquote');quote.textContent='林晓：想重点了解他在知识库项目里负责的权限设计。';
+ articles[2].querySelector('p').prepend(quote);
+ const asset=(name)=>`<img src="product/assets/${name}.svg" alt="">`;
+ workspace.querySelector('footer').innerHTML=`<label class="team-composer"><span aria-hidden="true">${asset('1264-30064-imgIconPlus')}</span><textarea rows="1" aria-label="团队消息草稿" placeholder="发送团队消息，@xMatrix 发起提问"></textarea><span aria-hidden="true">${asset('1264-30064-imgIconMic')}</span><span class="team-send" aria-hidden="true">${asset('1264-30064-imgIconSend')}</span></label>`;
+ workspace.setAttribute('aria-label','AI 全栈工程师多人协作空间');
+ const browser=document.createElement('div');browser.className='team-browser';
+ browser.innerHTML='<div class="team-browser-bar" aria-hidden="true"><span class="team-browser-dots"><i></i><i></i><i></i></span><span class="team-browser-address">xMatrix · 工作空间</span></div>';
+ workspace.before(browser);browser.append(workspace);
+ const panel=document.createElement('div');panel.className='team-invite';panel.setAttribute('role','img');panel.setAttribute('aria-label','邀请协作者面板：可同时邀请多人，加入后可聊天；当前协作者包括所有者 kelan、可管理的陈悦和可聊天的林晓。');
+ panel.innerHTML=`<div class="team-invite-title"><strong>邀请协作者</strong>${asset('1223-27266-imgIconClose')}</div><p class="team-invite-subtitle">邀请同事一起查看成果，并推进招聘任务</p><div class="team-invite-form"><span>可同时邀请多人</span><div class="team-invite-search">${asset('1223-27266-imgIconSearch')}<span>输入手机号、邮箱或协作者</span></div><div class="team-invite-controls"><span>加入后权限</span><span class="team-invite-permission">可聊天 ${asset('imgIconChevronDown')}</span><span class="team-invite-submit">邀请</span></div></div><div class="team-members-title">当前协作者 <span>3</span></div><div class="team-member"><i class="person-photo"></i><div><strong>kelan（我）</strong></div><span>所有者</span></div><div class="team-member"><i class="person-photo photo-two"></i><div><strong>陈悦</strong><small>交付负责人</small></div><span>可管理 ${asset('imgIconChevronDown')}</span></div><div class="team-member"><i class="person-photo photo-three"></i><div><strong>林晓</strong><small>用人团队</small></div><span>可聊天 ${asset('imgIconChevronDown')}</span></div>`;
+ browser.append(panel);
+ const boundary=document.createElement('p');boundary.className='team-boundary';boundary.textContent='邀请时区分讨论与管理权限；团队在同一岗位中交流判断、引用消息，并保留操作记录。';layout.after(boundary);
+})();

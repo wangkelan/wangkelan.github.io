@@ -1,0 +1,97 @@
+/* Scoped refinement: cover and legacy study only. */
+.case-opening{background:#f8f7f3;min-height:780px;height: min(900px,100svh);padding:160px 6vw 110px;display:flex;align-items:center;isolation:isolate}
+.case-opening .hero-atmosphere{display:none}
+.case-opening:before,.case-opening:after{display:none}
+.case-opening .hero-content{width:1200px;max-width:100%;margin:auto;display:grid;grid-template-columns:1fr 1.16fr;column-gap:7%;text-align:left;transform:none;align-items:start}
+.case-opening .project-name{grid-column:1;grid-row:1;margin:0 0 28px;font-size:15px;letter-spacing:0;color:#66695f;font-weight:500}
+.case-opening h1{grid-column:1;grid-row:2;font-family:var(--portfolio-font);font-size:clamp(36px,3.55vw,58px);line-height:1.28;letter-spacing:-1.8px;font-weight:600;margin:0;color:#292d27;max-width:none}
+.case-opening h1>span{display:block;white-space:nowrap}
+.case-opening .hero-subtitle{grid-column:1;grid-row:3;font-size:16px;line-height:1.9;letter-spacing:0;max-width:330px;margin:26px 0 0;color:#696c64}
+.case-opening .hero-workbench{grid-column:2;grid-row:1/5;width:100%;margin:42px 0 0;align-self:center}
+.case-opening .hero-composer{width:100%;box-sizing:border-box;min-height:244px;padding:28px;border-radius:18px;border:1px solid #d9d9cf;background:#fdfdfa;box-shadow:0 10px 28px -22px #333c2b55;transition:border-color 180ms,box-shadow 180ms}
+.case-opening .hero-composer:focus-within{border-color:#7c8b62;box-shadow:0 0 0 3px #7c8b6212}
+.case-opening .hero-input-wrap{min-height:144px}
+.case-opening .hero-composer textarea,.case-opening .hero-prompt{font-family:var(--portfolio-font);font-size:17px;line-height:1.8;color:#75796c;letter-spacing:0}
+.case-opening .hero-composer textarea{color:#2e332a}
+.case-opening .hero-input-footer{margin-top:16px;align-items:center}
+.case-opening .hero-mode{font-size:12px;color:#707765;gap:8px}
+.case-opening .hero-entry-control>.hero-product-link,.case-opening .hero-entry-control>.hero-send{width:auto;min-width:144px;height:42px;border-radius:9px;background:#7c8b62;border:0;box-shadow:none;font-size:13px;padding:0 16px;color:#fff;transition:background 160ms}
+.case-opening .hero-entry-control>a:hover,.case-opening .hero-entry-control>button:hover{background:#68774f;transform:none}
+.case-opening .hero-suggestions{justify-content:flex-start;gap:4px;margin:14px 0 0;flex-wrap:wrap}
+.case-opening .hero-suggestions button{border:0;border-radius:6px;background:transparent;padding:9px 10px;color:#646a5c;font-size:12px;box-shadow:none;transition:background 160ms,color 160ms}
+.case-opening .hero-suggestions button:hover{background:#e8e9df;color:#303a26;transform:none;box-shadow:none}
+.case-opening .hero-actions{grid-column:1;grid-row:4;justify-content:flex-start;margin:34px 0 0}
+.case-opening .hero-case-link{font-size:13px;color:#30382a;border:0;padding:6px 0;gap:14px;text-decoration:none;box-shadow:none}
+.case-opening .hero-case-link:after{display:none}
+.case-opening .hero-case-link:hover{color:#7c8b62;text-decoration:none}
+.case-opening .hero-scroll{display:none}
+#legacy-title .legacy-scroll-track{height:auto!important;min-height:0!important;margin:0!important}
+#legacy-title .legacy-sticky-stage{position:relative!important;top:auto!important;height:auto!important;min-height:0!important;padding:0!important}
+#legacy-title .reading-heading{padding:0 0 30px;margin:0;border:0}
+#legacy-title .reading-heading h2{font-size:28px;line-height:1.5;letter-spacing:-.5px;font-weight:600;max-width:720px}
+#legacy-title .legacy-story-layout.legacy-pinned{display:flex;flex-direction:column;gap:0;min-height:0;height:auto;align-items:stretch}
+#legacy-title .legacy-story-notes{position:static;display:grid;grid-template-columns:repeat(3,1fr);padding:0;margin:0 0 24px;gap:0;border:1px solid #deded5;border-radius:10px;background:#efeee8;overflow:hidden}
+#legacy-title .legacy-story-note,#legacy-title .legacy-story-note:first-child{padding:0;margin:0;min-height:0;border:0;counter-increment:evidence-step}
+#legacy-title .legacy-story-note:before{display:none}
+#legacy-title .legacy-story-note+.legacy-story-note{border-left:1px solid #deded5}
+#legacy-title .legacy-story-note h3{margin:0;font-size:14px;line-height:1.5}
+#legacy-title .legacy-story-note button{width:100%;display:flex;align-items:center;gap:14px;padding:17px 22px;color:#777a70;background:transparent;border:0;font-size:14px;line-height:1.5;font-weight:500;transition:background 180ms,color 180ms}
+#legacy-title .legacy-story-note button:before{content:'0' counter(evidence-step);font-size:11px;font-weight:400;color:#969a8d;font-variant-numeric:tabular-nums}
+#legacy-title .legacy-story-note.is-current button{color:#30382a;background:#fcfbf7}
+#legacy-title .legacy-story-note.is-current button:before{color:#7c8b62}
+#legacy-title .legacy-story-note button:hover{background:#e6e7de;color:#333c2b}
+#legacy-title .legacy-story-note button:focus-visible{outline:2px solid #7c8b62;outline-offset:-4px}
+#legacy-title .legacy-note-body{display:none!important}
+#legacy-title .reading-workbench{position:relative!important;top:auto!important;margin:0!important;height:640px!important;width:100%;min-height:0;max-height:none}
+#legacy-title .reading-canvas{height:100%!important;min-height:0!important;background:#eae9e2;border-radius:14px;overflow:hidden;padding:0;box-shadow:none}
+#legacy-title .reading-canvas:after{display:none}
+#legacy-title .reading-workbench .evidence-layer{inset:8px!important;border:1px solid #deded5;border-radius:8px;background:#faf9f5;box-shadow:none!important;transition:opacity 260ms ease,translate 360ms cubic-bezier(.2,.7,.2,1)}
+#legacy-title .reading-workbench .layer-ask{inset:8px 8px 8px auto!important;width:38%;max-width:none;min-width:300px;border-radius:0 8px 8px 0;box-shadow:-12px 0 24px -20px #32352d77!important}
+#legacy-title .legacy-body{padding:28px 36px;background:#faf9f5}
+#legacy-title .legacy-candidates{background:#faf9f5}
+#legacy-title .legacy-person{background:#faf9f5;padding:24px;grid-template-columns:minmax(0,1fr) 150px 140px}
+#legacy-title .person-featured{background:#eeefe6}
+#legacy-title .legacy-table-head{grid-template-columns:minmax(0,1fr) 150px 140px;padding-inline:24px}
+#legacy-title .person-main>strong{font-size:17px}
+#legacy-title .person-main p{font-size:12px}
+#legacy-title .person-score strong{font-size:30px;letter-spacing:-1px}
+#legacy-title .person-avatar{display:flex}
+#legacy-title .candidate-detail{padding:20px 24px}
+#legacy-title .candidate-profile{padding:18px 20px}
+#legacy-title .candidate-metric{padding:12px}
+#legacy-title .candidate-metric>div:first-child{font-size:12px}
+#legacy-title .candidate-group-heading h4{font-size:12px}
+#legacy-title .candidate-verdict>p{font-size:12px;line-height:1.8}
+#legacy-title .layer-ask .legacy-ai{padding:28px 24px}
+#legacy-title .layer-ask .ai-identity strong{font-size:17px}
+#legacy-title .layer-ask .legacy-ai>p,#legacy-title .layer-ask .ai-prompts button{font-size:12px}
+#legacy-title .legacy-insight{margin:22px 0 0;max-width:760px;min-height:54px;font-size:15px;line-height:1.8;color:#65695f}
+#legacy-title button,#legacy-title textarea{font-family:var(--portfolio-font)}
+@media(max-width:800px){
+ .case-opening{height:auto;min-height:760px;padding:130px 24px 80px}
+ .case-opening .hero-content{display:flex;flex-direction:column;gap:0}
+ .case-opening .project-name{font-size:13px;margin-bottom:22px}
+ .case-opening h1{font-size:42px;letter-spacing:-1.3px}
+ .case-opening .hero-subtitle{font-size:14px;margin-top:20px;max-width:330px}
+ .case-opening .hero-workbench{margin-top:34px}
+ .case-opening .hero-composer{padding:20px;min-height:222px}
+ .case-opening .hero-input-wrap{min-height:128px}
+ .case-opening .hero-composer textarea,.case-opening .hero-prompt{font-size:15px}
+ .case-opening .hero-actions{margin-top:22px}
+ .case-opening .hero-suggestions button{font-size:11px;padding:8px}
+ #legacy-title .reading-heading h2{font-size:23px}
+ #legacy-title .legacy-story-note button{font-size:12px;padding:14px 10px;gap:7px}
+ #legacy-title .reading-workbench{height:620px!important}
+ #legacy-title .legacy-body{padding:20px 14px}
+ #legacy-title .legacy-person,#legacy-title .legacy-table-head{grid-template-columns:minmax(0,1fr) 58px 64px;gap:8px;padding-inline:10px}
+ #legacy-title .person-main>strong{font-size:14px}
+ #legacy-title .person-main p{font-size:10px}
+ #legacy-title .person-avatar{display:none}
+ #legacy-title .person-score strong{font-size:24px}
+ #legacy-title .reading-workbench .layer-ask{width:calc(100% - 32px);min-width:0}
+ #legacy-title .candidate-detail{padding:10px}
+ #legacy-title .candidate-metric{padding:8px}
+ #legacy-title .candidate-metric>div:first-child{font-size:10px}
+ #legacy-title .legacy-insight{font-size:14px;min-height:100px}
+}
+@media(prefers-reduced-motion:reduce){#legacy-title .evidence-layer,.case-opening *{transition:none!important}}

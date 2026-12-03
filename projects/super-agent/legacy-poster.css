@@ -1,0 +1,71 @@
+/* Product fragments, composed at reading scale. Scope: old screening study only. */
+@media(min-width:1051px) and (min-height:740px) and (prefers-reduced-motion:no-preference){
+ #legacy-title.content-legacy .legacy-scroll-track{height:calc(650px + 150vh)!important}
+ #legacy-title.content-legacy .legacy-sticky-stage{position:sticky;top:max(32px,calc((100vh - 650px)/2))}
+ #legacy-title.content-legacy .reading-canvas .legacy-scene{inset:24px 0 0!important;background:#a7aaa0!important;border-radius:12px;transform-origin:50% 85%;box-shadow:0 -1px 0 #ffffff9c,0 10px 24px #353a2912}
+ #legacy-title.content-legacy .reading-workbench .reading-canvas{background:transparent!important;overflow:visible!important}
+ #legacy-title.content-legacy .reading-canvas .legacy-scene{overflow:hidden}
+ #legacy-title.content-legacy .reading-workbench{overflow:clip;overflow-clip-margin:32px}
+}
+#legacy-title.content-legacy .legacy-story-layout{grid-template-columns:minmax(280px,4fr) minmax(0,8fr);gap:64px;align-items:center}
+#legacy-title.content-legacy .legacy-editorial{grid-column:1;grid-row:1;padding:0}
+#legacy-title.content-legacy .reading-workbench{grid-column:2;grid-row:1;min-width:0}
+#legacy-title.content-legacy .legacy-editorial .reading-heading{margin-bottom:36px}
+#legacy-title.content-legacy .legacy-editorial .reading-heading h2{font-size:34px!important;line-height:1.4!important;font-weight:500!important;letter-spacing:-.035em!important}
+#legacy-title.content-legacy .legacy-editorial .reading-heading h2 span{white-space:normal}
+#legacy-title.content-legacy .legacy-editorial .content-lead{font-size:16px!important;line-height:1.9!important;max-width:25em}
+#legacy-title.content-legacy .legacy-editorial .legacy-story-notes{gap:0}
+#legacy-title.content-legacy .legacy-editorial .legacy-story-note{padding:14px 0!important;border:0}
+#legacy-title.content-legacy .legacy-editorial .legacy-story-note h3{font-size:16px!important}
+#legacy-title.content-legacy .reading-canvas{height:650px!important;background:#a7aaa0!important;border-radius:12px;isolation:isolate;overflow:hidden!important}
+#legacy-title.content-legacy .legacy-scene{inset:0!important;background:none!important;border:0!important;border-radius:0;overflow:visible}
+#legacy-title.content-legacy .legacy-scene .layer-list{inset:40px 32px auto 32px!important;height:398px!important;background:#fbfaf7!important;border:1px solid #ffffffa6!important;border-radius:10px!important;box-shadow:0 10px 28px #353a2920!important;overflow:hidden}
+#legacy-title.content-legacy .legacy-scene .legacy-body{padding:26px 30px}
+#legacy-title.content-legacy .legacy-sources{margin-top:20px}
+#legacy-title.content-legacy .legacy-person{padding:20px 12px}
+#legacy-title.content-legacy .legacy-scene .person-featured .person-score strong{font-size:34px!important;letter-spacing:-.05em}
+#legacy-title.content-legacy .legacy-scene .person-featured .person-main strong{font-size:23px!important}
+#legacy-title.content-legacy .legacy-scene .layer-list .read-open{right:24px;bottom:12px;z-index:4}
+#legacy-title.content-legacy .legacy-evidence-excerpt{position:absolute;top:392px;left:10%;right:24px;padding:22px 24px;background:#fffefa;border:1px solid #ffffffc9;border-radius:11px;box-shadow:0 18px 42px #353a2924;z-index:5}
+#legacy-title.content-legacy .excerpt-identity{font-size:20px;font-weight:500;color:#282d27;margin-bottom:16px}
+#legacy-title.content-legacy .legacy-evidence-excerpt .candidate-verdict{display:grid;grid-template-columns:90px minmax(0,1fr);gap:14px 20px;margin:0;padding:0;background:none;border:0}
+#legacy-title.content-legacy .legacy-evidence-excerpt .verdict-recommend{grid-column:2;grid-row:1;display:flex!important;flex-direction:row!important;justify-content:flex-start!important;align-items:center;padding:0;background:none;font-size:14px;gap:8px}
+#legacy-title.content-legacy .legacy-evidence-excerpt .verdict-recommend svg{width:20px;height:20px}
+#legacy-title.content-legacy .legacy-evidence-excerpt .verdict-score{grid-column:1;grid-row:1/3;background:#e9ede5;border-radius:7px;padding:18px 6px;align-self:stretch;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:7px}
+#legacy-title.content-legacy .legacy-evidence-excerpt .verdict-score strong{font-size:34px;line-height:1.1;font-weight:500;letter-spacing:-.04em}
+#legacy-title.content-legacy .legacy-evidence-excerpt .verdict-score span{font-size:12px}
+#legacy-title.content-legacy .legacy-evidence-excerpt .candidate-verdict p{grid-column:2;grid-row:2;font-size:14px!important;line-height:1.8!important;padding:0;margin:0;background:none;color:#50564b}
+#legacy-title.content-legacy .legacy-scene .layer-detail{inset:28px 24px 24px 32px!important;background:#fffefa!important;border-radius:10px!important;box-shadow:0 12px 32px #353a2920!important}
+#legacy-title.content-legacy .legacy-scene[data-scene='2'] .legacy-context{inset:38px 24px 30px 30px;opacity:.65;border:0;border-radius:10px;overflow:hidden}
+#legacy-title.content-legacy .legacy-scene .layer-ask{inset:100px 24px 28px 16%!important;background:#fffefa!important;box-shadow:0 18px 42px #353a2924!important}
+#legacy-title.content-legacy .legacy-ai{padding:24px}
+#legacy-title.content-legacy .legacy-ai h3{font-size:21px!important}
+@media(min-width:1800px){#legacy-title.content-legacy .legacy-story-layout{grid-template-columns:360px minmax(0,1fr);gap:80px}}
+@media(max-width:1050px){#legacy-title.content-legacy .legacy-story-layout{grid-template-columns:1fr;gap:32px}#legacy-title.content-legacy .legacy-editorial{grid-row:1;grid-column:1}#legacy-title.content-legacy .reading-workbench{grid-row:2;grid-column:1}#legacy-title.content-legacy .legacy-editorial .content-lead{max-width:42em}}
+@media(max-width:600px){
+ #legacy-title.content-legacy .reading-canvas{height:630px!important;border-radius:9px}
+ #legacy-title.content-legacy .legacy-editorial .reading-heading h2{font-size:29px!important}
+ #legacy-title.content-legacy .legacy-scene .layer-list{inset:28px 18px auto 18px!important;height:360px!important}
+ #legacy-title.content-legacy .legacy-top>span{display:none}
+ #legacy-title.content-legacy .legacy-person{grid-template-columns:minmax(0,1fr) 54px!important;gap:8px;padding:16px 8px}
+ #legacy-title.content-legacy .legacy-person .person-tests,#legacy-title.content-legacy .legacy-table-head>span:last-child{display:none}
+ #legacy-title.content-legacy .legacy-table-head{grid-template-columns:1fr 70px!important}
+ #legacy-title.content-legacy .legacy-scene .person-featured .person-score strong{font-size:23px!important}
+ #legacy-title.content-legacy .legacy-scene .person-featured .person-main strong{font-size:19px!important}
+ #legacy-title.content-legacy .legacy-scene .legacy-body{padding:20px}
+ #legacy-title.content-legacy .legacy-evidence-excerpt{top:340px;left:18px;right:18px;padding:20px}
+ #legacy-title.content-legacy .legacy-evidence-excerpt .candidate-verdict{grid-template-columns:66px minmax(0,1fr);gap:10px 12px}
+ #legacy-title.content-legacy .legacy-evidence-excerpt .verdict-score strong{font-size:27px}
+ #legacy-title.content-legacy .legacy-evidence-excerpt .candidate-verdict p{font-size:13px!important;line-height:1.7!important}
+ #legacy-title.content-legacy .legacy-scene .layer-detail{inset:18px 12px 18px!important}
+ #legacy-title.content-legacy .legacy-scene .layer-ask{inset:52px 12px 20px!important}
+ #legacy-title.content-legacy .legacy-ai{padding:16px}
+}
+
+/* Bleed the scan beyond its clipping boundary to exclude the original paper rim. */
+#legacy-title.content-legacy .reading-canvas::before{content:"";position:absolute;inset:-3%;background:url('assets/pissarro-ile-de-france.jpg') center 68%/cover no-repeat;filter:saturate(.48) sepia(.12);z-index:-1;pointer-events:none}
+@media(min-width:1051px) and (min-height:740px) and (prefers-reduced-motion:no-preference){
+ #legacy-title.content-legacy .reading-canvas::before{display:none}
+ #legacy-title.content-legacy .reading-canvas .legacy-scene{isolation:isolate}
+ #legacy-title.content-legacy .reading-canvas .legacy-scene::before{content:"";position:absolute;inset:-3%;background:url('assets/pissarro-ile-de-france.jpg') center 68%/cover no-repeat;filter:saturate(.48) sepia(.12);z-index:-1;pointer-events:none}
+}

@@ -1,0 +1,26 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="171" height="171" viewBox="0 0 171 171" fill="none" xmlns="http://www.w3.org/2000/svg">
+<foreignObject x="-9.1" y="-9.1" width="189.2" height="189.2"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(4.55px);clip-path:url(#bgblur_0_0_13_clip_path);height:100%;width:100%"></div></foreignObject><g id="Ellipse 23" filter="url(#filter0_i_0_13)" data-figma-bg-blur-radius="9.1">
+<circle cx="85.5" cy="85.5" r="85" fill="url(#paint0_linear_0_13)" fill-opacity="0.96" stroke="url(#paint1_linear_0_13)"/>
+</g>
+<defs>
+<filter id="filter0_i_0_13" x="-9.1" y="-9.1" width="189.2" height="189.2" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="5" dy="6"/>
+<feGaussianBlur stdDeviation="6.35"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_0_13"/>
+</filter>
+<clipPath id="bgblur_0_0_13_clip_path" transform="translate(9.1 9.1)"><circle cx="85.5" cy="85.5" r="85.5"/>
+</clipPath><linearGradient id="paint0_linear_0_13" x1="85.5" y1="0" x2="85.5" y2="171" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F97959"/>
+<stop offset="1" stop-color="#FDC198" stop-opacity="0.77"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_13" x1="85.5" y1="0" x2="85.5" y2="171" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFC5B3"/>
+<stop offset="1" stop-color="#FC7C56"/>
+</linearGradient>
+</defs>
+</svg>

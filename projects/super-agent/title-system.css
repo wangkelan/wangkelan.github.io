@@ -1,0 +1,24 @@
+/* Editorial hierarchy only. No embedded product UI is selected. */
+:root{--case-title-chapter:clamp(34px,2.7vw,42px);--case-title-section:clamp(27px,2.1vw,30px);--case-title-detail:22px;--case-title-feature:clamp(34px,2.55vw,48px);--case-title-transition:clamp(42px,3.2vw,52px)}
+body #portfolio-main .case-title[data-case-heading]{font-weight:500!important;line-height:1.4!important;letter-spacing:-.025em!important;color:#282d27!important;text-wrap:balance;word-break:normal;overflow-wrap:normal}
+body #portfolio-main .case-title.case-title--chapter[data-case-heading]{font-size:var(--case-title-chapter)!important}
+body #portfolio-main .case-title.case-title--section[data-case-heading]{font-size:var(--case-title-section)!important}
+body #portfolio-main :is(#attention-and-resume-title,#ie-rhythms-title).case-title.case-title--section[data-case-heading]{font-size:var(--case-title-section)!important;line-height:1.4!important;font-weight:500!important}
+body #portfolio-main .case-title.case-title--detail[data-case-heading]{font-size:var(--case-title-detail)!important;line-height:1.5!important;letter-spacing:-.01em!important}
+body #portfolio-main .case-title.case-title--feature[data-case-heading]{font-size:var(--case-title-feature)!important;line-height:1.45!important}
+body #portfolio-main .case-title.case-title--transition[data-case-heading]{font-size:var(--case-title-transition)!important;line-height:1.4!important}
+.case-title-word{white-space:nowrap}
+body #portfolio-main .case-title[data-case-heading]>span:not(.handoff-title-prefix){color:inherit!important}
+body #portfolio-main .legacy-story-note .case-title button{font-size:18px!important;line-height:1.6!important;font-weight:500!important}
+body #portfolio-main :is(.overview-intro,.premise-copy,.reading-heading,.design-turn-copy,.analysis-heading,.contribution-heading,.ie-intro,.ie-rhythm-copy)>.case-title{margin-top:0!important;margin-bottom:24px!important}
+body #portfolio-main :is(.reading-heading,.analysis-heading,.premise-copy,.contribution-heading)>.case-title:has(+p){margin-bottom:0!important}
+body #portfolio-main .case-title.case-title--detail[data-case-heading]{margin-top:0!important;margin-bottom:12px!important}
+body #portfolio-main :is(.lp-heading>span,.handoff-title-prefix,.ie-kicker,.outcome-heading>span,.legacy-section-name){font-size:15px!important;line-height:1.6!important;font-weight:400!important;letter-spacing:0!important;color:#70766b!important}
+body #portfolio-main #agent-response-rules .analysis-heading h2{max-width:22em!important}
+@media(max-width:760px){
+ :root{--case-title-chapter:28px;--case-title-section:24px;--case-title-detail:20px;--case-title-feature:28px;--case-title-transition:32px}
+ body #portfolio-main .case-title[data-case-heading]{letter-spacing:-.02em!important;line-height:1.45!important;max-width:100%!important}
+ body #portfolio-main .case-title[data-case-heading]>span:not(.case-title-word):not(.handoff-title-prefix){white-space:normal!important}
+ body #portfolio-main :is(.lp-heading>span,.handoff-title-prefix,.ie-kicker,.outcome-heading>span,.legacy-section-name){font-size:14px!important}
+ body #portfolio-main :is(.overview-intro,.premise-copy,.reading-heading,.design-turn-copy,.analysis-heading,.contribution-heading,.ie-intro,.ie-rhythm-copy)>.case-title{margin-bottom:18px!important}
+}
